@@ -9,7 +9,15 @@
     "createdAt": "2026-11-29T06:08:02.102Z",
     "expiresAt": "2026-12-14T06:08:02.102Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_1795932605997",
+        "authorId": "guest_f42e5a9e-5eb0-460c-ab68-292242e88d67",
+        "authorName": "your mom",
+        "text": "hah",
+        "createdAt": "2026-11-29T06:10:05.997Z"
+      }
+    ]
   },
   {
     "id": "post_e6f1140d-ba7c-4444-8823-a43ec77b31da",

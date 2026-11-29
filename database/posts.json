@@ -43,6 +43,13 @@
         "authorName": "AdminV3",
         "text": "which one?",
         "createdAt": "2026-11-29T05:13:01.776Z"
+      },
+      {
+        "id": "comment_4a1310f1-fe84-4d3f-85ed-253d6cb7d3ce",
+        "authorId": "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
+        "authorName": "OfficialEvilLucas",
+        "text": "Fischer is my guess",
+        "createdAt": "2026-11-29T06:18:28.283Z"
       }
     ]
   },

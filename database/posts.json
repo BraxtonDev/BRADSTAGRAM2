@@ -65,6 +65,13 @@
         "authorName": "AdminV3",
         "text": "LONG LIVE PLUG",
         "createdAt": "2026-11-29T18:53:33.539Z"
+      },
+      {
+        "id": "comment_b8ebe358-1efe-45c3-a2aa-97d9c0c54388",
+        "authorId": "guest_449a4574-054a-4765-8abc-fa6e5783fada",
+        "authorName": "AdminV3",
+        "text": "THE BEST PLUG",
+        "createdAt": "2026-11-29T18:54:08.722Z"
       }
     ]
   },

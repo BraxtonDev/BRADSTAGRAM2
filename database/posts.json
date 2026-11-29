@@ -9,7 +9,15 @@
     "createdAt": "2026-11-29T18:57:35.125Z",
     "expiresAt": "2026-12-14T18:57:35.125Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_e6b13330-a669-49ac-9754-104e74703f18",
+        "authorId": "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
+        "authorName": "OfficialEvilLucas",
+        "text": "when will we get a hint of who you are",
+        "createdAt": "2026-11-29T21:12:53.536Z"
+      }
+    ]
   },
   {
     "id": "post_abd7b3d4-43ed-4de5-a48a-bb578da34088",

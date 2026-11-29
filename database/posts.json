@@ -9,7 +9,15 @@
     "createdAt": "2026-11-29T21:50:36.897Z",
     "expiresAt": "2026-12-14T21:50:36.897Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_5ecf7d55-6fac-496f-a3be-52554b96d360",
+        "authorId": "guest_449a4574-054a-4765-8abc-fa6e5783fada",
+        "authorName": "AdminV3",
+        "text": "no one also what do you think i figured out",
+        "createdAt": "2026-11-29T22:21:49.120Z"
+      }
+    ]
   },
   {
     "id": "post_5926fbcb-300c-4fbe-b721-b68e4450e43c",

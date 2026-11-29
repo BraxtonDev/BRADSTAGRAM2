@@ -135,68 +135,6 @@
     ]
   },
   {
-    "id": "post_b81682b0-df67-4e87-a45f-a410368d5c6f",
-    "authorId": "guest_449a4574-054a-4765-8abc-fa6e5783fada",
-    "authorName": "AdminV3",
-    "caption": "",
-    "imageUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/post_1795759758520_dk5vfr5.jpg",
-    "videoUrl": "",
-    "createdAt": "2026-11-27T06:09:20.121Z",
-    "expiresAt": "2026-12-12T06:09:20.121Z",
-    "likes": [],
-    "comments": [
-      {
-        "id": "comment_2e65b006-dfca-45f0-99a3-9900f98fc718",
-        "authorId": "guest_449a4574-054a-4765-8abc-fa6e5783fada",
-        "authorName": "AdminV3",
-        "text": "umm",
-        "createdAt": "2026-11-27T06:14:03.354Z"
-      },
-      {
-        "id": "comment_d7189180-75f6-43b8-8c35-546ea3a5eb00",
-        "authorId": "guest_449a4574-054a-4765-8abc-fa6e5783fada",
-        "authorName": "AdminV3",
-        "text": "answer",
-        "createdAt": "2026-11-27T06:14:13.907Z"
-      },
-      {
-        "id": "comment_53043e1d-f846-4fbd-b8cc-a9470a420163",
-        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
-        "authorName": "foot licker",
-        "text": "hey I was studying the code to find wtf you did to erase everything and I found out how you can get admin",
-        "createdAt": "2026-11-27T06:16:27.726Z"
-      },
-      {
-        "id": "comment_831e42db-40cc-4a5a-b022-cf23ab0ab4a0",
-        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
-        "authorName": "foot licker",
-        "text": "also Bradley fix lines 297-309 lmao",
-        "createdAt": "2026-11-27T06:17:58.805Z"
-      },
-      {
-        "id": "comment_f7f6b096-fae6-4b86-998e-d09a1c2e7d76",
-        "authorId": "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
-        "authorName": "OfficialEvilLucas",
-        "text": "I don't know if Bradley wants me to share the theory. He's pretty sure about who it is and I agree with him.",
-        "createdAt": "2026-11-27T20:43:18.078Z"
-      },
-      {
-        "id": "comment_46cc89d1-d3ab-4027-a3f2-35d3fbe59c70",
-        "authorId": "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
-        "authorName": "OfficialEvilLucas",
-        "text": "I am second guessing though. I didn't expect footlicker to be Oliver Durphy.",
-        "createdAt": "2026-11-27T20:44:14.682Z"
-      },
-      {
-        "id": "comment_43dba297-676d-401c-a143-80cd0864d98b",
-        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
-        "authorName": "foot licker",
-        "text": "who did you think I was",
-        "createdAt": "2026-11-28T04:10:53.263Z"
-      }
-    ]
-  },
-  {
     "id": "post_1d965e0f-2955-483d-94aa-8387781d8a55",
     "authorId": "guest_b284b8dd-e898-4e12-974e-7a836427f039",
     "authorName": "uncle ekber (NICHE)",

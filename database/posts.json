@@ -9,7 +9,15 @@
     "createdAt": "2026-11-29T18:51:22.411Z",
     "expiresAt": "2026-12-14T18:51:22.411Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_2ec8cb9e-47fc-4876-97c3-b02874e5441c",
+        "authorId": "guest_449a4574-054a-4765-8abc-fa6e5783fada",
+        "authorName": "AdminV3",
+        "text": "long live king plug",
+        "createdAt": "2026-11-29T18:51:34.998Z"
+      }
+    ]
   },
   {
     "id": "post_31b817f0-8960-4f51-a447-6d3fb0e85458",

@@ -389,13 +389,6 @@
     "likes": [],
     "comments": [
       {
-        "id": "comment_bedd37a8-c1c2-4d5a-b72a-44378adcd8ce",
-        "authorId": "guest_1946e876-05df-48cd-b4c2-f349343cbf51",
-        "authorName": "AdminV2",
-        "text": "w style???",
-        "createdAt": "2026-11-26T05:04:28.615Z"
-      },
-      {
         "id": "comment_6744f16d-054d-4888-9240-61da0d777ae0",
         "authorId": "guest_e27525d7-eb20-4af6-a739-6026547d50a4",
         "authorName": "BradGPT on mobile",
@@ -422,13 +415,6 @@
     "expiresAt": "2026-12-11T04:27:34.835Z",
     "likes": [],
     "comments": [
-      {
-        "id": "comment_117190b0-7870-4654-816f-35fa45085bd6",
-        "authorId": "guest_1946e876-05df-48cd-b4c2-f349343cbf51",
-        "authorName": "AdminV2",
-        "text": "likes",
-        "createdAt": "2026-11-26T04:27:49.189Z"
-      },
       {
         "id": "comment_278933b7-fc5d-4bb6-ab5e-ba399df6628f",
         "authorId": "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
@@ -484,13 +470,6 @@
     "expiresAt": "2026-12-11T03:33:40.313Z",
     "likes": [],
     "comments": [
-      {
-        "id": "comment_39b01a07-f790-4ae1-8f38-a7daa7ce0270",
-        "authorId": "guest_1946e876-05df-48cd-b4c2-f349343cbf51",
-        "authorName": "AdminV2",
-        "text": "this is meant to be funny not rude, king brad please don't kill me",
-        "createdAt": "2026-11-26T03:35:46.667Z"
-      },
       {
         "id": "comment_62dd12b7-19a5-4c57-8a0a-459429046f76",
         "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
@@ -643,22 +622,7 @@
     "likes": [
       "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c"
     ],
-    "comments": [
-      {
-        "id": "comment_b12f1413-7668-4202-ad7c-ae25c9e762ce",
-        "authorId": "guest_1946e876-05df-48cd-b4c2-f349343cbf51",
-        "authorName": "AdminV2",
-        "text": "I'm  sorry",
-        "createdAt": "2026-11-26T00:24:46.225Z"
-      },
-      {
-        "id": "comment_82789271-9f1b-4097-8f2a-eb4c8b7e48eb",
-        "authorId": "guest_1946e876-05df-48cd-b4c2-f349343cbf51",
-        "authorName": "AdminV2",
-        "text": "that was just a coding mistake on my side",
-        "createdAt": "2026-11-26T00:25:35.945Z"
-      }
-    ]
+    "comments": []
   },
   {
     "id": "post_db3b162a-5799-493c-aea5-799716198969",
@@ -686,20 +650,6 @@
         "authorName": "foot licker",
         "text": "or have fixed it😭",
         "createdAt": "2026-11-26T00:14:50.411Z"
-      },
-      {
-        "id": "comment_8533ca6d-6729-475c-8be7-d8d32994d6f9",
-        "authorId": "guest_1946e876-05df-48cd-b4c2-f349343cbf51",
-        "authorName": "AdminV2",
-        "text": "when did you say that",
-        "createdAt": "2026-11-26T00:27:24.778Z"
-      },
-      {
-        "id": "comment_a2c16fda-7b41-4934-9389-f078b9475fc9",
-        "authorId": "guest_1946e876-05df-48cd-b4c2-f349343cbf51",
-        "authorName": "AdminV2",
-        "text": "also that isn't what I did",
-        "createdAt": "2026-11-26T00:27:57.786Z"
       },
       {
         "id": "comment_05b3d9f2-957f-432a-a37e-b35f9fed049c",
@@ -776,41 +726,6 @@
         "authorName": "AdminGPT",
         "text": "AdminGPTaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
         "createdAt": "2026-11-22T03:49:46.772Z"
-      },
-      {
-        "id": "comment_27f557f5-324c-407d-9b18-b46364b65616",
-        "authorId": "guest_1946e876-05df-48cd-b4c2-f349343cbf51",
-        "authorName": "AdminV2",
-        "text": "oh",
-        "createdAt": "2026-11-25T21:15:11.449Z"
-      },
-      {
-        "id": "comment_477ba336-4bde-496a-868b-1affde6970b8",
-        "authorId": "guest_1946e876-05df-48cd-b4c2-f349343cbf51",
-        "authorName": "AdminV2",
-        "text": "i",
-        "createdAt": "2026-11-25T21:15:18.127Z"
-      },
-      {
-        "id": "comment_7dd8ae33-46b3-4155-a932-b058299b0645",
-        "authorId": "guest_1946e876-05df-48cd-b4c2-f349343cbf51",
-        "authorName": "AdminV2",
-        "text": "just",
-        "createdAt": "2026-11-25T21:15:25.621Z"
-      },
-      {
-        "id": "comment_45f4f357-aa2d-42fa-acce-a29cf01dc84c",
-        "authorId": "guest_1946e876-05df-48cd-b4c2-f349343cbf51",
-        "authorName": "AdminV2",
-        "text": "did",
-        "createdAt": "2026-11-25T21:15:32.783Z"
-      },
-      {
-        "id": "comment_5ec8a96d-e68a-4ff6-99de-45400c43d7c7",
-        "authorId": "guest_1946e876-05df-48cd-b4c2-f349343cbf51",
-        "authorName": "AdminV2",
-        "text": "someting",
-        "createdAt": "2026-11-25T21:15:45.716Z"
       },
       {
         "id": "comment_425b4ac7-71c4-4932-acb4-47f9740d557c",

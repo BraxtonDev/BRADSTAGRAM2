@@ -9,7 +9,15 @@
     "createdAt": "2026-11-29T10:33:22.178Z",
     "expiresAt": "2026-12-14T10:33:22.178Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_f917f8ca-2a3f-4d44-8e77-453c31ea3576",
+        "authorId": "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
+        "authorName": "OfficialEvilLucas",
+        "text": "ban him bradley",
+        "createdAt": "2026-11-29T15:59:53.573Z"
+      }
+    ]
   },
   {
     "id": "post_0ef99d60-ec0f-48d7-a65a-f60a8e60d6bf",

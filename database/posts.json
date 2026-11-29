@@ -2,7 +2,7 @@
   {
     "id": "post_0ef99d60-ec0f-48d7-a65a-f60a8e60d6bf",
     "authorId": "guest_f42e5a9e-5eb0-460c-ab68-292242e88d67",
-    "authorName": "char.b",
+    "authorName": "asian",
     "caption": "hey guys this is pretty cool huh",
     "imageUrl": "",
     "videoUrl": "",
@@ -13,7 +13,7 @@
       {
         "id": "comment_1795932605997",
         "authorId": "guest_f42e5a9e-5eb0-460c-ab68-292242e88d67",
-        "authorName": "your mom",
+        "authorName": "asian",
         "text": "hah",
         "createdAt": "2026-11-29T06:10:05.997Z"
       }

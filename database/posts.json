@@ -37,6 +37,13 @@
         "authorName": "OfficialEvilLucas",
         "text": "Do I know you?",
         "createdAt": "2026-11-29T21:14:40.768Z"
+      },
+      {
+        "id": "comment_14e3b7ae-a1e6-42fc-85b2-112ab63f5dd8",
+        "authorId": "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
+        "authorName": "OfficialEvilLucas",
+        "text": "Please give a hint",
+        "createdAt": "2026-11-29T21:24:03.030Z"
       }
     ]
   },

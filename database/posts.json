@@ -9,7 +9,15 @@
     "createdAt": "2026-11-30T18:08:33.936Z",
     "expiresAt": "2026-12-15T18:08:33.936Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_f9974991-0454-4040-b197-97013add1eb2",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "authorName": "OwenAI",
+        "text": "no it depends",
+        "createdAt": "2026-11-30T18:09:30.839Z"
+      }
+    ]
   },
   {
     "id": "post_4c8073f3-d43a-41ef-beb0-a277f1c96901",

@@ -30,6 +30,13 @@
         "authorName": "asian",
         "text": "but I am",
         "createdAt": "2026-11-30T18:10:16.895Z"
+      },
+      {
+        "id": "comment_1796062231315",
+        "authorId": "guest_8afdf4ca-4d1b-4e16-9c96-885b2f2529bc",
+        "authorName": "whiteahnih",
+        "text": "was gud fellow band kids",
+        "createdAt": "2026-11-30T18:10:31.315Z"
       }
     ]
   },

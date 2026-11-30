@@ -239,7 +239,15 @@
     "createdAt": "2026-11-30T21:36:48.604Z",
     "expiresAt": "2026-12-15T21:36:48.604Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_1796081494299",
+        "authorId": "guest_e1d70c0a-8f7f-4ce2-b97d-d9dcf6205b84",
+        "authorName": "selahlpx",
+        "text": "get this offmy sceeen",
+        "createdAt": "2026-11-30T23:31:34.299Z"
+      }
+    ]
   },
   {
     "id": "post_696f4668-1de2-4b7b-8b8d-41224580371c",

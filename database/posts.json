@@ -9,7 +9,15 @@
     "createdAt": "2026-11-30T17:05:53.500Z",
     "expiresAt": "2026-12-15T17:05:53.500Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_fd0b8cea-ee1b-4946-ab94-e8a929618a40",
+        "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
+        "authorName": "george",
+        "text": "huss huss uss",
+        "createdAt": "2026-11-30T17:07:56.444Z"
+      }
+    ]
   },
   {
     "id": "post_3b96d201-8553-4323-bdb9-0a43cfdefda0",

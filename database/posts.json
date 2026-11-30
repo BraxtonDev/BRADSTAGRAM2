@@ -23,113 +23,7 @@
     "createdAt": "2026-11-30T05:43:27.394Z",
     "expiresAt": "2026-12-15T05:43:27.394Z",
     "likes": [],
-    "comments": [
-      {
-        "id": "comment_aaf1e152-8bf0-4305-812a-2654262fe4a9",
-        "authorId": "guest_449a4574-054a-4765-8abc-fa6e5783fada",
-        "authorName": "AdminV3",
-        "text": "392",
-        "createdAt": "2026-11-30T06:48:21.099Z"
-      },
-      {
-        "id": "comment_4019e397-37ec-4401-96b9-a423e934cdff",
-        "authorId": "guest_449a4574-054a-4765-8abc-fa6e5783fada",
-        "authorName": "AdminV3",
-        "text": "396",
-        "createdAt": "2026-11-30T06:49:18.074Z"
-      },
-      {
-        "id": "comment_2bc2ba42-61db-4e25-a096-63899cc3956c",
-        "authorId": "guest_449a4574-054a-4765-8abc-fa6e5783fada",
-        "authorName": "AdminV3",
-        "text": "397",
-        "createdAt": "2026-11-30T06:52:01.515Z"
-      },
-      {
-        "id": "comment_c113be54-2b49-4552-bf1e-ad9f51cdea50",
-        "authorId": "guest_449a4574-054a-4765-8abc-fa6e5783fada",
-        "authorName": "AdminV3",
-        "text": "398",
-        "createdAt": "2026-11-30T06:52:37.828Z"
-      },
-      {
-        "id": "comment_2b80e594-e922-4340-8d8f-004e9ccd8cef",
-        "authorId": "guest_449a4574-054a-4765-8abc-fa6e5783fada",
-        "authorName": "AdminV3",
-        "text": "399",
-        "createdAt": "2026-11-30T06:54:59.713Z"
-      },
-      {
-        "id": "comment_f7179ab1-0743-4fcf-81a4-1570f74d223d",
-        "authorId": "guest_449a4574-054a-4765-8abc-fa6e5783fada",
-        "authorName": "AdminV3",
-        "text": "400",
-        "createdAt": "2026-11-30T06:55:52.453Z"
-      },
-      {
-        "id": "comment_4dc0294a-f929-43e9-a879-f9b40a552d84",
-        "authorId": "guest_449a4574-054a-4765-8abc-fa6e5783fada",
-        "authorName": "AdminV3",
-        "text": "405",
-        "createdAt": "2026-11-30T06:56:00.717Z"
-      },
-      {
-        "id": "comment_a3b21ea6-3a15-41eb-88b7-cbff51d58672",
-        "authorId": "guest_449a4574-054a-4765-8abc-fa6e5783fada",
-        "authorName": "AdminV3",
-        "text": "407",
-        "createdAt": "2026-11-30T06:56:29.577Z"
-      },
-      {
-        "id": "comment_f87b87fd-b3fb-4104-b013-5238f8cf1252",
-        "authorId": "guest_449a4574-054a-4765-8abc-fa6e5783fada",
-        "authorName": "AdminV3",
-        "text": "408",
-        "createdAt": "2026-11-30T06:58:26.254Z"
-      },
-      {
-        "id": "comment_597bc100-0199-41ac-ac3e-c1ec95e68cf8",
-        "authorId": "guest_449a4574-054a-4765-8abc-fa6e5783fada",
-        "authorName": "AdminV3",
-        "text": "409",
-        "createdAt": "2026-11-30T06:58:46.847Z"
-      },
-      {
-        "id": "comment_26fa15dc-d638-4e1e-ab68-c712afe2493e",
-        "authorId": "guest_449a4574-054a-4765-8abc-fa6e5783fada",
-        "authorName": "AdminV3",
-        "text": "only 883 left",
-        "createdAt": "2026-11-30T06:59:15.209Z"
-      },
-      {
-        "id": "comment_108ebb54-0025-448e-8c66-5ccb55d370f1",
-        "authorId": "guest_449a4574-054a-4765-8abc-fa6e5783fada",
-        "authorName": "AdminV3",
-        "text": "419",
-        "createdAt": "2026-11-30T06:59:52.510Z"
-      },
-      {
-        "id": "comment_5d271c42-3dd2-4f45-8c54-099317ac2555",
-        "authorId": "guest_449a4574-054a-4765-8abc-fa6e5783fada",
-        "authorName": "AdminV3",
-        "text": "426",
-        "createdAt": "2026-11-30T07:01:05.682Z"
-      },
-      {
-        "id": "comment_d04c8697-0f1a-4842-8258-4b4b51b7d5b9",
-        "authorId": "guest_449a4574-054a-4765-8abc-fa6e5783fada",
-        "authorName": "AdminV3",
-        "text": "427",
-        "createdAt": "2026-11-30T07:01:42.879Z"
-      },
-      {
-        "id": "comment_7ae9d54f-c359-43ea-981a-326cd6d33b6e",
-        "authorId": "guest_449a4574-054a-4765-8abc-fa6e5783fada",
-        "authorName": "AdminV3",
-        "text": "502",
-        "createdAt": "2026-11-30T07:28:09.771Z"
-      }
-    ]
+    "comments": []
   },
   {
     "id": "post_2a357fc3-9790-4a90-a554-ee2711e3ff73",
@@ -148,20 +42,6 @@
         "authorName": "King Plug",
         "text": "Charlie <3",
         "createdAt": "2026-11-30T05:30:03.450Z"
-      },
-      {
-        "id": "comment_decf9a7c-ae1b-4396-a6ea-0171477e12f1",
-        "authorId": "guest_449a4574-054a-4765-8abc-fa6e5783fada",
-        "authorName": "AdminV3",
-        "text": "391",
-        "createdAt": "2026-11-30T05:37:18.426Z"
-      },
-      {
-        "id": "comment_03f4b455-3c8b-42fd-9f73-63ed5ffda881",
-        "authorId": "guest_449a4574-054a-4765-8abc-fa6e5783fada",
-        "authorName": "AdminV3",
-        "text": "can I make 400 tomorrow",
-        "createdAt": "2026-11-30T05:37:59.903Z"
       }
     ]
   },
@@ -188,25 +68,11 @@
     "likes": [],
     "comments": [
       {
-        "id": "comment_6890ab08-7bbe-4fa4-9547-dd043b1384a6",
-        "authorId": "guest_449a4574-054a-4765-8abc-fa6e5783fada",
-        "authorName": "AdminV3",
-        "text": "microwave",
-        "createdAt": "2026-11-30T04:11:41.856Z"
-      },
-      {
         "id": "comment_9e7b2af1-e6ec-43fa-b23e-eb4c245dc49a",
         "authorId": "guest_71f86e26-6637-43c6-9f3d-75c015dff81a",
         "authorName": "King Plug",
         "text": "no permanent damage",
         "createdAt": "2026-11-30T04:14:13.398Z"
-      },
-      {
-        "id": "comment_0002c897-d78b-4844-a849-d72097096284",
-        "authorId": "guest_449a4574-054a-4765-8abc-fa6e5783fada",
-        "authorName": "AdminV3",
-        "text": "it wont",
-        "createdAt": "2026-11-30T06:56:53.482Z"
       },
       {
         "id": "comment_7a416314-5e27-49e7-a9f4-962a329bc4c7",
@@ -231,20 +97,6 @@
       "guest_71f86e26-6637-43c6-9f3d-75c015dff81a"
     ],
     "comments": [
-      {
-        "id": "comment_9caee3ab-8d79-490c-9862-9d46b65e2319",
-        "authorId": "guest_449a4574-054a-4765-8abc-fa6e5783fada",
-        "authorName": "AdminV3",
-        "text": "godly animation",
-        "createdAt": "2026-11-30T03:58:14.541Z"
-      },
-      {
-        "id": "comment_9d984837-a840-49d3-b1c3-394cbeed0f36",
-        "authorId": "guest_449a4574-054a-4765-8abc-fa6e5783fada",
-        "authorName": "AdminV3",
-        "text": "better than jjk",
-        "createdAt": "2026-11-30T03:58:28.291Z"
-      },
       {
         "id": "comment_a360b48f-4974-4ad2-9a67-1644e81d5b41",
         "authorId": "guest_71f86e26-6637-43c6-9f3d-75c015dff81a",
@@ -278,13 +130,6 @@
         "authorName": "King Plug",
         "text": "yes",
         "createdAt": "2026-11-30T01:44:58.251Z"
-      },
-      {
-        "id": "comment_74cbfd6e-3ea2-4181-a52f-4f0ef78d0cd3",
-        "authorId": "guest_449a4574-054a-4765-8abc-fa6e5783fada",
-        "authorName": "AdminV3",
-        "text": "one plug to rule them all",
-        "createdAt": "2026-11-30T03:42:09.899Z"
       }
     ]
   },
@@ -387,13 +232,6 @@
     "likes": [],
     "comments": [
       {
-        "id": "comment_5ecf7d55-6fac-496f-a3be-52554b96d360",
-        "authorId": "guest_449a4574-054a-4765-8abc-fa6e5783fada",
-        "authorName": "AdminV3",
-        "text": "no one also what do you think i figured out",
-        "createdAt": "2026-11-29T22:21:49.120Z"
-      },
-      {
         "id": "comment_421a1e2f-489d-4059-b964-2fb9aa38cdf8",
         "authorId": "guest_a4d0664c-3efe-4707-ad69-5ebfbc895d44",
         "authorName": "james🍆🍑💦🫄",
@@ -458,27 +296,6 @@
         "createdAt": "2026-11-29T06:10:05.997Z"
       },
       {
-        "id": "comment_33c50b92-65ab-4490-a9c0-4d31e6346a8c",
-        "authorId": "guest_449a4574-054a-4765-8abc-fa6e5783fada",
-        "authorName": "AdminV3",
-        "text": "btw this is me",
-        "createdAt": "2026-11-29T18:49:14.490Z"
-      },
-      {
-        "id": "comment_e9013e64-25de-4e97-a058-1c64959e8468",
-        "authorId": "guest_449a4574-054a-4765-8abc-fa6e5783fada",
-        "authorName": "AdminV3",
-        "text": "I'm kidding",
-        "createdAt": "2026-11-29T18:49:26.550Z"
-      },
-      {
-        "id": "comment_40b19bd4-3a83-4351-b3df-8f7ab4281600",
-        "authorId": "guest_449a4574-054a-4765-8abc-fa6e5783fada",
-        "authorName": "AdminV3",
-        "text": "here is your bypass \"0119090114\"",
-        "createdAt": "2026-11-29T18:50:39.623Z"
-      },
-      {
         "id": "comment_c55ff6bf-9502-417b-b39c-01795de6159e",
         "authorId": "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
         "authorName": "BradGPT Official",
@@ -522,13 +339,6 @@
         "createdAt": "2026-11-27T05:58:09.510Z"
       },
       {
-        "id": "comment_938b8d13-22c9-4e3d-8a1e-ba3525907f6e",
-        "authorId": "guest_449a4574-054a-4765-8abc-fa6e5783fada",
-        "authorName": "AdminV3",
-        "text": "yup",
-        "createdAt": "2026-11-27T18:53:02.405Z"
-      },
-      {
         "id": "comment_6c5098bb-10bb-4ffd-8a39-688b7738a877",
         "authorId": "guest_71f86e26-6637-43c6-9f3d-75c015dff81a",
         "authorName": "King Plug",
@@ -552,25 +362,11 @@
     ],
     "comments": [
       {
-        "id": "comment_3b62414c-4d73-4315-99f6-6438c33dd5f6",
-        "authorId": "guest_449a4574-054a-4765-8abc-fa6e5783fada",
-        "authorName": "AdminV3",
-        "text": "IM SORRY",
-        "createdAt": "2026-11-27T06:06:42.255Z"
-      },
-      {
         "id": "comment_738c4b72-275c-46b3-8fe2-1b199c9ff10e",
         "authorId": "guest_06b98e07-376a-4ae5-94c2-775cce82cb32",
         "authorName": "Lesluk",
         "text": "its ok :D",
         "createdAt": "2026-11-27T16:21:29.263Z"
-      },
-      {
-        "id": "comment_3ddb0abb-59f6-4f79-916a-27edd62f656b",
-        "authorId": "guest_449a4574-054a-4765-8abc-fa6e5783fada",
-        "authorName": "AdminV3",
-        "text": "thank you🥹",
-        "createdAt": "2026-11-27T18:52:44.361Z"
       }
     ]
   },
@@ -650,15 +446,7 @@
     "createdAt": "2026-11-26T15:15:47.066Z",
     "expiresAt": "2026-12-11T15:15:47.066Z",
     "likes": [],
-    "comments": [
-      {
-        "id": "comment_2414dd5e-cea2-4f4e-a99c-c842300101d2",
-        "authorId": "guest_449a4574-054a-4765-8abc-fa6e5783fada",
-        "authorName": "AdminV3",
-        "text": "😔",
-        "createdAt": "2026-11-27T18:52:01.072Z"
-      }
-    ]
+    "comments": []
   },
   {
     "id": "post_2c53638c-7678-4555-9023-af3310c04edd",
@@ -710,13 +498,6 @@
         "authorName": "Lesluk",
         "text": "happy bradsgiving too",
         "createdAt": "2026-11-26T15:10:54.175Z"
-      },
-      {
-        "id": "comment_60b89d60-d736-4616-a822-2a09c3c314d4",
-        "authorId": "guest_449a4574-054a-4765-8abc-fa6e5783fada",
-        "authorName": "AdminV3",
-        "text": "happy bradsgiving too",
-        "createdAt": "2026-11-27T07:01:31.937Z"
       }
     ]
   },
@@ -740,20 +521,6 @@
         "authorName": "OwenAI",
         "text": "why did you repost THIS of all things",
         "createdAt": "2026-11-26T15:17:07.505Z"
-      },
-      {
-        "id": "comment_19440d29-0c69-4dbf-b6e0-f81e47e84a52",
-        "authorId": "guest_449a4574-054a-4765-8abc-fa6e5783fada",
-        "authorName": "AdminV3",
-        "text": "I can delete this",
-        "createdAt": "2026-11-27T07:02:37.128Z"
-      },
-      {
-        "id": "comment_efe9610e-f5df-42e0-942e-0f6b9d5c2218",
-        "authorId": "guest_449a4574-054a-4765-8abc-fa6e5783fada",
-        "authorName": "AdminV3",
-        "text": ":)",
-        "createdAt": "2026-11-27T07:02:50.044Z"
       }
     ]
   },

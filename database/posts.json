@@ -9,7 +9,15 @@
     "createdAt": "2026-11-30T20:39:08.953Z",
     "expiresAt": "2026-12-15T20:39:08.953Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_5bf0f027-d580-4694-be46-220c8ab135ff",
+        "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
+        "authorName": "george",
+        "text": "i got 15.6 seconds, but i cant prove it ):",
+        "createdAt": "2026-11-30T20:43:09.555Z"
+      }
+    ]
   },
   {
     "id": "post_fd226c46-c7d1-4408-ac30-2a4335c6591b",

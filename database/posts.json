@@ -160,15 +160,7 @@
       "guest_b284b8dd-e898-4e12-974e-7a836427f039",
       "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4"
     ],
-    "comments": [
-      {
-        "id": "comment_8c8eb069-3c48-47b5-9c14-200a6c80fea6",
-        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
-        "authorName": "AdminV4???",
-        "text": "w vid",
-        "createdAt": "2026-11-30T23:30:24.748Z"
-      }
-    ]
+    "comments": []
   },
   {
     "id": "post_04f63dca-8158-4334-a716-33549e03bc89",
@@ -392,13 +384,6 @@
         "authorName": "OfficialEvilLucas",
         "text": "Who is IWalkDownSeniorCitizens?",
         "createdAt": "2026-11-30T22:43:50.631Z"
-      },
-      {
-        "id": "comment_c2c71c2a-4294-4162-a7a0-f029a7addb94",
-        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
-        "authorName": "AdminV4???",
-        "text": "frog",
-        "createdAt": "2026-11-30T23:30:46.356Z"
       }
     ]
   },
@@ -435,13 +420,6 @@
         "authorName": "Chaotic Good",
         "text": "this is hank",
         "createdAt": "2026-11-30T20:54:14.787Z"
-      },
-      {
-        "id": "comment_85a6b3f5-e9ba-4717-ba51-5ddfbcb8e3c3",
-        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
-        "authorName": "AdminV4???",
-        "text": "hi hank",
-        "createdAt": "2026-11-30T23:31:10.781Z"
       }
     ]
   },
@@ -464,13 +442,6 @@
         "authorName": "george",
         "text": "i got 15.6 seconds, but i cant prove it ):",
         "createdAt": "2026-11-30T20:43:09.555Z"
-      },
-      {
-        "id": "comment_c3baebff-afb9-4d4b-a0c7-168460e3d1ce",
-        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
-        "authorName": "AdminV4???",
-        "text": "send it to me",
-        "createdAt": "2026-11-30T23:41:21.660Z"
       }
     ]
   },
@@ -572,13 +543,6 @@
         "authorName": "OfficialEvilLucas",
         "text": "good idea ☭☭☭☭☭",
         "createdAt": "2026-11-30T22:45:47.226Z"
-      },
-      {
-        "id": "comment_86e0a22f-4ef0-4de8-9413-e450dd6021cc",
-        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
-        "authorName": "AdminV4???",
-        "text": "yes",
-        "createdAt": "2026-11-30T23:39:43.127Z"
       }
     ]
   },
@@ -1115,13 +1079,6 @@
         "authorName": "OwenAI",
         "text": "guys I'm not actually a communist btw I'm just a larper 😔",
         "createdAt": "2026-11-30T18:00:12.988Z"
-      },
-      {
-        "id": "comment_18baab29-4ac9-48d7-a976-67b276593465",
-        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
-        "authorName": "AdminV4???",
-        "text": "☭☭☭☭☭☭☭☭☭☭☭☭☭☭☭☭☭☭☭☭☭☭☭☭☭☭☭☭☭☭☭☭☭☭☭☭☭☭☭☭☭☭☭ same I'm an anarchist",
-        "createdAt": "2026-11-30T23:36:04.834Z"
       }
     ]
   },
@@ -1394,13 +1351,6 @@
       "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c"
     ],
     "comments": [
-      {
-        "id": "comment_3269d637-a3c6-42d9-bf9e-e16f680cbdd1",
-        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
-        "authorName": "AdminV4???",
-        "text": "1",
-        "createdAt": "2026-11-30T17:38:54.107Z"
-      },
       {
         "id": "comment_4ab8ff5b-2049-4ae0-a532-689d32b25276",
         "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
@@ -1797,13 +1747,6 @@
     "likes": [],
     "comments": [
       {
-        "id": "comment_1181d032-fbc1-4a7f-9591-edf1edcf2b87",
-        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
-        "authorName": "AdminV4???",
-        "text": "long live king plug",
-        "createdAt": "2026-11-30T01:36:34.192Z"
-      },
-      {
         "id": "comment_5609b007-108e-4bb2-af9b-e24ea04daef6",
         "authorId": "guest_71f86e26-6637-43c6-9f3d-75c015dff81a",
         "authorName": "King Plug",
@@ -1831,25 +1774,11 @@
         "createdAt": "2026-11-30T01:32:14.585Z"
       },
       {
-        "id": "comment_1866b173-ecd7-4b69-9675-5e79c09519ef",
-        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
-        "authorName": "AdminV4???",
-        "text": "lmao",
-        "createdAt": "2026-11-30T01:34:51.574Z"
-      },
-      {
         "id": "comment_f09271e8-8264-406b-9711-d7e414a00f80",
         "authorId": "guest_71f86e26-6637-43c6-9f3d-75c015dff81a",
         "authorName": "King Plug",
         "text": "that's not THAT good of a reason",
         "createdAt": "2026-11-30T01:39:23.190Z"
-      },
-      {
-        "id": "comment_16539488-8911-4eab-be07-7f3794c3b3e5",
-        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
-        "authorName": "AdminV4???",
-        "text": "but isn't it",
-        "createdAt": "2026-11-30T01:47:16.590Z"
       },
       {
         "id": "comment_8462ea8a-d58a-4702-a2ae-375738d77650",
@@ -1930,13 +1859,6 @@
         "authorName": "ihatepissandshit",
         "text": "idfk",
         "createdAt": "2026-11-30T14:55:33.295Z"
-      },
-      {
-        "id": "comment_9a63ad23-af49-4cc6-98c8-75c5f4ed28ba",
-        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
-        "authorName": "AdminV4???",
-        "text": "IM OLIVER!??!?!?!?!?!?!!?",
-        "createdAt": "2026-11-30T23:16:17.984Z"
       }
     ]
   },
@@ -1960,13 +1882,6 @@
         "authorName": "OfficialEvilLucas",
         "text": "ban him bradley",
         "createdAt": "2026-11-29T15:59:53.573Z"
-      },
-      {
-        "id": "comment_745c1b96-eecf-47ee-8134-a65166b0dc57",
-        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
-        "authorName": "AdminV4???",
-        "text": "I thought he was already",
-        "createdAt": "2026-11-29T18:44:17.367Z"
       },
       {
         "id": "comment_6ee326fb-edc9-4a1f-b433-1e06f63abed9",
@@ -2040,13 +1955,6 @@
     ],
     "comments": [
       {
-        "id": "comment_9c083f52-93b0-452d-8a1e-3894bd5ee8f8",
-        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
-        "authorName": "AdminV4???",
-        "text": "yay",
-        "createdAt": "2026-11-27T05:58:09.510Z"
-      },
-      {
         "id": "comment_6c5098bb-10bb-4ffd-8a39-688b7738a877",
         "authorId": "guest_71f86e26-6637-43c6-9f3d-75c015dff81a",
         "authorName": "King Plug",
@@ -2119,13 +2027,6 @@
         "authorName": "OwenAI",
         "text": "its not even him",
         "createdAt": "2026-11-26T23:25:46.628Z"
-      },
-      {
-        "id": "comment_6dedcfb4-2be1-41b2-b1df-968e818d4141",
-        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
-        "authorName": "AdminV4???",
-        "text": "lol",
-        "createdAt": "2026-11-27T05:59:31.896Z"
       }
     ]
   },

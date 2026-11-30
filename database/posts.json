@@ -9,7 +9,15 @@
     "createdAt": "2026-11-30T15:04:00.956Z",
     "expiresAt": "2026-12-15T15:04:00.956Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_694a4b87-1a69-45db-9fa7-29bab8d995c6",
+        "authorId": "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
+        "authorName": "BradGPT Official",
+        "text": "who even are you",
+        "createdAt": "2026-11-30T15:16:03.813Z"
+      }
+    ]
   },
   {
     "id": "post_79707380-6710-4873-80e7-346df4632ea4",

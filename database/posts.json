@@ -230,28 +230,6 @@
     ]
   },
   {
-    "id": "post_d802f7da-d965-478e-afcb-eb5b8d320a8b",
-    "authorId": "guest_449a4574-054a-4765-8abc-fa6e5783fada",
-    "authorName": "AdminV3",
-    "caption": "",
-    "imageUrl": "",
-    "videoUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/video_1796011629065_28kkj6d.webm",
-    "createdAt": "2026-11-30T04:07:12.931Z",
-    "expiresAt": "2026-12-15T04:07:12.931Z",
-    "likes": [
-      "guest_71f86e26-6637-43c6-9f3d-75c015dff81a"
-    ],
-    "comments": [
-      {
-        "id": "comment_58006506-956c-41e1-90be-0b93bce1bc0d",
-        "authorId": "guest_71f86e26-6637-43c6-9f3d-75c015dff81a",
-        "authorName": "King Plug",
-        "text": "WWWWW",
-        "createdAt": "2026-11-30T04:09:00.173Z"
-      }
-    ]
-  },
-  {
     "id": "post_0246aa5f-45ab-41b5-9862-92aa13642514",
     "authorId": "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
     "authorName": "BradGPT Official",

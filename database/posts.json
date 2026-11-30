@@ -16,6 +16,13 @@
         "authorName": "AdminV3",
         "text": "427/1325",
         "createdAt": "2026-11-30T07:04:53.270Z"
+      },
+      {
+        "id": "comment_5a50fd86-1e21-4a22-b0b8-8ef2e4cc9c07",
+        "authorId": "guest_449a4574-054a-4765-8abc-fa6e5783fada",
+        "authorName": "AdminV3",
+        "text": "431/1325",
+        "createdAt": "2026-11-30T07:05:44.452Z"
       }
     ]
   },

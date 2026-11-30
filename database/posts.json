@@ -21,7 +21,15 @@
     "createdAt": "2026-11-30T18:19:17.947Z",
     "expiresAt": "2026-12-15T18:19:17.947Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_68656180-cc95-4752-bc9b-0f23d9cdcab2",
+        "authorId": "guest_88355f7a-df5d-4560-8ea1-3057fc30eee9",
+        "authorName": "TheBlender",
+        "text": "Get ur fah ah off the games",
+        "createdAt": "2026-11-30T18:39:42.903Z"
+      }
+    ]
   },
   {
     "id": "post_71a78613-bf8b-429c-b3c8-8afe88f66e26",

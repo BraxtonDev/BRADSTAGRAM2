@@ -9,7 +9,15 @@
     "createdAt": "2026-11-30T17:47:24.003Z",
     "expiresAt": "2026-12-15T17:47:24.003Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_1796060887773",
+        "authorId": "guest_6c3cd9a8-a88d-4ba0-bd1d-dc32ae22b665",
+        "authorName": "One peice Ohio verity",
+        "text": "I was not a larper because I got the beta version and I was oline before Thanksgiving break",
+        "createdAt": "2026-11-30T17:48:07.773Z"
+      }
+    ]
   },
   {
     "id": "post_fe141dbf-57dd-4181-8bd1-b1000e1ecd21",

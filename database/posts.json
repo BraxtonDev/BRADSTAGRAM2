@@ -68,6 +68,13 @@
         "authorName": "King Plug",
         "text": "nonoononon",
         "createdAt": "2026-11-30T16:05:25.757Z"
+      },
+      {
+        "id": "comment_ec25f107-69b6-428a-9374-bd1e5717ef3f",
+        "authorId": "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
+        "authorName": "BradGPT Official",
+        "text": "that would get Rid of like half of everyone",
+        "createdAt": "2026-11-30T16:10:52.690Z"
       }
     ]
   },

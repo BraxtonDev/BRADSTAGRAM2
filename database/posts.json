@@ -128,7 +128,15 @@
     "likes": [
       "guest_88355f7a-df5d-4560-8ea1-3057fc30eee9"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_e3c6b2fe-0fc5-4b3d-9f6f-b8f30aba33ae",
+        "authorId": "guest_fd356835-64a8-433d-adc6-33750ba8ad50",
+        "authorName": "Chaotic Good",
+        "text": "YOOOOOO plug me",
+        "createdAt": "2026-11-30T20:40:57.230Z"
+      }
+    ]
   },
   {
     "id": "post_6ca7298d-f613-4444-8699-db674f31614d",

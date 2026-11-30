@@ -9,7 +9,15 @@
     "createdAt": "2026-11-30T18:13:09.982Z",
     "expiresAt": "2026-12-15T18:13:09.982Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_1796062405665",
+        "authorId": "guest_8afdf4ca-4d1b-4e16-9c96-885b2f2529bc",
+        "authorName": "whiteahnih",
+        "text": "hell no!!!!!!",
+        "createdAt": "2026-11-30T18:13:25.665Z"
+      }
+    ]
   },
   {
     "id": "post_fd88d912-d732-4ed8-8f7c-58e14975ca12",

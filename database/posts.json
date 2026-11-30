@@ -21,7 +21,15 @@
     "createdAt": "2026-11-30T16:02:55.273Z",
     "expiresAt": "2026-12-15T16:02:55.273Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_1796054845708",
+        "authorId": "guest_de2876ea-9d4a-4493-9e3c-5a61f8104576",
+        "authorName": "PCdemon_X",
+        "text": "idk anal?",
+        "createdAt": "2026-11-30T16:07:25.708Z"
+      }
+    ]
   },
   {
     "id": "post_c26cefe6-e46c-4da1-b204-fe80ea34339e",

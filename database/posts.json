@@ -747,6 +747,13 @@
         "authorName": "person",
         "text": "so tuff bro",
         "createdAt": "2026-11-30T18:44:48.616Z"
+      },
+      {
+        "id": "comment_2d90094c-0e34-414d-869d-a2195007c46c",
+        "authorId": "guest_fd356835-64a8-433d-adc6-33750ba8ad50",
+        "authorName": "Chaotic Good",
+        "text": "8",
+        "createdAt": "2026-11-30T20:43:54.663Z"
       }
     ]
   },

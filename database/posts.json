@@ -11,7 +11,15 @@
     "likes": [
       "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_095407d2-b465-4d29-b262-9b9688132f45",
+        "authorId": "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
+        "authorName": "BradGPT Official",
+        "text": "\"some are more equal than others\"",
+        "createdAt": "2026-11-30T17:55:54.807Z"
+      }
+    ]
   },
   {
     "id": "post_40e56677-b506-4fa6-bf1c-391ad2666252",

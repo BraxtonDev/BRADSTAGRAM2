@@ -127,6 +127,13 @@
         "authorName": "asian",
         "text": "AHH",
         "createdAt": "2026-11-30T17:09:13.292Z"
+      },
+      {
+        "id": "comment_adb1e804-e55b-4457-a338-a873381e9e88",
+        "authorId": "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
+        "authorName": "OfficialEvilLucas",
+        "text": "Main character syndrome central",
+        "createdAt": "2026-11-30T17:11:27.352Z"
       }
     ]
   },

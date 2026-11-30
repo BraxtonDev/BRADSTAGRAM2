@@ -29,7 +29,15 @@
     "createdAt": "2026-11-30T20:20:35.090Z",
     "expiresAt": "2026-12-15T20:20:35.090Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_7243c78a-515b-4ef0-adcb-7d237574aa0f",
+        "authorId": "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
+        "authorName": "JoseHATESBOOKS",
+        "text": "REST IN PEACE MATEO, L TRAITOR",
+        "createdAt": "2026-11-30T20:22:30.822Z"
+      }
+    ]
   },
   {
     "id": "post_84d0e1dc-3e7f-4e5d-a5eb-c9567fa1cfcb",

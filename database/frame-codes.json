@@ -26,9 +26,9 @@
       "createdAt": "2026-11-27T01:23:28.147Z"
     },
     {
-      "code": "QMMV-XLFN",
+      "code": "NBLE-88M9",
       "color": "rose",
-      "createdAt": "2026-11-27T01:23:28.147Z"
+      "createdAt": "2026-11-30T17:50:00.389Z"
     },
     {
       "code": "ENK3-378M",
@@ -41,6 +41,13 @@
       "createdAt": "2026-11-27T01:23:28.147Z"
     }
   ],
-  "used": [],
-  "updatedAt": "2026-11-27T01:23:28.154Z"
+  "used": [
+    {
+      "code": "QMMV-XLFN",
+      "color": "rose",
+      "by": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+      "at": "2026-11-30T17:50:00.389Z"
+    }
+  ],
+  "updatedAt": "2026-11-30T17:50:00.389Z"
 }

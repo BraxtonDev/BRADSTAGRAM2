@@ -9,7 +9,15 @@
     "createdAt": "2026-11-30T04:28:08.354Z",
     "expiresAt": "2026-12-15T04:28:08.354Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_ea96f9a4-4283-42e3-9082-4dc27967ad50",
+        "authorId": "guest_449a4574-054a-4765-8abc-fa6e5783fada",
+        "authorName": "AdminV3",
+        "text": "do you think I can hit 50",
+        "createdAt": "2026-11-30T04:28:45.391Z"
+      }
+    ]
   },
   {
     "id": "post_df01aceb-1f27-4070-93ed-f0ad1757174b",

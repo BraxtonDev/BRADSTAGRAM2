@@ -11,7 +11,15 @@
     "likes": [
       "guest_71f86e26-6637-43c6-9f3d-75c015dff81a"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_58006506-956c-41e1-90be-0b93bce1bc0d",
+        "authorId": "guest_71f86e26-6637-43c6-9f3d-75c015dff81a",
+        "authorName": "King Plug",
+        "text": "WWWWW",
+        "createdAt": "2026-11-30T04:09:00.173Z"
+      }
+    ]
   },
   {
     "id": "post_0246aa5f-45ab-41b5-9862-92aa13642514",

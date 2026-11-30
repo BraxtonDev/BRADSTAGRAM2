@@ -39,6 +39,66 @@
       "code": "C9S8-UQX6",
       "color": "sunset",
       "createdAt": "2026-11-27T01:23:28.147Z"
+    },
+    {
+      "code": "4YNW-BB9D",
+      "color": "lime",
+      "createdAt": "2026-11-30T22:29:41.915Z"
+    },
+    {
+      "code": "QXT3-XDSD",
+      "color": "sky",
+      "createdAt": "2026-11-30T22:29:41.915Z"
+    },
+    {
+      "code": "VWML-YLU8",
+      "color": "indigo",
+      "createdAt": "2026-11-30T22:29:41.915Z"
+    },
+    {
+      "code": "B5WR-VWRE",
+      "color": "magenta",
+      "createdAt": "2026-11-30T22:29:41.915Z"
+    },
+    {
+      "code": "ZVGC-B2CN",
+      "color": "coral",
+      "createdAt": "2026-11-30T22:29:41.915Z"
+    },
+    {
+      "code": "7PBY-625P",
+      "color": "bronze",
+      "createdAt": "2026-11-30T22:29:41.915Z"
+    },
+    {
+      "code": "DVN7-RZQB",
+      "color": "silver",
+      "createdAt": "2026-11-30T22:29:41.915Z"
+    },
+    {
+      "code": "NAAY-LJ4B",
+      "color": "onyx",
+      "createdAt": "2026-11-30T22:29:41.915Z"
+    },
+    {
+      "code": "6Z7U-9HDQ",
+      "color": "ice",
+      "createdAt": "2026-11-30T22:29:41.915Z"
+    },
+    {
+      "code": "PUPS-3XZE",
+      "color": "plum",
+      "createdAt": "2026-11-30T22:29:41.915Z"
+    },
+    {
+      "code": "TNFR-6J2K",
+      "color": "peach",
+      "createdAt": "2026-11-30T22:29:41.915Z"
+    },
+    {
+      "code": "7QH9-NS3D",
+      "color": "mocha",
+      "createdAt": "2026-11-30T22:29:41.915Z"
     }
   ],
   "used": [
@@ -55,5 +115,5 @@
       "at": "2026-11-30T17:50:00.389Z"
     }
   ],
-  "updatedAt": "2026-11-30T17:50:54.390Z"
+  "updatedAt": "2026-11-30T22:29:41.915Z"
 }

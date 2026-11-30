@@ -50,6 +50,13 @@
         "authorName": "The blob man",
         "text": "#larper",
         "createdAt": "2026-11-30T23:21:26.054Z"
+      },
+      {
+        "id": "comment_1796081178545",
+        "authorId": "guest_5dd0d5f4-f06b-4692-bb6c-f3bb56bb3a24",
+        "authorName": "Bradrot",
+        "text": "?",
+        "createdAt": "2026-11-30T23:26:18.545Z"
       }
     ]
   },

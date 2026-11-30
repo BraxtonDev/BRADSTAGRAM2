@@ -254,6 +254,13 @@
         "authorName": "Guest",
         "text": "i hate bradly",
         "createdAt": "2026-11-30T15:58:15.575Z"
+      },
+      {
+        "id": "comment_287f437c-53ff-4b0f-9d80-d30e14d5bf94",
+        "authorId": "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
+        "authorName": "OfficialEvilLucas",
+        "text": "To Guest: Change your name. You spelled \"Bradley\" wrong. You have bad judgement.",
+        "createdAt": "2026-11-30T16:48:43.564Z"
       }
     ]
   },

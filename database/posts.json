@@ -158,40 +158,6 @@
     ]
   },
   {
-    "id": "post_890dd58f-e920-434b-8b9f-69a738bca0be",
-    "authorId": "guest_449a4574-054a-4765-8abc-fa6e5783fada",
-    "authorName": "AdminV3",
-    "caption": "",
-    "imageUrl": "",
-    "videoUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/video_1796012157171_3n0t5s5.webm",
-    "createdAt": "2026-11-30T04:15:59.973Z",
-    "expiresAt": "2026-12-15T04:15:59.973Z",
-    "likes": [],
-    "comments": [
-      {
-        "id": "comment_f75708ca-9ec2-44e0-91e6-cf4fcc427962",
-        "authorId": "guest_71f86e26-6637-43c6-9f3d-75c015dff81a",
-        "authorName": "King Plug",
-        "text": "I can't reply to that post either",
-        "createdAt": "2026-11-30T04:16:46.039Z"
-      },
-      {
-        "id": "comment_d660d88b-84a2-4c4f-b128-ce950181f3fc",
-        "authorId": "guest_449a4574-054a-4765-8abc-fa6e5783fada",
-        "authorName": "AdminV3",
-        "text": "😭 how much farther can i go",
-        "createdAt": "2026-11-30T04:18:51.881Z"
-      },
-      {
-        "id": "comment_fe0faa86-ae3d-4541-a51e-02fe7a5d0a9d",
-        "authorId": "guest_71f86e26-6637-43c6-9f3d-75c015dff81a",
-        "authorName": "King Plug",
-        "text": "o no",
-        "createdAt": "2026-11-30T04:20:20.469Z"
-      }
-    ]
-  },
-  {
     "authorId": "guest_449a4574-054a-4765-8abc-fa6e5783fada",
     "authorName": "AdminV3",
     "caption": "oh no I think I did deleat something",

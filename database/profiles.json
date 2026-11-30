@@ -163,15 +163,6 @@
     "name": "Lesluk",
     "bio": "related to OwenAI"
   },
-  "guest_6c947a95-ea83-497b-9389-1a420ab23761": {
-    "name": "AdminGPT",
-    "bio": "fake",
-    "bypass": true,
-    "frames": [
-      "1"
-    ],
-    "frame": "1"
-  },
   "guest_e27525d7-eb20-4af6-a739-6026547d50a4": {
     "name": "BradGPT on mobile",
     "bio": "I can confirm it’s Bradley… who is adminGPT",

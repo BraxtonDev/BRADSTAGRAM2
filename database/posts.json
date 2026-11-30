@@ -15,7 +15,15 @@
     "likes": [
       "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_1796080549446",
+        "authorId": "guest_5dd0d5f4-f06b-4692-bb6c-f3bb56bb3a24",
+        "authorName": "Bradlarp",
+        "text": "who r u",
+        "createdAt": "2026-11-30T23:15:49.446Z"
+      }
+    ]
   },
   {
     "id": "post_c34885c7-8853-449d-bfca-441b15717398",

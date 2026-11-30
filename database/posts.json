@@ -23,6 +23,13 @@
         "authorName": "King Plug",
         "text": "I'll put money you can make it to 65",
         "createdAt": "2026-11-30T04:32:40.267Z"
+      },
+      {
+        "id": "comment_3fea3e92-e26b-460d-bf7d-6195754c2146",
+        "authorId": "guest_449a4574-054a-4765-8abc-fa6e5783fada",
+        "authorName": "AdminV3",
+        "text": "45",
+        "createdAt": "2026-11-30T04:33:29.932Z"
       }
     ]
   },

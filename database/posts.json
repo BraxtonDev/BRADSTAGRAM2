@@ -11,7 +11,15 @@
     "likes": [
       "guest_b284b8dd-e898-4e12-974e-7a836427f039"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_7dbff89c-a1d5-4b72-bd30-29029b8ba726",
+        "authorId": "guest_b284b8dd-e898-4e12-974e-7a836427f039",
+        "authorName": "uncle ekber (NICHE)",
+        "text": "🔑🔑🔑💔💔💔🕊️🕊️🕊️😭😭😭UNCLE EKBER HAS ARRIVED",
+        "createdAt": "2026-11-30T22:41:58.814Z"
+      }
+    ]
   },
   {
     "id": "post_17c20e59-ef75-4ae5-8fcb-6c3253142db5",

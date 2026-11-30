@@ -1,61 +1,5 @@
 [
   {
-    "id": "post_854bcff0-5238-40be-81f1-24861417b80e",
-    "authorId": "guest_4422fe52-cc76-4a51-b9cf-a4c7ae822518",
-    "authorName": "THE guest",
-    "caption": "would u rather shit in the sink or sink in the shit",
-    "imageUrl": "",
-    "videoUrl": "",
-    "createdAt": "2026-11-30T16:41:43.890Z",
-    "expiresAt": "2026-12-15T16:41:43.890Z",
-    "likes": [],
-    "comments": []
-  },
-  {
-    "id": "post_5740f2d1-c86a-4017-9738-3f17a7895635",
-    "authorId": "guest_4422fe52-cc76-4a51-b9cf-a4c7ae822518",
-    "authorName": "THE guest",
-    "caption": "pov when i am bradly and i am brad",
-    "imageUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/post_1796056845083_kbh7z5g.jpg",
-    "videoUrl": "",
-    "createdAt": "2026-11-30T16:40:46.613Z",
-    "expiresAt": "2026-12-15T16:40:46.613Z",
-    "likes": [],
-    "comments": [
-      {
-        "id": "comment_0a48cce2-2c61-45f9-ad81-5005e78b2dde",
-        "authorId": "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
-        "authorName": "BradGPT Official",
-        "text": "say bye bye to all your posts",
-        "createdAt": "2026-11-30T16:41:27.703Z"
-      }
-    ]
-  },
-  {
-    "id": "post_b62445e8-6012-4289-8fcb-790588e4c122",
-    "authorId": "guest_4422fe52-cc76-4a51-b9cf-a4c7ae822518",
-    "authorName": "THE guest",
-    "caption": "im a emo guest i hae everyone they bad",
-    "imageUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/post_1796056687995_lts2s16.jpg",
-    "videoUrl": "",
-    "createdAt": "2026-11-30T16:38:09.630Z",
-    "expiresAt": "2026-12-15T16:38:09.630Z",
-    "likes": [],
-    "comments": []
-  },
-  {
-    "id": "post_ab3d91df-34e0-4b77-8a72-d250d6cb4e0d",
-    "authorId": "guest_4422fe52-cc76-4a51-b9cf-a4c7ae822518",
-    "authorName": "THE guest",
-    "caption": "saminimina eh eh waka waka eh eh saminamina alakaywa is tie fo adfrika #mommylife",
-    "imageUrl": "",
-    "videoUrl": "",
-    "createdAt": "2026-11-30T16:28:19.038Z",
-    "expiresAt": "2026-12-15T16:28:19.038Z",
-    "likes": [],
-    "comments": []
-  },
-  {
     "id": "post_071dd88a-8f46-4993-84ff-35d173d57c23",
     "authorId": "guest_71f86e26-6637-43c6-9f3d-75c015dff81a",
     "authorName": "King Plug",
@@ -74,18 +18,6 @@
         "createdAt": "2026-11-30T16:29:59.957Z"
       }
     ]
-  },
-  {
-    "id": "post_f246d0e9-a3b1-4145-b050-902c8bf76486",
-    "authorId": "guest_4422fe52-cc76-4a51-b9cf-a4c7ae822518",
-    "authorName": "Guest",
-    "caption": "someone genderbend bradly",
-    "imageUrl": "",
-    "videoUrl": "",
-    "createdAt": "2026-11-30T16:07:54.360Z",
-    "expiresAt": "2026-12-15T16:07:54.360Z",
-    "likes": [],
-    "comments": []
   },
   {
     "id": "post_ad01e08c-b8f5-458f-831a-0bcbd38a6521",
@@ -205,33 +137,6 @@
     "expiresAt": "2026-12-15T16:00:25.421Z",
     "likes": [],
     "comments": []
-  },
-  {
-    "id": "post_32a6e7ea-6293-4e3f-88fd-e1917c633553",
-    "authorId": "guest_4422fe52-cc76-4a51-b9cf-a4c7ae822518",
-    "authorName": "Guest",
-    "caption": "banyan? more like footyan                bc hes a has feet",
-    "imageUrl": "",
-    "videoUrl": "",
-    "createdAt": "2026-11-30T15:59:35.223Z",
-    "expiresAt": "2026-12-15T15:59:35.223Z",
-    "likes": [],
-    "comments": [
-      {
-        "id": "comment_f50e7713-aaa9-43c2-bbcf-d0e0de1375f9",
-        "authorId": "guest_71f86e26-6637-43c6-9f3d-75c015dff81a",
-        "authorName": "King Plug",
-        "text": "That's 'King Plug' to you!",
-        "createdAt": "2026-11-30T16:05:00.425Z"
-      },
-      {
-        "id": "comment_1796054935000",
-        "authorId": "guest_4422fe52-cc76-4a51-b9cf-a4c7ae822518",
-        "authorName": "Guest",
-        "text": "im guest",
-        "createdAt": "2026-11-30T16:08:55.000Z"
-      }
-    ]
   },
   {
     "id": "post_87eef992-0157-44eb-bf7f-32b45cc80bb9",

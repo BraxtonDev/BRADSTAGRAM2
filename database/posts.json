@@ -11,7 +11,15 @@
     "likes": [
       "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_9caee3ab-8d79-490c-9862-9d46b65e2319",
+        "authorId": "guest_449a4574-054a-4765-8abc-fa6e5783fada",
+        "authorName": "AdminV3",
+        "text": "godly animation",
+        "createdAt": "2026-11-30T03:58:14.541Z"
+      }
+    ]
   },
   {
     "id": "post_848f1311-5412-47a5-9b63-e600936c7c0a",

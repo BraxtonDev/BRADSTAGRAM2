@@ -210,7 +210,15 @@
     "likes": [
       "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_3269d637-a3c6-42d9-bf9e-e16f680cbdd1",
+        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
+        "authorName": "foot licker",
+        "text": "1",
+        "createdAt": "2026-11-30T17:38:54.107Z"
+      }
+    ]
   },
   {
     "id": "post_071dd88a-8f46-4993-84ff-35d173d57c23",

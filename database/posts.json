@@ -45,6 +45,13 @@
         "authorName": "JoseHATESBOOKS",
         "text": "idk gng",
         "createdAt": "2026-11-30T20:52:49.180Z"
+      },
+      {
+        "id": "comment_3d104887-c977-4f2c-bf5b-a9cbc3a1e9f5",
+        "authorId": "guest_fd356835-64a8-433d-adc6-33750ba8ad50",
+        "authorName": "Chaotic Good",
+        "text": "this is hank",
+        "createdAt": "2026-11-30T20:54:14.787Z"
       }
     ]
   },

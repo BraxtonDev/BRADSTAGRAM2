@@ -33,7 +33,15 @@
     "createdAt": "2026-11-30T20:36:08.119Z",
     "expiresAt": "2026-12-15T20:36:08.119Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_eebfdca6-598f-41cd-841d-ccc37f2d76c7",
+        "authorId": "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
+        "authorName": "JoseHATESBOOKS",
+        "text": "whattttt??????????????????????",
+        "createdAt": "2026-11-30T20:42:16.605Z"
+      }
+    ]
   },
   {
     "id": "post_d9f8766e-5ec4-4ea5-b9f7-fcbfdd25ee0d",

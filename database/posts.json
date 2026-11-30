@@ -383,6 +383,13 @@
         "authorName": "Chaotic Good",
         "text": "this is hank",
         "createdAt": "2026-11-30T20:54:14.787Z"
+      },
+      {
+        "id": "comment_85a6b3f5-e9ba-4717-ba51-5ddfbcb8e3c3",
+        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
+        "authorName": "foot licker",
+        "text": "hi hank",
+        "createdAt": "2026-11-30T23:31:10.781Z"
       }
     ]
   },

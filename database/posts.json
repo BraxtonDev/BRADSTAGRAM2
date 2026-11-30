@@ -23,7 +23,15 @@
     "likes": [
       "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_7a23ea2b-04d4-464f-8167-4a46405d763c",
+        "authorId": "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
+        "authorName": "BradGPT Official",
+        "text": "i think I could figure that out",
+        "createdAt": "2026-11-30T15:15:27.226Z"
+      }
+    ]
   },
   {
     "id": "post_a01139cf-e189-49b5-a38a-593e6afdc275",

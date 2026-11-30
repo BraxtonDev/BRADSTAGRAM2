@@ -345,6 +345,13 @@
         "authorName": "AdminV3",
         "text": "71",
         "createdAt": "2026-11-30T04:53:05.376Z"
+      },
+      {
+        "id": "comment_f2736c01-8938-4172-9827-16aa84ba96c3",
+        "authorId": "guest_449a4574-054a-4765-8abc-fa6e5783fada",
+        "authorName": "AdminV3",
+        "text": "72",
+        "createdAt": "2026-11-30T04:53:14.896Z"
       }
     ]
   },

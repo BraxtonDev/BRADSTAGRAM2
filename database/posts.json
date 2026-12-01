@@ -54,7 +54,15 @@
       "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
       "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_b2327e5a-b547-4051-8df2-736b506de070",
+        "authorId": "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
+        "authorName": "OfficialEvilLucas",
+        "text": "Woah nice. Is Owen working with you? Can me and Owen make some music for the game?",
+        "createdAt": "2026-12-01T00:05:07.198Z"
+      }
+    ]
   },
   {
     "id": "post_c3dbaaf8-4e1d-4c17-83da-8db5e78c9ce7",

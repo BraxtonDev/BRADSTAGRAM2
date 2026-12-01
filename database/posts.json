@@ -2219,7 +2219,15 @@
     "createdAt": "2026-11-30T18:17:39.880Z",
     "expiresAt": "2026-12-15T18:17:39.880Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_a039a7e2-d138-42e2-a017-7cc46b26f82f",
+        "authorId": "guest_c8c629c3-37bb-46b9-8d60-f8c832d90a90",
+        "authorName": "NOIGED",
+        "text": "yaaaa",
+        "createdAt": "2026-12-01T19:23:09.331Z"
+      }
+    ]
   },
   {
     "id": "post_2e51cc86-0699-47ae-9bcd-d78d6f600e5b",

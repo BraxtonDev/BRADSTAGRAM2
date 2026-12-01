@@ -76,7 +76,15 @@
       "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
       "guest_f978a0b6-c051-4f66-a7e6-a02d62a5d1bb"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_1796158758767",
+        "authorId": "guest_f978a0b6-c051-4f66-a7e6-a02d62a5d1bb",
+        "authorName": "Craig6767676",
+        "text": "w gideon",
+        "createdAt": "2026-12-01T20:59:18.767Z"
+      }
+    ]
   },
   {
     "id": "post_6eb88978-0b58-4547-a27d-a2d54e798cfb",

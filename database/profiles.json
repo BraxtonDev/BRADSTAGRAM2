@@ -30,7 +30,8 @@
     "frames": [
       "gold"
     ],
-    "frame": "gold"
+    "frame": "gold",
+    "bypass": true
   },
   "guest_2aa61795-a206-44b9-a96d-65c1a3df3c4d": {
     "name": "PrinceofGlobia",

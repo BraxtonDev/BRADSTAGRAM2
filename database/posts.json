@@ -32,6 +32,13 @@
         "authorName": "Channel BGPT News",
         "text": "so scary",
         "createdAt": "2026-12-01T00:06:09.384Z"
+      },
+      {
+        "id": "comment_bffcaf10-2f84-40df-9938-fe3284d184aa",
+        "authorId": "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
+        "authorName": "OfficialEvilLucas",
+        "text": "Who is Channel BGPT News? Is Bradley just making a bunch of random accounts?",
+        "createdAt": "2026-12-01T00:07:25.583Z"
       }
     ]
   },

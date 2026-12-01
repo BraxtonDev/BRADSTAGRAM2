@@ -1520,7 +1520,15 @@
       "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
       "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_9d23e79b-e28e-4d28-8feb-f1d0675737e7",
+        "authorId": "guest_c8c629c3-37bb-46b9-8d60-f8c832d90a90",
+        "authorName": "NOIGED",
+        "text": "very funny",
+        "createdAt": "2026-12-01T18:52:18.362Z"
+      }
+    ]
   },
   {
     "id": "post_176f1339-6d48-44f8-a95f-874e15ff85a2",

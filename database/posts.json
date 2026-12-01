@@ -164,7 +164,15 @@
       "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e",
       "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_c99de2e2-dd73-4304-b25c-3db6a5034733",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "authorName": "OwenAI",
+        "text": "yes WE are ☭",
+        "createdAt": "2026-12-01T16:39:23.876Z"
+      }
+    ]
   },
   {
     "id": "post_06a132ea-db01-4b13-b1df-a925930e9652",

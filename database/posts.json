@@ -61,7 +61,16 @@
     "likes": [
       "guest_f7f606d6-d05d-42f0-99be-7a0f797f4aef"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_0174f9e9-a83d-4d4d-af0f-aaf6f4c0f220",
+        "authorId": "guest_bd596037-c909-44fa-8e86-fafa4b98d712",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "FEMSHIDOUGOON",
+        "text": "are you like an actual real person",
+        "createdAt": "2026-12-01T21:05:50.017Z"
+      }
+    ]
   },
   {
     "id": "post_59404e06-17e6-4fe8-a9d2-1ebaea85e1cf",

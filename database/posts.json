@@ -51,7 +51,15 @@
     "likes": [
       "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_ff8a4126-d075-44c4-af6a-f84c9a485e85",
+        "authorId": "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
+        "authorName": "OfficialEvilLucas",
+        "text": "niche",
+        "createdAt": "2026-12-01T03:47:27.255Z"
+      }
+    ]
   },
   {
     "id": "post_a45bcba6-637a-4bed-8a80-d79274de87e1",

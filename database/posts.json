@@ -9,7 +9,16 @@
     "createdAt": "2026-12-01T20:31:59.498Z",
     "expiresAt": "2026-12-16T20:31:59.498Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_b135ffdf-f644-47b0-8403-a9aa4465654a",
+        "authorId": "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "JoseIsRealChinese",
+        "text": "check google drive",
+        "createdAt": "2026-12-01T20:34:16.737Z"
+      }
+    ]
   },
   {
     "id": "post_225e6ab5-12f4-4df8-a93c-a2b844e1a07e",

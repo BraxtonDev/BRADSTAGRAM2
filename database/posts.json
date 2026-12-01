@@ -15,7 +15,15 @@
     "likes": [
       "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_1796145973762",
+        "authorId": "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b",
+        "authorName": "ihateoliver",
+        "text": "how do i follow",
+        "createdAt": "2026-12-01T17:26:13.762Z"
+      }
+    ]
   },
   {
     "id": "post_79f2d91e-9160-48a8-839f-5464a668b3f8",

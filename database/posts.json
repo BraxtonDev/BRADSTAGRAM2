@@ -68,7 +68,15 @@
     "createdAt": "2026-11-30T23:31:15.724Z",
     "expiresAt": "2026-12-15T23:31:15.724Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_1796083911334",
+        "authorId": "guest_f42e5a9e-5eb0-460c-ab68-292242e88d67",
+        "authorName": "asian",
+        "text": "ahhhh hey dude",
+        "createdAt": "2026-12-01T00:11:51.334Z"
+      }
+    ]
   },
   {
     "id": "post_d4f111bf-0de1-46cd-a8f0-09bb42912b8f",

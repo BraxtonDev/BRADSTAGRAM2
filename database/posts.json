@@ -17,6 +17,13 @@
         "authorName": "Channel BGPT News",
         "text": "Bradley right here",
         "createdAt": "2026-12-01T00:13:42.041Z"
+      },
+      {
+        "id": "comment_a33e321a-7ff6-469a-9b32-baee6692c351",
+        "authorId": "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
+        "authorName": "OfficialEvilLucas",
+        "text": "Lucas",
+        "createdAt": "2026-12-01T00:14:13.945Z"
       }
     ]
   },

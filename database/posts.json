@@ -38,7 +38,16 @@
       "guest_5dd0d5f4-f06b-4692-bb6c-f3bb56bb3a24",
       "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_2564f230-0c2c-4cf5-becc-3650f75eb42d",
+        "authorId": "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "BradGPT Official",
+        "text": "BRADROT IS BACK 🔥",
+        "createdAt": "2026-12-01T23:45:00.196Z"
+      }
+    ]
   },
   {
     "id": "post_24b7b9cd-ab75-4b18-adca-506b67fde0d8",

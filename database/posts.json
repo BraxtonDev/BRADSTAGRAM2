@@ -13,7 +13,16 @@
     "createdAt": "2026-12-01T16:56:36.982Z",
     "expiresAt": "2026-12-16T16:56:36.982Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_327b0342-cfb9-4656-9ce9-32cfc2cd2106",
+        "authorId": "guest_9235e78b-54cb-457b-b14c-86b7af8eec4f",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "JunJunJun_Iper",
+        "text": "Spanish classsssssss",
+        "createdAt": "2026-12-01T16:58:24.631Z"
+      }
+    ]
   },
   {
     "id": "post_7da0b88c-2223-4ce4-a807-e817520010b2",

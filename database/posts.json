@@ -217,7 +217,15 @@
     "createdAt": "2026-12-01T03:53:40.543Z",
     "expiresAt": "2026-12-16T03:53:40.543Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_0791176a-11a9-4a59-bfa2-9ca531f243b3",
+        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
+        "authorName": "burn0",
+        "text": "\"#admingpt\" lmao",
+        "createdAt": "2026-12-01T04:06:54.541Z"
+      }
+    ]
   },
   {
     "id": "post_5b1b3847-e821-44b2-8bbd-aa489234a0cc",

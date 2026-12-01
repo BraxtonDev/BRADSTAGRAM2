@@ -293,6 +293,9 @@
     "name": "JunJunJun_Iper",
     "bio": "I go on brastigram for the fun and the fame.",
     "fp": "fp_3yrat6bm45",
-    "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1796144098171_si4j7di.jpg"
+    "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1796144098171_si4j7di.jpg",
+    "following": [
+      "guest_09ccafe8-d850-464f-afbf-25fbc7cc4b69"
+    ]
   }
 }

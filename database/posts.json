@@ -38,6 +38,13 @@
         "authorName": "foot licker",
         "text": "oliver",
         "createdAt": "2026-12-01T00:31:42.142Z"
+      },
+      {
+        "id": "comment_6e54786c-72d6-4762-9aef-64e61557b4ed",
+        "authorId": "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
+        "authorName": "OfficialEvilLucas",
+        "text": "He is Oliver Durphy",
+        "createdAt": "2026-12-01T00:38:42.447Z"
       }
     ]
   },

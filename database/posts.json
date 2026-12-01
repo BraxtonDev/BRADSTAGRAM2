@@ -9,7 +9,16 @@
     "createdAt": "2026-12-01T15:56:32.803Z",
     "expiresAt": "2026-12-16T15:56:32.803Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_d4c313e2-7b81-442b-9fb4-a020a5726e13",
+        "authorId": "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "JoseHATESBOOKS",
+        "text": "frfrfrfrf jk",
+        "createdAt": "2026-12-01T15:58:10.349Z"
+      }
+    ]
   },
   {
     "id": "post_a2c4826c-8b6b-4bc4-9f14-78b227a5e275",

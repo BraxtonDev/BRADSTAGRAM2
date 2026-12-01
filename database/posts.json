@@ -1,32 +1,5 @@
 [
   {
-    "id": "post_e1296425-c2c1-4bcf-a470-9a21416f3efd",
-    "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
-    "authorName": "NerdGPT",
-    "caption": "hello",
-    "imageUrl": "",
-    "videoUrl": "",
-    "createdAt": "2026-12-01T03:36:25.986Z",
-    "expiresAt": "2026-12-16T03:36:25.986Z",
-    "likes": [],
-    "comments": [
-      {
-        "id": "comment_913c27c7-e73c-49fa-8c5a-ee37838e8d1c",
-        "authorId": "guest_ea133ec2-1619-48d3-8710-4af46fe240c4",
-        "authorName": "abcghjkmnpqstwx",
-        "text": "hi",
-        "createdAt": "2026-12-01T03:36:43.747Z"
-      },
-      {
-        "id": "comment_9c93b663-5d8a-411c-976f-d813b2360d95",
-        "authorId": "guest_449a4574-054a-4765-8abc-fa6e5783fada",
-        "authorName": "blank.html",
-        "text": "who are you",
-        "createdAt": "2026-12-01T03:37:03.973Z"
-      }
-    ]
-  },
-  {
     "id": "post_122ed4c3-46e9-4ac7-a177-9dd13501c8b1",
     "authorId": "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
     "fp": "fp_1yblpx1g7mi",

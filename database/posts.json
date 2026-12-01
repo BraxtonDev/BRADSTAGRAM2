@@ -392,6 +392,13 @@
         "authorName": "THE guest",
         "text": "NO NON ON ON O NO N DONT DO THAT",
         "createdAt": "2026-12-01T15:03:51.833Z"
+      },
+      {
+        "id": "comment_b0770bd3-7858-461d-9fba-dcc91f945c91",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "authorName": "OwenAI",
+        "text": "YES YES YESYE SE YOU SHOULD DO THAT!!!!!!!!",
+        "createdAt": "2026-12-01T16:40:58.917Z"
       }
     ]
   },

@@ -9,7 +9,15 @@
     "createdAt": "2026-12-01T05:45:30.056Z",
     "expiresAt": "2026-12-16T05:45:30.056Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_d663fefe-cf47-4bd7-b92f-44d1dd87bfb5",
+        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
+        "authorName": "burn0",
+        "text": "burnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburn",
+        "createdAt": "2026-12-01T05:45:53.458Z"
+      }
+    ]
   },
   {
     "id": "post_1c6b186b-7c1b-4818-b749-a9d00b3553e6",

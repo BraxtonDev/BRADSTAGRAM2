@@ -112,7 +112,15 @@
     "createdAt": "2026-12-01T01:12:48.272Z",
     "expiresAt": "2026-12-16T01:12:48.272Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_1796094860891",
+        "authorId": "guest_f42e5a9e-5eb0-460c-ab68-292242e88d67",
+        "authorName": "asian",
+        "text": "hello what",
+        "createdAt": "2026-12-01T03:14:20.891Z"
+      }
+    ]
   },
   {
     "id": "post_a41fc3cb-3bfd-4832-ab83-2724100eeae3",

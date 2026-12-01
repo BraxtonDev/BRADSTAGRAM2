@@ -237,7 +237,10 @@
     "name": "Channel BGPT News",
     "bio": "",
     "fp": "fp_1yblpx1g7mi",
-    "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1796083858119_51nnf5z.jpg"
+    "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1796083858119_51nnf5z.jpg",
+    "following": [
+      "guest_b284b8dd-e898-4e12-974e-7a836427f039"
+    ]
   },
   "guest_ea133ec2-1619-48d3-8710-4af46fe240c4": {
     "name": "3",

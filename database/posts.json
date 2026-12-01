@@ -9,7 +9,16 @@
     "createdAt": "2026-12-01T00:13:06.116Z",
     "expiresAt": "2026-12-16T00:13:06.116Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_ddc7ecef-5b50-45bf-a3b8-9569d16bc97f",
+        "authorId": "guest_b87ce83b-8793-4f8a-87af-210f2c176a9b",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "Channel BGPT News",
+        "text": "Bradley right here",
+        "createdAt": "2026-12-01T00:13:42.041Z"
+      }
+    ]
   },
   {
     "id": "post_d5e73f93-6e1a-4d05-bcdc-04302d89135f",

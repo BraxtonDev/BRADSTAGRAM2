@@ -9,7 +9,16 @@
     "createdAt": "2026-12-01T23:29:22.490Z",
     "expiresAt": "2026-12-16T23:29:22.490Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_350f93b0-33a0-4629-b8a9-19558d3ecf16",
+        "authorId": "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "OfficialEvilLucas",
+        "text": "It's kind of late for this",
+        "createdAt": "2026-12-01T23:30:48.220Z"
+      }
+    ]
   },
   {
     "id": "post_a2b43e5f-bd97-4a07-9a00-15a234ebd0dd",

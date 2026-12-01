@@ -11,7 +11,16 @@
     "likes": [
       "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_b0041203-d8a5-4054-b629-40c8eccc149d",
+        "authorId": "guest_b87ce83b-8793-4f8a-87af-210f2c176a9b",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "Channel BGPT News",
+        "text": "so scart",
+        "createdAt": "2026-12-01T00:05:57.608Z"
+      }
+    ]
   },
   {
     "id": "post_d6e43d5e-3aca-4e05-ab8a-8fef9f10d003",

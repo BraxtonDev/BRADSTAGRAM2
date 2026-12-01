@@ -1,5 +1,17 @@
 [
   {
+    "id": "post_8f6d6c07-8c52-40d4-b8c7-c57804125db5",
+    "authorId": "guest_aaca5ddd-ee9f-4757-853e-dc91298c8b07",
+    "authorName": "NerdGPT",
+    "caption": "hi I'm new",
+    "imageUrl": "",
+    "videoUrl": "",
+    "createdAt": "2026-12-01T03:43:22.685Z",
+    "expiresAt": "2026-12-16T03:43:22.685Z",
+    "likes": [],
+    "comments": []
+  },
+  {
     "id": "post_fc4e0ff7-4141-4c5d-b6f6-ec0d195b1073",
     "authorId": "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
     "fp": "fp_10c3slfmnbs",

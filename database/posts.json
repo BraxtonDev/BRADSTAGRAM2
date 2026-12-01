@@ -41,7 +41,16 @@
     "createdAt": "2026-12-01T19:23:16.623Z",
     "expiresAt": "2026-12-16T19:23:16.623Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_7681047b-1a57-4f04-8e39-1152627c0c96",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "fp": "fp_qv6i257mus",
+        "authorName": "OwenAI",
+        "text": "☠",
+        "createdAt": "2026-12-01T19:30:35.302Z"
+      }
+    ]
   },
   {
     "id": "post_a5845564-84e6-47dd-8e60-9fac0a45ee4c",

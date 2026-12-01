@@ -24,6 +24,13 @@
         "authorName": "OfficialEvilLucas",
         "text": "Lucas",
         "createdAt": "2026-12-01T00:14:13.945Z"
+      },
+      {
+        "id": "comment_2cc26ea7-7442-482c-a7be-2df1465392a2",
+        "authorId": "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
+        "authorName": "OfficialEvilLucas",
+        "text": "Bradley can just tell you how many people are on it",
+        "createdAt": "2026-12-01T00:16:56.852Z"
       }
     ]
   },

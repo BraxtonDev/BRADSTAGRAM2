@@ -13,7 +13,15 @@
     "createdAt": "2026-12-01T20:08:20.644Z",
     "expiresAt": "2026-12-16T20:08:20.644Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_d4852076-f7e3-4075-b768-7e3641bd9667",
+        "authorId": "guest_c8c629c3-37bb-46b9-8d60-f8c832d90a90",
+        "authorName": "NOIGED",
+        "text": "nerd",
+        "createdAt": "2026-12-01T20:13:04.644Z"
+      }
+    ]
   },
   {
     "id": "post_720e3ccc-e692-4a29-b70a-7c56d7e23521",

@@ -15,7 +15,16 @@
     "likes": [
       "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_eba28a5e-f67c-4983-9998-5c7851066c19",
+        "authorId": "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "JoseIsRealChinese",
+        "text": "bro what?????????????????????????????????????????",
+        "createdAt": "2026-12-01T19:55:20.103Z"
+      }
+    ]
   },
   {
     "id": "post_9c09b4c9-d90a-4938-a737-bc5693b5f035",

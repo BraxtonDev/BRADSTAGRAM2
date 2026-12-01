@@ -20,7 +20,9 @@
     "videoUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/video_1796167759980_fffz4u1.mp4",
     "createdAt": "2026-12-01T23:29:22.490Z",
     "expiresAt": "2026-12-16T23:29:22.490Z",
-    "likes": [],
+    "likes": [
+      "guest_5dd0d5f4-f06b-4692-bb6c-f3bb56bb3a24"
+    ],
     "comments": [
       {
         "id": "comment_350f93b0-33a0-4629-b8a9-19558d3ecf16",

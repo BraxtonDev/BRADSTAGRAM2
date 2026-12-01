@@ -263,5 +263,9 @@
     "name": "THE guest",
     "bio": "",
     "fp": "fp_2eh7w7mxbe9"
+  },
+  "guest_09ccafe8-d850-464f-afbf-25fbc7cc4b69": {
+    "name": "guest123",
+    "bio": "guest"
   }
 }

@@ -141,6 +141,13 @@
         "authorName": "Channel BGPT News",
         "text": "I am because I am testing the new version",
         "createdAt": "2026-12-01T00:12:57.121Z"
+      },
+      {
+        "id": "comment_974e363f-92f4-43d9-8411-d03a9c097c17",
+        "authorId": "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
+        "authorName": "OfficialEvilLucas",
+        "text": "That was the scariest experience of my life",
+        "createdAt": "2026-12-01T00:39:08.398Z"
       }
     ]
   },

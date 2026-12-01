@@ -2811,6 +2811,13 @@
         "authorName": "ihateoliver",
         "text": "o algo keis o algo keis",
         "createdAt": "2026-11-30T22:32:45.539Z"
+      },
+      {
+        "id": "comment_2c90f991-c674-4404-98c1-578c5cc5dc83",
+        "authorId": "guest_06b98e07-376a-4ae5-94c2-775cce82cb32",
+        "authorName": "Lesluk",
+        "text": "the bradley cellular device incident",
+        "createdAt": "2026-12-01T20:43:55.003Z"
       }
     ]
   },

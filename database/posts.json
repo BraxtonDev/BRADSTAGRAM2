@@ -47,7 +47,15 @@
     "likes": [
       "guest_d7153ab8-c7a1-477e-9003-051a9acc8532"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_46906e13-2da1-45e6-8820-db7c5964d3d9",
+        "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
+        "authorName": "george",
+        "text": "how could you",
+        "createdAt": "2026-12-01T15:19:31.848Z"
+      }
+    ]
   },
   {
     "id": "post_02d82fef-526c-4044-ad75-c07d5999d0b3",

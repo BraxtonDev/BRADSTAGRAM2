@@ -21,7 +21,15 @@
     "createdAt": "2026-12-01T03:43:22.685Z",
     "expiresAt": "2026-12-16T03:43:22.685Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_81ba3fbf-7b58-4086-bdca-8ca6f006c141",
+        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
+        "authorName": "lol",
+        "text": "hello",
+        "createdAt": "2026-12-01T03:45:07.286Z"
+      }
+    ]
   },
   {
     "id": "post_fc4e0ff7-4141-4c5d-b6f6-ec0d195b1073",

@@ -370,7 +370,15 @@
       "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
       "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_0e671ba2-d2d2-4720-8e02-3a900bddac4f",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "authorName": "OwenAI",
+        "text": "ok",
+        "createdAt": "2026-12-01T19:22:34.745Z"
+      }
+    ]
   },
   {
     "id": "post_967b6d1e-99fa-49d5-8e59-d0453cff5c99",

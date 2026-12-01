@@ -1,17 +1,5 @@
 [
   {
-    "id": "post_e357f9a1-ec6a-4771-b069-b16eb5501689",
-    "authorId": "guest_449a4574-054a-4765-8abc-fa6e5783fada",
-    "authorName": "burn0",
-    "caption": "lmao",
-    "imageUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/post_1796104581679_fmsv1c6.jpg",
-    "videoUrl": "",
-    "createdAt": "2026-12-01T05:56:22.921Z",
-    "expiresAt": "2026-12-16T05:56:22.921Z",
-    "likes": [],
-    "comments": []
-  },
-  {
     "id": "post_1c6b186b-7c1b-4818-b749-a9d00b3553e6",
     "authorId": "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
     "fp": "fp_1yblpx1g7mi",
@@ -36,18 +24,6 @@
     "videoUrl": "",
     "createdAt": "2026-12-01T03:58:03.933Z",
     "expiresAt": "2026-12-16T03:58:03.933Z",
-    "likes": [],
-    "comments": []
-  },
-  {
-    "id": "post_d8ff0103-a620-458e-a119-e77421e1df71",
-    "authorId": "guest_449a4574-054a-4765-8abc-fa6e5783fada",
-    "authorName": "burn0",
-    "caption": "burnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburn",
-    "imageUrl": "",
-    "videoUrl": "",
-    "createdAt": "2026-12-01T03:57:47.754Z",
-    "expiresAt": "2026-12-16T03:57:47.754Z",
     "likes": [],
     "comments": []
   },
@@ -144,13 +120,6 @@
       "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4"
     ],
     "comments": [
-      {
-        "id": "comment_03cb4953-2b54-482c-922e-996338f0ab27",
-        "authorId": "guest_449a4574-054a-4765-8abc-fa6e5783fada",
-        "authorName": "burn0",
-        "text": "yes",
-        "createdAt": "2026-12-01T03:21:23.796Z"
-      },
       {
         "id": "comment_85952d02-e4be-4173-bbbe-fb29aacdde9a",
         "authorId": "guest_ea133ec2-1619-48d3-8710-4af46fe240c4",
@@ -622,13 +591,6 @@
       "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e"
     ],
     "comments": [
-      {
-        "id": "comment_67c5e2df-3a85-41e6-8f15-9d42d3216029",
-        "authorId": "guest_449a4574-054a-4765-8abc-fa6e5783fada",
-        "authorName": "burn0",
-        "text": "#larper",
-        "createdAt": "2026-11-30T23:21:26.054Z"
-      },
       {
         "id": "comment_1796081178545",
         "authorId": "guest_5dd0d5f4-f06b-4692-bb6c-f3bb56bb3a24",

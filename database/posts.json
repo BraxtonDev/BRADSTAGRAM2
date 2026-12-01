@@ -99,7 +99,15 @@
     "createdAt": "2026-12-01T03:00:05.748Z",
     "expiresAt": "2026-12-16T03:00:05.748Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_994812e7-08e0-4dbd-a7e9-1f1c06e727b3",
+        "authorId": "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
+        "authorName": "OfficialEvilLucas",
+        "text": "Bro your complaining about dying when you walk into the thing that kills you",
+        "createdAt": "2026-12-01T03:46:42.123Z"
+      }
+    ]
   },
   {
     "id": "post_e2e9c047-e7e4-43e3-b509-9fe425a9ac35",

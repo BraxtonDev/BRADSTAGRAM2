@@ -9,7 +9,15 @@
     "createdAt": "2026-12-01T15:12:09.433Z",
     "expiresAt": "2026-12-16T15:12:09.433Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_1796138016851",
+        "authorId": "guest_f42e5a9e-5eb0-460c-ab68-292242e88d67",
+        "authorName": "asian",
+        "text": "yes",
+        "createdAt": "2026-12-01T15:13:36.852Z"
+      }
+    ]
   },
   {
     "id": "post_c359699a-42b8-483a-a965-b90ed26f8cf5",

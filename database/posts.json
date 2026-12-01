@@ -91,7 +91,16 @@
     "likes": [
       "guest_dfa6b660-92d4-4802-9745-e46578282b63"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_f3b5b610-ca37-4456-9c2f-91b1451cdae8",
+        "authorId": "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "BradGPT Official",
+        "text": "moi",
+        "createdAt": "2026-12-01T23:45:07.835Z"
+      }
+    ]
   },
   {
     "id": "post_9d1814a7-1849-4f58-a33f-5ac4e6cdf1b4",

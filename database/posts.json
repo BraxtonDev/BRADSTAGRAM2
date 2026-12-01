@@ -9,7 +9,15 @@
     "createdAt": "2026-12-01T03:36:25.986Z",
     "expiresAt": "2026-12-16T03:36:25.986Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_913c27c7-e73c-49fa-8c5a-ee37838e8d1c",
+        "authorId": "guest_ea133ec2-1619-48d3-8710-4af46fe240c4",
+        "authorName": "abcghjkmnpqstwx",
+        "text": "hi",
+        "createdAt": "2026-12-01T03:36:43.747Z"
+      }
+    ]
   },
   {
     "id": "post_122ed4c3-46e9-4ac7-a177-9dd13501c8b1",

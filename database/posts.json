@@ -1299,7 +1299,15 @@
       "guest_b284b8dd-e898-4e12-974e-7a836427f039",
       "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_a4fd1223-788a-4652-8b65-e2810c029994",
+        "authorId": "guest_c8c629c3-37bb-46b9-8d60-f8c832d90a90",
+        "authorName": "NOIGED",
+        "text": "Amosome",
+        "createdAt": "2026-12-01T18:46:28.082Z"
+      }
+    ]
   },
   {
     "id": "post_161dfed8-a131-44b2-8306-893956dcc7ef",

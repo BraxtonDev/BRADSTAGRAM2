@@ -218,7 +218,7 @@
   {
     "id": "post_d8ff0103-a620-458e-a119-e77421e1df71",
     "authorId": "guest_449a4574-054a-4765-8abc-fa6e5783fada",
-    "authorName": "burn4",
+    "authorName": "burn0",
     "caption": "burnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburn",
     "imageUrl": "",
     "videoUrl": "",
@@ -370,7 +370,7 @@
       {
         "id": "comment_03cb4953-2b54-482c-922e-996338f0ab27",
         "authorId": "guest_449a4574-054a-4765-8abc-fa6e5783fada",
-        "authorName": "burn4",
+        "authorName": "burn0",
         "text": "yes",
         "createdAt": "2026-12-01T03:21:23.796Z"
       },
@@ -848,7 +848,7 @@
       {
         "id": "comment_67c5e2df-3a85-41e6-8f15-9d42d3216029",
         "authorId": "guest_449a4574-054a-4765-8abc-fa6e5783fada",
-        "authorName": "burn4",
+        "authorName": "burn0",
         "text": "#larper",
         "createdAt": "2026-11-30T23:21:26.054Z"
       },

@@ -15,7 +15,15 @@
     "likes": [
       "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_de207861-a8b3-419a-aaa3-55819ded94e1",
+        "authorId": "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
+        "authorName": "JoseHATESBOOKS",
+        "text": "WOW",
+        "createdAt": "2026-12-01T13:56:39.223Z"
+      }
+    ]
   },
   {
     "id": "post_1c6b186b-7c1b-4818-b749-a9d00b3553e6",

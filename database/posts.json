@@ -11,7 +11,15 @@
     "likes": [
       "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_92d844cc-9991-41cf-8948-fb77c265880d",
+        "authorId": "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
+        "authorName": "OfficialEvilLucas",
+        "text": "We need to make the new update worth it. Also if you're reading this before the update, wait for the update so that you don't need to share it again.",
+        "createdAt": "2026-12-01T00:44:52.970Z"
+      }
+    ]
   },
   {
     "id": "post_5676c382-45b9-4314-86fb-0c9b712559c7",

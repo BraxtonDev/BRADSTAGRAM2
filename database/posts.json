@@ -43,7 +43,15 @@
     "likes": [
       "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_5c70e091-3224-4fc0-b696-17d93d7802a1",
+        "authorId": "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
+        "authorName": "OfficialEvilLucas",
+        "text": "Will we lose all the posts?",
+        "createdAt": "2026-12-01T00:14:29.574Z"
+      }
+    ]
   },
   {
     "id": "post_bb269a74-a54a-4f6c-b282-55579d116c49",

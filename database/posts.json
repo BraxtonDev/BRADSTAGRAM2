@@ -55,6 +55,14 @@
         "authorName": "OfficialEvilLucas",
         "text": "Who is Channel BGPT News? Is Bradley just making a bunch of random accounts?",
         "createdAt": "2026-12-01T00:07:25.583Z"
+      },
+      {
+        "id": "comment_05ac51ff-c3da-40fd-9fbc-f4c9bbfc241b",
+        "authorId": "guest_b87ce83b-8793-4f8a-87af-210f2c176a9b",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "Channel BGPT News",
+        "text": "I am because I am testing the new version",
+        "createdAt": "2026-12-01T00:12:57.121Z"
       }
     ]
   },

@@ -37,7 +37,9 @@
     "frame": "gold",
     "bypass": true,
     "fp": "fp_1yblpx1g7mi",
-    "following": []
+    "following": [
+      "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4"
+    ]
   },
   "guest_2aa61795-a206-44b9-a96d-65c1a3df3c4d": {
     "name": "PrinceofGlobia",

@@ -9,7 +9,16 @@
     "createdAt": "2026-12-01T16:00:50.057Z",
     "expiresAt": "2026-12-16T16:00:50.057Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_52ac1f64-29f6-490b-964c-0d96f804eb90",
+        "authorId": "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "JoseIsRealChinese",
+        "text": "idk bru",
+        "createdAt": "2026-12-01T16:03:13.011Z"
+      }
+    ]
   },
   {
     "id": "post_38a22238-71fc-4994-a66d-82e77cd907ce",

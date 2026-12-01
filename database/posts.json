@@ -364,7 +364,15 @@
       "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
       "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_232b7228-234c-44f2-80c5-92bec07b7883",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "authorName": "OwenAI",
+        "text": "we need Karens in gptii",
+        "createdAt": "2026-12-01T01:06:42.826Z"
+      }
+    ]
   },
   {
     "id": "post_04f63dca-8158-4334-a716-33549e03bc89",

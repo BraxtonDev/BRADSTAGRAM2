@@ -13,7 +13,16 @@
     "createdAt": "2026-12-01T16:04:17.535Z",
     "expiresAt": "2026-12-16T16:04:17.535Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_a34da655-9e98-47f8-98c9-b3fff02e16fd",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "fp": "fp_qv6i257mus",
+        "authorName": "OwenAI",
+        "text": "btw @Joseph_Stallin you need to spell \"Stalin\" right and replace spaces with underscores so you are mentionable",
+        "createdAt": "2026-12-01T16:05:08.392Z"
+      }
+    ]
   },
   {
     "id": "post_cb6060c4-950c-42b4-9db8-b77fad79e24e",

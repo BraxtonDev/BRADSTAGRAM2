@@ -73,7 +73,11 @@
     "frames": [
       "ruby"
     ],
-    "frame": "ruby"
+    "frame": "ruby",
+    "fp": "fp_qv6i257mus",
+    "following": [
+      "guest_b87ce83b-8793-4f8a-87af-210f2c176a9b"
+    ]
   },
   "guest_09c9d7ab-ef5f-42d5-a1ce-953e1fc1488e": {
     "name": "Hamood",

@@ -40,18 +40,6 @@
     "comments": []
   },
   {
-    "id": "post_0c230e65-6061-4a39-9852-d1288b78c2b4",
-    "authorId": "guest_aaca5ddd-ee9f-4757-853e-dc91298c8b07",
-    "authorName": "burn2",
-    "caption": "burnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburnburn",
-    "imageUrl": "",
-    "videoUrl": "",
-    "createdAt": "2026-12-01T03:57:58.836Z",
-    "expiresAt": "2026-12-16T03:57:58.836Z",
-    "likes": [],
-    "comments": []
-  },
-  {
     "id": "post_d8ff0103-a620-458e-a119-e77421e1df71",
     "authorId": "guest_449a4574-054a-4765-8abc-fa6e5783fada",
     "authorName": "burn0",
@@ -106,18 +94,6 @@
     "videoUrl": "",
     "createdAt": "2026-12-01T03:48:53.430Z",
     "expiresAt": "2026-12-16T03:48:53.430Z",
-    "likes": [],
-    "comments": []
-  },
-  {
-    "id": "post_8f6d6c07-8c52-40d4-b8c7-c57804125db5",
-    "authorId": "guest_aaca5ddd-ee9f-4757-853e-dc91298c8b07",
-    "authorName": "burn2",
-    "caption": "hi I'm new",
-    "imageUrl": "",
-    "videoUrl": "",
-    "createdAt": "2026-12-01T03:43:22.685Z",
-    "expiresAt": "2026-12-16T03:43:22.685Z",
     "likes": [],
     "comments": []
   },

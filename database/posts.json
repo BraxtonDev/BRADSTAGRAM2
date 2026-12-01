@@ -50,6 +50,14 @@
         "authorName": "OfficialEvilLucas",
         "text": "Will we lose all the posts?",
         "createdAt": "2026-12-01T00:14:29.574Z"
+      },
+      {
+        "id": "comment_64f69037-e8fd-48b2-8916-e6eaacd2783d",
+        "authorId": "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "BradGPT Official",
+        "text": "nah",
+        "createdAt": "2026-12-01T00:16:51.871Z"
       }
     ]
   },

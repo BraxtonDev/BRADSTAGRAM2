@@ -147,7 +147,9 @@
     "bio": "I am Chinese in bradblox",
     "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1795206427018_gj44pn0.jpg",
     "fp": "fp_3yrat6bm45",
-    "following": []
+    "following": [
+      "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c"
+    ]
   },
   "guest_91aca190-1b4a-4118-9a36-96927905417d": {
     "name": "Karl Marx",

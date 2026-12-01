@@ -9,7 +9,16 @@
     "createdAt": "2026-12-01T16:06:21.642Z",
     "expiresAt": "2026-12-16T16:06:21.642Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_37baa972-f74d-4130-b36a-63e67e112dd9",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "fp": "fp_qv6i257mus",
+        "authorName": "OwenAI",
+        "text": "no i liked the old one",
+        "createdAt": "2026-12-01T16:15:48.205Z"
+      }
+    ]
   },
   {
     "id": "post_53cfafc9-07f4-4739-9777-fa4a160859ff",

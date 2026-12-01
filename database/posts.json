@@ -15,7 +15,15 @@
     "likes": [
       "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_c8d6cc59-e262-442f-80c1-3400a7e65b4d",
+        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
+        "authorName": "foot licker",
+        "text": "are you shadow banning me?????????????????",
+        "createdAt": "2026-12-01T03:33:05.349Z"
+      }
+    ]
   },
   {
     "id": "post_a45bcba6-637a-4bed-8a80-d79274de87e1",

@@ -13,7 +13,16 @@
     "createdAt": "2026-12-02T16:51:07.462Z",
     "expiresAt": "2026-12-17T16:51:07.462Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_712c0370-322a-4af7-aa59-c976053a11d5",
+        "authorId": "guest_9235e78b-54cb-457b-b14c-86b7af8eec4f",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "JunJunJun_Iper",
+        "text": "Sorry I got a little too excited",
+        "createdAt": "2026-12-02T16:51:49.055Z"
+      }
+    ]
   },
   {
     "id": "post_79c1f1ff-8a18-4ad8-868f-127f1bce5e2b",

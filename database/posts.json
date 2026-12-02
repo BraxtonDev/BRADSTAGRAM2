@@ -1,21 +1,5 @@
 [
   {
-    "id": "post_aeff980c-1f82-421a-991d-665f66d2479d",
-    "authorId": "guest_ea133ec2-1619-48d3-8710-4af46fe240c4",
-    "fp": "fp_3yrat6bm45",
-    "authorName": "mommylife",
-    "caption": "@mommylife",
-    "imageUrl": "",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-02T04:09:07.047Z",
-    "expiresAt": "2026-12-17T04:09:07.047Z",
-    "likes": [],
-    "comments": []
-  },
-  {
     "id": "post_d2666fc1-019a-44d0-92ed-175819c8d381",
     "authorId": "guest_70a95daa-384e-4fac-b900-3bc6c466c262",
     "fp": "fp_3yrat6bm45",

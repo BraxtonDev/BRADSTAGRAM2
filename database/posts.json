@@ -53,6 +53,14 @@
         "authorName": "Foot_licker",
         "text": "who are you?",
         "createdAt": "2026-12-02T04:29:12.286Z"
+      },
+      {
+        "id": "comment_9f4ee486-d50a-4c55-b1a5-8ac9d4318ca3",
+        "authorId": "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "Caldruki",
+        "text": "I ain't even Bradley btw...",
+        "createdAt": "2026-12-02T04:29:50.815Z"
       }
     ]
   },

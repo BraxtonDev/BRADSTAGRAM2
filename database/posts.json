@@ -102,7 +102,16 @@
     "likes": [
       "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_5b84439f-0a1b-49fa-83f5-2b21bb114028",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "fp": "fp_qv6i257mus",
+        "authorName": "OwenAI",
+        "text": "THIS IS NOT THE OFFICIAL EDIT THIS IS PLAGIARIZED FROM ME and I am making a real one btw",
+        "createdAt": "2026-12-02T17:43:06.224Z"
+      }
+    ]
   },
   {
     "id": "post_1f37bd70-5720-4b73-b337-76c6a860699c",

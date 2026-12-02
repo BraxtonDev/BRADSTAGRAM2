@@ -1347,6 +1347,14 @@
         "authorName": "BradGPT Official",
         "text": "moi",
         "createdAt": "2026-12-01T23:45:07.835Z"
+      },
+      {
+        "id": "comment_ba6c360b-0eb1-44d9-b6ed-f08803b60ef8",
+        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "f_in_chat",
+        "text": "hi",
+        "createdAt": "2026-12-02T07:56:06.666Z"
       }
     ]
   },

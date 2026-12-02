@@ -437,6 +437,14 @@
         "authorName": "Caldruki",
         "text": "yea",
         "createdAt": "2026-12-02T06:39:07.248Z"
+      },
+      {
+        "id": "comment_e351b965-c887-430f-896e-9111030ff203",
+        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "f_in_chat",
+        "text": "lol",
+        "createdAt": "2026-12-02T06:39:29.502Z"
       }
     ]
   },

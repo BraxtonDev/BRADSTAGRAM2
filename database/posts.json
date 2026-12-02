@@ -12,7 +12,16 @@
       "guest_5dd0d5f4-f06b-4692-bb6c-f3bb56bb3a24",
       "guest_6c3cd9a8-a88d-4ba0-bd1d-dc32ae22b665"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_d27f2b38-9f54-4562-ba45-43f1bc41482e",
+        "authorId": "guest_5dd0d5f4-f06b-4692-bb6c-f3bb56bb3a24",
+        "fp": "fp_vgb3aoesdj",
+        "authorName": "Bradrot",
+        "text": "YAY!!!!!!",
+        "createdAt": "2026-12-02T02:18:07.193Z"
+      }
+    ]
   },
   {
     "id": "post_2482efe6-5494-4222-a938-8a9906604062",

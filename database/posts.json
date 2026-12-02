@@ -8,7 +8,9 @@
     "videoUrl": "",
     "createdAt": "2026-12-02T01:19:12.003Z",
     "expiresAt": "2026-12-17T01:19:12.003Z",
-    "likes": [],
+    "likes": [
+      "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4"
+    ],
     "comments": [
       {
         "id": "comment_b3e02dc6-05e9-4522-9ded-2a5315a523c3",

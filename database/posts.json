@@ -15,7 +15,16 @@
     "likes": [
       "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_4c989326-16cf-4e8a-9d3b-b50cad2a39a7",
+        "authorId": "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
+        "fp": "fp_10c3slfmnbs",
+        "authorName": "BradGPT Official",
+        "text": "so emotional 😢 #tungbrad",
+        "createdAt": "2026-12-02T01:25:50.314Z"
+      }
+    ]
   },
   {
     "id": "post_abf23b16-d1b4-41c5-b895-5855927c2585",

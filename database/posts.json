@@ -173,6 +173,14 @@
         "authorName": "BradGPT Official",
         "text": "math is red",
         "createdAt": "2026-12-02T20:12:42.615Z"
+      },
+      {
+        "id": "comment_ca13ef54-6ab5-4eff-80ca-75f775f71493",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "fp": "fp_qv6i257mus",
+        "authorName": "OwenAI",
+        "text": "no. in a perfect world, ELA is red, history is yellow, science is green, and math is blue.",
+        "createdAt": "2026-12-02T20:25:51.904Z"
       }
     ]
   },

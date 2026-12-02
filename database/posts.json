@@ -13,7 +13,16 @@
     "createdAt": "2026-12-02T20:31:12.556Z",
     "expiresAt": "2026-12-17T20:31:12.556Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_87c42e61-7585-41d2-8d32-81380e93c396",
+        "authorId": "guest_c8c629c3-37bb-46b9-8d60-f8c832d90a90",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "ONIGED",
+        "text": "I love it",
+        "createdAt": "2026-12-02T20:31:48.355Z"
+      }
+    ]
   },
   {
     "id": "post_f112d23a-10cf-49fa-8253-aa62f9091f38",

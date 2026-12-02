@@ -159,14 +159,6 @@
     "likes": [],
     "comments": [
       {
-        "id": "comment_72cb41f4-d7b1-4beb-be39-b2c32092a5cb",
-        "authorId": "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e",
-        "fp": "fp_2212ulay9fz",
-        "authorName": "caldruki",
-        "text": "yes",
-        "createdAt": "2026-12-02T02:34:03.905Z"
-      },
-      {
         "id": "comment_0ba96d34-411c-49b8-9c3b-2e48e4abaa89",
         "authorId": "guest_46135b69-f6a9-42e3-b249-303724dadd99",
         "fp": "fp_110xch3qo1y",

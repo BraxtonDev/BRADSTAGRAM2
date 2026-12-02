@@ -76,7 +76,16 @@
       "guest_5dd0d5f4-f06b-4692-bb6c-f3bb56bb3a24",
       "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_3221fb44-8fe4-4a68-9769-1a43d7269615",
+        "authorId": "guest_5dd0d5f4-f06b-4692-bb6c-f3bb56bb3a24",
+        "fp": "fp_vgb3aoesdj",
+        "authorName": "Bradrot",
+        "text": "following BradGPT Official is Tuffer tho",
+        "createdAt": "2026-12-02T02:00:57.117Z"
+      }
+    ]
   },
   {
     "id": "post_67fd2e5c-f435-47c4-a672-bd2462a77183",

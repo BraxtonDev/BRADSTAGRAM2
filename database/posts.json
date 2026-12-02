@@ -13,7 +13,16 @@
     "createdAt": "2026-12-02T04:35:58.396Z",
     "expiresAt": "2026-12-17T04:35:58.396Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_24e8a213-1af3-4c02-ad88-1cc0e7018d6d",
+        "authorId": "guest_01f48d15-9dec-48c0-a1e3-a7ffef679b9c",
+        "fp": "fp_f9tb9d4klr",
+        "authorName": "\"Real_person\"",
+        "text": "#I_AM_A_REAL_PERSON",
+        "createdAt": "2026-12-02T04:36:25.160Z"
+      }
+    ]
   },
   {
     "id": "post_9e1a0566-8d35-4b45-a15a-2c5ebfb6f8c1",

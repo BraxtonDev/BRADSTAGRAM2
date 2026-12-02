@@ -154,6 +154,14 @@
         "authorName": "BradGPT Official",
         "text": "you guys need to share this with people",
         "createdAt": "2026-12-02T01:08:22.130Z"
+      },
+      {
+        "id": "comment_54294252-4d6e-4bfc-becf-2a64103f7fef",
+        "authorId": "guest_5dd0d5f4-f06b-4692-bb6c-f3bb56bb3a24",
+        "fp": "fp_vgb3aoesdj",
+        "authorName": "Bradrot",
+        "text": "ok",
+        "createdAt": "2026-12-02T01:39:36.330Z"
       }
     ],
     "keepUntil": "2027-01-01T01:07:23.111Z"

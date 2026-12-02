@@ -411,7 +411,10 @@
     "name": "f_in_chat",
     "bio": "",
     "fp": "fp_3yrat6bm45",
-    "bypass": true
+    "bypass": true,
+    "following": [
+      "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e"
+    ]
   },
   "guest_01f48d15-9dec-48c0-a1e3-a7ffef679b9c": {
     "name": "\"Real_person\"",

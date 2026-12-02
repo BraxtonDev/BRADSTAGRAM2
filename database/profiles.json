@@ -518,7 +518,10 @@
   "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295": {
     "name": "Crincle_Waffle2",
     "bio": "nothing in particular",
-    "fp": "fp_3yrat6bm45"
+    "fp": "fp_3yrat6bm45",
+    "following": [
+      "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2"
+    ]
   },
   "guest_10698e18-0fa2-40ae-9726-bfb977479b5e": {
     "name": "The hills",

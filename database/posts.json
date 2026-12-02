@@ -13,7 +13,16 @@
     "createdAt": "2026-12-02T06:10:53.715Z",
     "expiresAt": "2026-12-17T06:10:53.715Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_3d196cee-0039-408e-9f12-13bd68d16b82",
+        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Foot_licker",
+        "text": "have fun",
+        "createdAt": "2026-12-02T06:12:07.597Z"
+      }
+    ]
   },
   {
     "id": "post_312a1654-1164-4199-8463-831bbd714e03",

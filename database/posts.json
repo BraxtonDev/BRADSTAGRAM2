@@ -42,7 +42,16 @@
     "createdAt": "2026-12-02T14:48:32.884Z",
     "expiresAt": "2026-12-17T14:48:32.884Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_00827be6-efa6-41ab-ba23-b7cd554214d5",
+        "authorId": "guest_c8c629c3-37bb-46b9-8d60-f8c832d90a90",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "ONIGED",
+        "text": "Can I get some",
+        "createdAt": "2026-12-02T15:08:00.359Z"
+      }
+    ]
   },
   {
     "id": "post_0aa1a0f6-dddb-4fe3-8345-c9ba790495f1",

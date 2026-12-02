@@ -490,7 +490,9 @@
     "bio": "I like food and minors",
     "fp": "fp_qv6i257mus",
     "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1796236479152_9628f5z.jpg",
-    "following": []
+    "following": [
+      "guest_f69c1829-e012-4c3a-baa1-f0ab36c46dce"
+    ]
   },
   "guest_957c7cd8-ed84-41a2-9d1a-2dd95302428b": {
     "name": "cael",

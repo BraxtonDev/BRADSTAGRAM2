@@ -13,7 +13,16 @@
     "createdAt": "2026-12-02T06:00:37.529Z",
     "expiresAt": "2026-12-17T06:00:37.529Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_a8c8c1d7-fa1e-42b0-9c0f-8eca2dabb534",
+        "authorId": "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "Caldruki",
+        "text": "Did you figure out your bypass code. If so, how? #SPOOKIEDOOKIE",
+        "createdAt": "2026-12-02T06:02:57.796Z"
+      }
+    ]
   },
   {
     "id": "post_08c950bf-f32d-41b5-96b8-ba8ac82a0c3e",

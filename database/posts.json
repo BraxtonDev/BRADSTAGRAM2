@@ -357,6 +357,14 @@
         "authorName": "Caldruki",
         "text": "delete the video so nobody else knows how to get the access code",
         "createdAt": "2026-12-02T06:34:38.681Z"
+      },
+      {
+        "id": "comment_a6fb6bc7-3e65-444b-b51d-4e7c78671e2f",
+        "authorId": "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "Caldruki",
+        "text": "I c",
+        "createdAt": "2026-12-02T06:34:52.253Z"
       }
     ]
   },

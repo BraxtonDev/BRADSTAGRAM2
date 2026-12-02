@@ -344,14 +344,6 @@
         "authorName": "f_in_chat",
         "text": "I ment @\"Real_person\"",
         "createdAt": "2026-12-02T04:30:21.234Z"
-      },
-      {
-        "id": "comment_ba8d0f26-b485-4789-a1e8-1b84bedaf92e",
-        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
-        "fp": "fp_3yrat6bm45",
-        "authorName": "f_in_chat",
-        "text": "WHAT IS TS",
-        "createdAt": "2026-12-02T04:32:07.950Z"
       }
     ],
     "editedAt": "2026-12-02T05:53:43.895Z"

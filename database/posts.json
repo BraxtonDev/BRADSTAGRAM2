@@ -20,7 +20,7 @@
     "authorId": "guest_70a95daa-384e-4fac-b900-3bc6c466c262",
     "fp": "fp_3yrat6bm45",
     "authorName": "\"Realer_person\"",
-    "caption": "#I_AM_A_REAL_PERSON✕",
+    "caption": "#I_AM_A_REAL_PERSON",
     "imageUrl": "",
     "videoUrl": "",
     "fileUrl": "",
@@ -29,7 +29,8 @@
     "createdAt": "2026-12-02T04:38:03.836Z",
     "expiresAt": "2026-12-17T04:38:03.836Z",
     "likes": [],
-    "comments": []
+    "comments": [],
+    "editedAt": "2026-12-02T04:38:18.651Z"
   },
   {
     "id": "post_212c9c89-d18c-4731-b744-b3c842658aa3",

@@ -678,6 +678,14 @@
         "authorName": "Caldruki",
         "text": "I seeeee",
         "createdAt": "2026-12-02T06:51:35.793Z"
+      },
+      {
+        "id": "comment_179fa27e-910f-4026-9782-502fc6cc93b2",
+        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "f_in_chat",
+        "text": "that is just my favorite game on open",
+        "createdAt": "2026-12-02T06:53:41.971Z"
       }
     ]
   },

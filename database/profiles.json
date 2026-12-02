@@ -442,5 +442,11 @@
       "guest_dfa6b660-92d4-4802-9745-e46578282b63",
       "guest_fd356835-64a8-433d-adc6-33750ba8ad50"
     ]
+  },
+  "guest_8896ddad-70f3-4525-bcb2-94414acd5795": {
+    "name": "judah",
+    "bio": "",
+    "fp": "fp_1yblpx1g7mi",
+    "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1796224896761_f6pd6c9.jpg"
   }
 }

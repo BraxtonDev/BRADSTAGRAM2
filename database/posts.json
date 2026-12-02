@@ -360,7 +360,16 @@
       "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e",
       "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_6b15f8df-aed7-450c-a4c6-451d251fe2ce",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "fp": "fp_qv6i257mus",
+        "authorName": "OwenAI",
+        "text": "you have to do it now",
+        "createdAt": "2026-12-02T20:29:28.660Z"
+      }
+    ]
   },
   {
     "id": "post_caae929e-7f98-4fcf-8d25-2653ef4bb652",

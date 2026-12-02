@@ -37,6 +37,14 @@
         "authorName": "The green goon",
         "text": "wats up oliver",
         "createdAt": "2026-12-02T16:01:30.545Z"
+      },
+      {
+        "id": "comment_038247cd-a15a-4810-9dab-4e767721b4c0",
+        "authorId": "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "Caldruki",
+        "text": "hunter eyes 100%",
+        "createdAt": "2026-12-02T16:02:28.987Z"
       }
     ]
   },

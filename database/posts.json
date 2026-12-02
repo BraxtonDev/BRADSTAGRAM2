@@ -9,7 +9,15 @@
     "createdAt": "2026-12-02T01:19:12.003Z",
     "expiresAt": "2026-12-17T01:19:12.003Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_b3e02dc6-05e9-4522-9ded-2a5315a523c3",
+        "authorId": "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e",
+        "authorName": "caldruki",
+        "text": "he must fix this",
+        "createdAt": "2026-12-02T01:19:20.741Z"
+      }
+    ]
   },
   {
     "id": "post_0646ca98-a0e8-47e4-b4e1-26fffdb12285",

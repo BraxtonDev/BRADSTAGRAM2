@@ -93,6 +93,14 @@
         "authorName": "Caldruki",
         "text": "high-key who tho",
         "createdAt": "2026-12-02T06:11:09.188Z"
+      },
+      {
+        "id": "comment_890ff584-ef79-4981-9dab-7d265e943063",
+        "authorId": "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "Caldruki",
+        "text": "gimme a hint",
+        "createdAt": "2026-12-02T06:11:22.120Z"
       }
     ]
   },

@@ -88,6 +88,14 @@
         "authorName": "Caldruki",
         "text": "brad just told me he'll ban you",
         "createdAt": "2026-12-02T16:02:10.574Z"
+      },
+      {
+        "id": "comment_f2af909c-80af-4123-b2de-5c79d1b38ddd",
+        "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
+        "fp": "fp_t4vq690tmp",
+        "authorName": "The green goon",
+        "text": "hey hey hey there's no rules on bradstagram",
+        "createdAt": "2026-12-02T16:02:29.638Z"
       }
     ]
   },

@@ -68,6 +68,14 @@
         "authorName": "asian",
         "text": "good",
         "createdAt": "2026-12-02T01:18:28.086Z"
+      },
+      {
+        "id": "comment_55bb42b6-ec36-4eee-9d64-66f6d08d1b73",
+        "authorId": "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
+        "fp": "fp_10c3slfmnbs",
+        "authorName": "BradGPT Official",
+        "text": "maybe",
+        "createdAt": "2026-12-02T01:24:30.218Z"
       }
     ]
   },

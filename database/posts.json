@@ -176,6 +176,14 @@
         "authorName": "Caldruki",
         "text": "I'm gonna ban you -Brad",
         "createdAt": "2026-12-02T16:03:34.859Z"
+      },
+      {
+        "id": "comment_5a72610f-2ad6-486a-8970-fb7b80e77290",
+        "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
+        "fp": "fp_t4vq690tmp",
+        "authorName": "The green goon",
+        "text": "brad I don't see a rule for that",
+        "createdAt": "2026-12-02T16:05:12.545Z"
       }
     ]
   },

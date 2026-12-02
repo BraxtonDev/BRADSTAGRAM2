@@ -31,7 +31,16 @@
     "likes": [
       "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_9ff03137-7c5b-40e1-9a39-54aaec240823",
+        "authorId": "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "OfficialEvilLucas",
+        "text": "@Alphadacool1 is alpha so you should ban him",
+        "createdAt": "2026-12-02T13:42:57.570Z"
+      }
+    ]
   },
   {
     "id": "post_45025c99-e7c9-44fa-969c-49477e1b89ad",

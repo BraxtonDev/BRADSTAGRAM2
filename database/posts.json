@@ -694,6 +694,14 @@
         "authorName": "f_in_chat",
         "text": "record your screen so you can still find it once I delete it",
         "createdAt": "2026-12-02T06:56:08.176Z"
+      },
+      {
+        "id": "comment_ce8d16a8-795c-40d2-b2e7-1a804bcb3db5",
+        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "f_in_chat",
+        "text": "should I delete both of these now?",
+        "createdAt": "2026-12-02T06:59:00.493Z"
       }
     ]
   },

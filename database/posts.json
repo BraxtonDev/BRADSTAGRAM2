@@ -37,6 +37,14 @@
         "authorName": "Foot_licker",
         "text": "I know everything",
         "createdAt": "2026-12-02T06:08:52.241Z"
+      },
+      {
+        "id": "comment_2e3836e1-77e2-4851-b0d0-89dbb80fba42",
+        "authorId": "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "Caldruki",
+        "text": "like lowk tho",
+        "createdAt": "2026-12-02T06:09:10.259Z"
       }
     ]
   },

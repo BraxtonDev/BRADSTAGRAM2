@@ -541,6 +541,14 @@
         "authorName": "Caldruki",
         "text": "I believe you now",
         "createdAt": "2026-12-02T06:45:04.185Z"
+      },
+      {
+        "id": "comment_bf66de90-514e-4ac0-9a60-04fe733b2204",
+        "authorId": "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "Caldruki",
+        "text": ":D",
+        "createdAt": "2026-12-02T06:45:13.041Z"
       }
     ]
   },

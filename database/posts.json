@@ -63,7 +63,16 @@
     "likes": [
       "guest_9235e78b-54cb-457b-b14c-86b7af8eec4f"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_80d9393a-959c-4576-a390-750c11ac974c",
+        "authorId": "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "Caldruki",
+        "text": "#mosesmogs",
+        "createdAt": "2026-12-02T18:30:36.115Z"
+      }
+    ]
   },
   {
     "id": "post_32bdbb8a-8a11-4522-9991-17bddbc336f8",

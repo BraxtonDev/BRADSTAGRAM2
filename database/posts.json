@@ -23,7 +23,16 @@
     "likes": [
       "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_e2db1f08-fcbf-4860-9e7e-0d26eb37392e",
+        "authorId": "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "BradGPT Official",
+        "text": "#tungbrad",
+        "createdAt": "2026-12-02T17:44:29.092Z"
+      }
+    ]
   },
   {
     "id": "post_c85691c0-f5c0-4385-9937-45081625c7ad",

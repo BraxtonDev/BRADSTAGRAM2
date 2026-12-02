@@ -13,7 +13,16 @@
     "createdAt": "2026-12-02T23:20:00.722Z",
     "expiresAt": "2026-12-17T23:20:00.722Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_6c80c7a3-a9f0-403d-903d-27ff8071c254",
+        "authorId": "guest_46135b69-f6a9-42e3-b249-303724dadd99",
+        "fp": "fp_110xch3qo1y",
+        "authorName": "ihateoliver",
+        "text": "yea bro u missed the text",
+        "createdAt": "2026-12-02T23:47:13.460Z"
+      }
+    ]
   },
   {
     "id": "post_aabe4244-dd4a-43fe-a2eb-129928d19307",

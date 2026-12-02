@@ -777,7 +777,16 @@
     "createdAt": "2026-12-02T04:49:19.978Z",
     "expiresAt": "2026-12-17T04:49:19.978Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_5ba953c8-6edc-4dee-a8bc-d2b6ce7637ad",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "fp": "fp_qv6i257mus",
+        "authorName": "OwenAI",
+        "text": "no it isn't",
+        "createdAt": "2026-12-02T16:02:34.792Z"
+      }
+    ]
   },
   {
     "id": "post_9fccaa31-04ca-417a-85d6-4acc783b9279",

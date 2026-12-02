@@ -653,7 +653,15 @@
     "likes": [
       "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_1796228379159",
+        "authorId": "guest_09c9d7ab-ef5f-42d5-a1ce-953e1fc1488e",
+        "authorName": "Hamood",
+        "text": "yo wtf\\",
+        "createdAt": "2026-12-02T16:19:39.159Z"
+      }
+    ]
   },
   {
     "id": "post_c65476ea-23bb-4c58-b7bc-11ba24311d7d",

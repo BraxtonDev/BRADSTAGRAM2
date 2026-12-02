@@ -15,7 +15,16 @@
     "likes": [
       "guest_f69c1829-e012-4c3a-baa1-f0ab36c46dce"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_43485518-ad3b-42f6-920b-a917114a4581",
+        "authorId": "guest_f69c1829-e012-4c3a-baa1-f0ab36c46dce",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Atticus_Tucker",
+        "text": "yep",
+        "createdAt": "2026-12-02T18:33:50.956Z"
+      }
+    ]
   },
   {
     "id": "post_3427a1cd-167b-4259-a137-452a046286bd",

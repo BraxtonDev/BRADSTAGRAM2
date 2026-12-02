@@ -202,7 +202,16 @@
       "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295",
       "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_dda3c441-858f-456b-8cec-3376b332d66f",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "fp": "fp_qv6i257mus",
+        "authorName": "OwenAI",
+        "text": "I like that you spelled Jose \"Hose\"",
+        "createdAt": "2026-12-02T20:26:10.519Z"
+      }
+    ]
   },
   {
     "id": "post_7f2c6a22-78b3-4a15-97a1-da8c42fa8fdf",

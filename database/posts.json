@@ -710,6 +710,14 @@
         "authorName": "Caldruki",
         "text": "yea both",
         "createdAt": "2026-12-02T06:59:14.853Z"
+      },
+      {
+        "id": "comment_431e6fe0-c773-47d5-9647-e756eba9db65",
+        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "f_in_chat",
+        "text": "ok",
+        "createdAt": "2026-12-02T06:59:24.631Z"
       }
     ]
   },

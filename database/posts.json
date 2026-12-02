@@ -275,7 +275,16 @@
     "createdAt": "2026-12-02T01:06:47.852Z",
     "expiresAt": "2026-12-17T01:06:47.852Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_3c92f116-4f50-45e7-b3de-61dbff84dbf7",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "fp": "fp_qv6i257mus",
+        "authorName": "OwenAI",
+        "text": "yes it is a similar vibe that you get from public restrooms in schools",
+        "createdAt": "2026-12-02T01:56:07.925Z"
+      }
+    ]
   },
   {
     "id": "post_00927923-e525-4969-b081-5b8a64e3a397",

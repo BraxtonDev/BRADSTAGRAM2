@@ -27,7 +27,8 @@
     "bypass": true,
     "frames": [
       "sapphire",
-      "emerald"
+      "emerald",
+      "ruby"
     ],
     "frame": "sapphire",
     "fp": "fp_10c3slfmnbs",

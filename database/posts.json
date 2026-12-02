@@ -13,7 +13,16 @@
     "createdAt": "2026-12-02T16:32:23.516Z",
     "expiresAt": "2026-12-17T16:32:23.516Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_13be0e15-b652-430c-8cf4-6f9a61689afd",
+        "authorId": "guest_71f86e26-6637-43c6-9f3d-75c015dff81a",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "King Plug",
+        "text": "Dms plss",
+        "createdAt": "2026-12-02T16:33:48.898Z"
+      }
+    ]
   },
   {
     "id": "post_f8165fdb-c711-4ac3-9190-03afde8fe5f8",

@@ -549,6 +549,14 @@
         "authorName": "Caldruki",
         "text": ":D",
         "createdAt": "2026-12-02T06:45:13.041Z"
+      },
+      {
+        "id": "comment_36d0363b-088a-485d-b554-8dfd6faf5399",
+        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "f_in_chat",
+        "text": "I was never hit in the face",
+        "createdAt": "2026-12-02T06:45:17.688Z"
       }
     ]
   },

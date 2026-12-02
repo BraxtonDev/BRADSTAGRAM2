@@ -363,7 +363,16 @@
     "createdAt": "2026-12-02T20:00:12.359Z",
     "expiresAt": "2026-12-17T20:00:12.359Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_43429bfe-2f1b-4713-bff9-d78491e6d890",
+        "authorId": "guest_46135b69-f6a9-42e3-b249-303724dadd99",
+        "fp": "fp_110xch3qo1y",
+        "authorName": "ihateoliver",
+        "text": "ive been in the hills fukin dude",
+        "createdAt": "2026-12-02T22:04:03.192Z"
+      }
+    ]
   },
   {
     "id": "post_7c31c300-f321-4bcc-a822-8309af220886",

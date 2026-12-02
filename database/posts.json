@@ -152,6 +152,14 @@
         "authorName": "Caldruki",
         "text": "here I'll have him tell you",
         "createdAt": "2026-12-02T16:03:18.227Z"
+      },
+      {
+        "id": "comment_7f9dafd9-665c-43df-8d4c-7eb984ef999b",
+        "authorId": "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "Caldruki",
+        "text": "I'm gonna ban you -Brad",
+        "createdAt": "2026-12-02T16:03:34.859Z"
       }
     ]
   },

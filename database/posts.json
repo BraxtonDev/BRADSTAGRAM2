@@ -13,7 +13,16 @@
     "createdAt": "2026-12-02T06:19:54.269Z",
     "expiresAt": "2026-12-17T06:19:54.269Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_5169a3e4-11ef-46e8-b2f2-2526542ca0a0",
+        "authorId": "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "Caldruki",
+        "text": "ok",
+        "createdAt": "2026-12-02T06:20:13.549Z"
+      }
+    ]
   },
   {
     "id": "post_ee4a25e8-9ed9-445e-a74c-e573079732a3",

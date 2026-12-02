@@ -1998,6 +1998,13 @@
         "authorName": "Caldruki",
         "text": "amazing video Mr brad",
         "createdAt": "2026-12-02T07:47:44.015Z"
+      },
+      {
+        "id": "comment_1796228462583",
+        "authorId": "guest_09c9d7ab-ef5f-42d5-a1ce-953e1fc1488e",
+        "authorName": "Hamood",
+        "text": "yo",
+        "createdAt": "2026-12-02T16:21:02.583Z"
       }
     ],
     "keepUntil": "2026-12-30T03:55:21.976Z"

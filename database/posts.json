@@ -3458,6 +3458,14 @@
         "authorName": "Lesluk",
         "text": "the bradley cellular device incident",
         "createdAt": "2026-12-01T20:43:55.003Z"
+      },
+      {
+        "id": "comment_20270e56-a542-4b47-917a-d749d616f3fb",
+        "authorId": "guest_5dd0d5f4-f06b-4692-bb6c-f3bb56bb3a24",
+        "fp": "fp_vgb3aoesdj",
+        "authorName": "Bradrot",
+        "text": "ts wild",
+        "createdAt": "2026-12-02T02:07:59.111Z"
       }
     ]
   },

@@ -111,7 +111,16 @@
     "createdAt": "2026-12-02T16:02:52.741Z",
     "expiresAt": "2026-12-17T16:02:52.741Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_b1f08448-b354-4a25-88f2-b946e6e98bc0",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "fp": "fp_qv6i257mus",
+        "authorName": "OwenAI",
+        "text": "bradley NEEDS to make rules the communist republic is falling ☭😔",
+        "createdAt": "2026-12-02T16:32:16.790Z"
+      }
+    ]
   },
   {
     "id": "post_ac84b152-317e-4b65-a225-168c10d70356",

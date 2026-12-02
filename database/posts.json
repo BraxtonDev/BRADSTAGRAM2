@@ -37,6 +37,14 @@
         "authorName": "ihateoliver",
         "text": "shut up",
         "createdAt": "2026-12-02T17:29:40.544Z"
+      },
+      {
+        "id": "comment_63bfac4f-4f40-4ce7-8d6a-443bb2e970b4",
+        "authorId": "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "ihateoliver",
+        "text": "evil dante better",
+        "createdAt": "2026-12-02T17:29:47.688Z"
       }
     ]
   },

@@ -13,7 +13,16 @@
     "createdAt": "2026-12-02T15:55:11.056Z",
     "expiresAt": "2026-12-17T15:55:11.056Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_cad34f59-0717-4720-96fc-73da5a48fe77",
+        "authorId": "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "Caldruki",
+        "text": "poopsseages",
+        "createdAt": "2026-12-02T15:58:29.121Z"
+      }
+    ]
   },
   {
     "id": "post_22aad2db-2325-4712-993a-dea1f3234dc3",

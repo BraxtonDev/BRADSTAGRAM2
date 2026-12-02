@@ -101,6 +101,14 @@
         "authorName": "ihateoliver",
         "text": "evil dante better",
         "createdAt": "2026-12-02T17:29:47.688Z"
+      },
+      {
+        "id": "comment_7746a24f-664f-41d7-9d48-e5767b75c8f2",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "fp": "fp_qv6i257mus",
+        "authorName": "OwenAI",
+        "text": "@ihateoliver shush temu gpt",
+        "createdAt": "2026-12-02T17:49:39.917Z"
       }
     ]
   },

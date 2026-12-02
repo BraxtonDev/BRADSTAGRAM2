@@ -261,6 +261,14 @@
         "authorName": "Foot_licker",
         "text": "tada",
         "createdAt": "2026-12-02T06:30:46.393Z"
+      },
+      {
+        "id": "comment_b6d51308-e3f1-43a9-a6bb-5442d848c188",
+        "authorId": "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "Caldruki",
+        "text": "what's that do",
+        "createdAt": "2026-12-02T06:30:52.307Z"
       }
     ]
   },

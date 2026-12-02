@@ -420,7 +420,10 @@
     "name": "\"Real_person\"",
     "bio": "",
     "fp": "fp_f9tb9d4klr",
-    "bypass": true
+    "bypass": true,
+    "following": [
+      "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e"
+    ]
   },
   "guest_70a95daa-384e-4fac-b900-3bc6c466c262": {
     "name": "bob",

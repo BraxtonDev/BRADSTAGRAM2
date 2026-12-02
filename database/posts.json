@@ -3510,7 +3510,16 @@
     "createdAt": "2026-11-30T17:58:47.841Z",
     "expiresAt": "2026-12-15T17:58:47.841Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_4004a28a-f619-4e8b-91b5-489986768638",
+        "authorId": "guest_5dd0d5f4-f06b-4692-bb6c-f3bb56bb3a24",
+        "fp": "fp_vgb3aoesdj",
+        "authorName": "Bradrot",
+        "text": "It is called the Bradpocolyps",
+        "createdAt": "2026-12-02T02:09:07.394Z"
+      }
+    ]
   },
   {
     "id": "post_383aa38a-fec4-4d19-8ab1-db27f86d1943",

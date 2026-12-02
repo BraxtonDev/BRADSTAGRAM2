@@ -29,7 +29,9 @@
     "videoUrl": "",
     "createdAt": "2026-12-02T14:59:30.912Z",
     "expiresAt": "2026-12-17T14:59:30.912Z",
-    "likes": [],
+    "likes": [
+      "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c"
+    ],
     "comments": []
   },
   {

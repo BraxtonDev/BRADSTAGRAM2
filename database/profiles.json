@@ -212,7 +212,11 @@
   "guest_d7153ab8-c7a1-477e-9003-051a9acc8532": {
     "name": "The green goon",
     "bio": "wasa  yo",
-    "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1795206484642_3f83wow.jpg"
+    "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1795206484642_3f83wow.jpg",
+    "fp": "fp_t4vq690tmp",
+    "following": [
+      "guest_46135b69-f6a9-42e3-b249-303724dadd99"
+    ]
   },
   "guest_de2876ea-9d4a-4493-9e3c-5a61f8104576": {
     "name": "PCdemon_67",

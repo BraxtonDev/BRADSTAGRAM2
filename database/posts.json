@@ -1435,6 +1435,14 @@
         "authorName": "f_in_chat",
         "text": "#communism",
         "createdAt": "2026-12-02T07:44:24.585Z"
+      },
+      {
+        "id": "comment_0e480a09-90b6-40ec-884a-bfb0b5c32e13",
+        "authorId": "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "Caldruki",
+        "text": "loll",
+        "createdAt": "2026-12-02T07:45:47.404Z"
       }
     ],
     "keepUntil": "2027-01-03T22:46:45.817Z"

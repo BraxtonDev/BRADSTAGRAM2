@@ -95,34 +95,6 @@
     "comments": []
   },
   {
-    "id": "post_eacd4385-ac1b-4ebf-a841-7b14dcdbc58c",
-    "authorId": "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e",
-    "fp": "fp_2212ulay9fz",
-    "authorName": "caldruki",
-    "caption": "My pet chicken has that drip😎😎 #littlebengoestobigben \nSHOUTOUT TO @BRADROT !!!!!! #RipMateoOalgo",
-    "imageUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/post_1796178962029_5lekydn.jpg",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-02T02:36:03.638Z",
-    "expiresAt": "2026-12-17T02:36:03.638Z",
-    "likes": [
-      "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4"
-    ],
-    "comments": [
-      {
-        "id": "comment_6dc8c95f-5573-428a-a81c-78d1471b141d",
-        "authorId": "guest_46135b69-f6a9-42e3-b249-303724dadd99",
-        "fp": "fp_110xch3qo1y",
-        "authorName": "ihateoliver",
-        "text": "i think bradly took finns account",
-        "createdAt": "2026-12-02T02:36:27.644Z"
-      }
-    ],
-    "editedAt": "2026-12-02T02:39:02.353Z"
-  },
-  {
     "id": "post_473b005f-254d-4e29-9299-50923dd02c69",
     "authorId": "guest_46135b69-f6a9-42e3-b249-303724dadd99",
     "fp": "fp_110xch3qo1y",

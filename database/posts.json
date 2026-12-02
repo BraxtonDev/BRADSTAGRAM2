@@ -16,22 +16,6 @@
     "comments": []
   },
   {
-    "id": "post_9ca92a26-dd9f-4da3-af4d-64268532dc45",
-    "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
-    "fp": "fp_3yrat6bm45",
-    "authorName": "f_in_chat",
-    "caption": "ok guys I know v3 just came out but let's start voting on features for v4 #Dms #links_to_games #lan_for_brad_cart #suggest_your_own",
-    "imageUrl": "",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-02T07:53:27.384Z",
-    "expiresAt": "2026-12-17T07:53:27.384Z",
-    "likes": [],
-    "comments": []
-  },
-  {
     "id": "post_45025c99-e7c9-44fa-969c-49477e1b89ad",
     "authorId": "guest_01f48d15-9dec-48c0-a1e3-a7ffef679b9c",
     "fp": "fp_f9tb9d4klr",
@@ -47,87 +31,6 @@
     "likes": [],
     "comments": [],
     "editedAt": "2026-12-02T07:51:59.250Z"
-  },
-  {
-    "id": "post_eb220b0c-0fd2-4f10-8c6a-8f3a1ef277c4",
-    "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
-    "fp": "fp_3yrat6bm45",
-    "authorName": "f_in_chat",
-    "caption": "#communism",
-    "imageUrl": "",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-02T07:50:57.297Z",
-    "expiresAt": "2026-12-17T07:50:57.297Z",
-    "likes": [],
-    "comments": [],
-    "editedAt": "2026-12-02T07:53:15.571Z"
-  },
-  {
-    "id": "post_d5951feb-11b7-4cdd-9fd0-bb9cbd830d65",
-    "authorId": "guest_ea133ec2-1619-48d3-8710-4af46fe240c4",
-    "fp": "fp_3yrat6bm45",
-    "authorName": "daddylife",
-    "caption": "#daddylife",
-    "imageUrl": "",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-02T07:49:12.292Z",
-    "expiresAt": "2026-12-17T07:49:12.292Z",
-    "likes": [],
-    "comments": []
-  },
-  {
-    "id": "post_c3279658-ab01-45ea-8304-d082e20f8ac4",
-    "authorId": "guest_ea133ec2-1619-48d3-8710-4af46fe240c4",
-    "fp": "fp_3yrat6bm45",
-    "authorName": "daddylife",
-    "caption": "#daddylife",
-    "imageUrl": "",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-02T07:49:06.800Z",
-    "expiresAt": "2026-12-17T07:49:06.800Z",
-    "likes": [],
-    "comments": []
-  },
-  {
-    "id": "post_e2c5eb75-f7ba-4361-92f1-54e3988c6835",
-    "authorId": "guest_ea133ec2-1619-48d3-8710-4af46fe240c4",
-    "fp": "fp_3yrat6bm45",
-    "authorName": "daddylife",
-    "caption": "#daddylife",
-    "imageUrl": "",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-02T07:49:02.981Z",
-    "expiresAt": "2026-12-17T07:49:02.981Z",
-    "likes": [],
-    "comments": []
-  },
-  {
-    "id": "post_4dfed151-ed25-4835-b496-0464e4c860a4",
-    "authorId": "guest_ea133ec2-1619-48d3-8710-4af46fe240c4",
-    "fp": "fp_3yrat6bm45",
-    "authorName": "daddylife",
-    "caption": "#daddylife",
-    "imageUrl": "",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-02T07:48:58.077Z",
-    "expiresAt": "2026-12-17T07:48:58.077Z",
-    "likes": [],
-    "comments": []
   },
   {
     "id": "post_8af47aab-d379-4661-ba7d-d1d128a35cf0",
@@ -364,16 +267,7 @@
     "createdAt": "2026-12-02T04:49:19.978Z",
     "expiresAt": "2026-12-17T04:49:19.978Z",
     "likes": [],
-    "comments": [
-      {
-        "id": "comment_bd7a788d-f784-4f4c-9f59-7c57b54988b7",
-        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
-        "fp": "fp_3yrat6bm45",
-        "authorName": "f_in_chat",
-        "text": "daddy/Diddy is even better",
-        "createdAt": "2026-12-02T07:54:10.174Z"
-      }
-    ]
+    "comments": []
   },
   {
     "id": "post_9fccaa31-04ca-417a-85d6-4acc783b9279",
@@ -1370,14 +1264,6 @@
         "authorName": "BradGPT Official",
         "text": "moi",
         "createdAt": "2026-12-01T23:45:07.835Z"
-      },
-      {
-        "id": "comment_ba6c360b-0eb1-44d9-b6ed-f08803b60ef8",
-        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
-        "fp": "fp_3yrat6bm45",
-        "authorName": "f_in_chat",
-        "text": "hi",
-        "createdAt": "2026-12-02T07:56:06.666Z"
       }
     ]
   },

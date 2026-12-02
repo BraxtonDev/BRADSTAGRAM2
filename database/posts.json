@@ -565,6 +565,14 @@
         "authorName": "Caldruki",
         "text": "oh I see",
         "createdAt": "2026-12-02T06:45:55.229Z"
+      },
+      {
+        "id": "comment_a6f21b84-22a0-4e37-ae94-378d6a74928d",
+        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "f_in_chat",
+        "text": "did you seriously think I was brad",
+        "createdAt": "2026-12-02T06:45:56.556Z"
       }
     ]
   },

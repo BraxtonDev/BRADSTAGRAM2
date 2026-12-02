@@ -86,7 +86,16 @@
     "likes": [
       "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_4cfd9d0b-4986-4d1d-86a2-610a80e8d8bc",
+        "authorId": "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "Caldruki",
+        "text": "post a video in the feed and it'll go in reels🙂",
+        "createdAt": "2026-12-02T23:53:23.042Z"
+      }
+    ]
   },
   {
     "id": "post_33e69b1f-24d2-45d8-9a0c-5ad19b662d3d",

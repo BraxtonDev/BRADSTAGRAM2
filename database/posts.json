@@ -164,7 +164,16 @@
     "likes": [
       "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_0ad388b1-3c6a-4872-a4df-82522ad2123e",
+        "authorId": "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "JoseIsRealChinese",
+        "text": "yum dog",
+        "createdAt": "2026-12-02T15:22:06.530Z"
+      }
+    ]
   },
   {
     "id": "post_7e7b6c8a-18b3-46d9-a586-56078e7d188d",

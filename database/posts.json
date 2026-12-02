@@ -13,7 +13,16 @@
     "createdAt": "2026-12-02T15:59:48.058Z",
     "expiresAt": "2026-12-17T15:59:48.058Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_c3d7d404-0d72-47e1-aee9-a3e0dd2751ed",
+        "authorId": "guest_71f86e26-6637-43c6-9f3d-75c015dff81a",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "King Plug",
+        "text": ":)",
+        "createdAt": "2026-12-02T16:00:50.734Z"
+      }
+    ]
   },
   {
     "id": "post_ed9a8640-423c-4997-a5f3-ec29dff44381",

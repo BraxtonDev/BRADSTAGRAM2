@@ -284,7 +284,11 @@
     "name": "Bradrot",
     "bio": "Bradley but larps",
     "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1796080530359_eisc1jg.jpg",
-    "bypass": true
+    "bypass": true,
+    "fp": "fp_vgb3aoesdj",
+    "following": [
+      "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2"
+    ]
   },
   "guest_b87ce83b-8793-4f8a-87af-210f2c176a9b": {
     "name": "Channel BGPT News",

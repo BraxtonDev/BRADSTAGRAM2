@@ -742,6 +742,14 @@
         "authorName": "Caldruki",
         "text": "I'll make a new acc tommorrow",
         "createdAt": "2026-12-02T06:56:34.561Z"
+      },
+      {
+        "id": "comment_922171ca-e880-4948-a21b-4e207b3d7209",
+        "authorId": "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "Caldruki",
+        "text": "I did record it",
+        "createdAt": "2026-12-02T06:57:29.878Z"
       }
     ]
   },

@@ -346,14 +346,6 @@
         "createdAt": "2026-12-02T04:30:21.234Z"
       },
       {
-        "id": "comment_be8fad7d-c307-4681-8441-7e911482d71f",
-        "authorId": "guest_70a95daa-384e-4fac-b900-3bc6c466c262",
-        "fp": "fp_3yrat6bm45",
-        "authorName": "bob",
-        "text": "\"Real\"",
-        "createdAt": "2026-12-02T04:31:18.771Z"
-      },
-      {
         "id": "comment_ba8d0f26-b485-4789-a1e8-1b84bedaf92e",
         "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
         "fp": "fp_3yrat6bm45",

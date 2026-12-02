@@ -346,7 +346,16 @@
     "createdAt": "2026-12-02T04:49:19.978Z",
     "expiresAt": "2026-12-17T04:49:19.978Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_bd7a788d-f784-4f4c-9f59-7c57b54988b7",
+        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "f_in_chat",
+        "text": "daddy/Diddy is even better",
+        "createdAt": "2026-12-02T07:54:10.174Z"
+      }
+    ]
   },
   {
     "id": "post_9fccaa31-04ca-417a-85d6-4acc783b9279",

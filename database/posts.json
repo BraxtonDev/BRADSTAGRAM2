@@ -13,7 +13,16 @@
     "createdAt": "2026-12-02T16:01:15.086Z",
     "expiresAt": "2026-12-17T16:01:15.086Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_8e42244b-7337-4f1e-9b89-59eba5719301",
+        "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
+        "fp": "fp_t4vq690tmp",
+        "authorName": "The green goon",
+        "text": "wats up oliver",
+        "createdAt": "2026-12-02T16:01:30.545Z"
+      }
+    ]
   },
   {
     "id": "post_dc6cc241-dcd2-41f0-b195-f1b8fe773be2",

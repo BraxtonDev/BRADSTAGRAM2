@@ -39,7 +39,16 @@
     "createdAt": "2026-12-02T05:23:43.230Z",
     "expiresAt": "2026-12-17T05:23:43.230Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_43ec59cb-4ec0-45e1-9e93-f3424a186fa2",
+        "authorId": "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "Caldruki",
+        "text": "#BanBRADGPTOFFICIAL",
+        "createdAt": "2026-12-02T05:32:23.806Z"
+      }
+    ]
   },
   {
     "id": "post_225f6d56-6298-4dad-80d7-46e856c50f31",

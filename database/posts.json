@@ -13,7 +13,16 @@
     "createdAt": "2026-12-02T06:07:52.050Z",
     "expiresAt": "2026-12-17T06:07:52.050Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_55e40416-87a5-44d4-afd9-c02c797e0f7b",
+        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Foot_licker",
+        "text": ";)",
+        "createdAt": "2026-12-02T06:08:28.908Z"
+      }
+    ]
   },
   {
     "id": "post_4e81f3e5-52d5-4b31-92fb-0e1b9afecfc9",

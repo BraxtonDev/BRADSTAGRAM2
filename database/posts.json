@@ -477,6 +477,14 @@
         "authorName": "Caldruki",
         "text": "right",
         "createdAt": "2026-12-02T06:40:58.303Z"
+      },
+      {
+        "id": "comment_bf5b9a99-96de-475c-9270-57e1dcc35ac7",
+        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "f_in_chat",
+        "text": "then you would have already been banned",
+        "createdAt": "2026-12-02T06:41:33.998Z"
       }
     ]
   },

@@ -13,7 +13,16 @@
     "createdAt": "2026-12-02T06:07:08.008Z",
     "expiresAt": "2026-12-17T06:07:08.008Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_befddaee-7a3f-4b70-9c07-b1d945423217",
+        "authorId": "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "Caldruki",
+        "text": "HOW DID YOU KNOW IT",
+        "createdAt": "2026-12-02T06:07:24.239Z"
+      }
+    ]
   },
   {
     "id": "post_ef32da1c-6771-4418-803a-c58dd89ddff3",

@@ -454,6 +454,9 @@
     "name": "Atticus_Tucker",
     "bio": "8th grade Lamar Middle school",
     "fp": "fp_3yrat6bm45",
-    "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1796233325850_h435zom.jpg"
+    "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1796233325850_h435zom.jpg",
+    "following": [
+      "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b"
+    ]
   }
 }

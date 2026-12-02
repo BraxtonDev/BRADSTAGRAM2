@@ -613,6 +613,14 @@
         "authorName": "Caldruki",
         "text": "ok",
         "createdAt": "2026-12-02T06:48:41.510Z"
+      },
+      {
+        "id": "comment_c657a374-7343-4f60-bfa6-7630bbfad6f0",
+        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "f_in_chat",
+        "text": "make sure to be in the third tab",
+        "createdAt": "2026-12-02T06:48:43.734Z"
       }
     ]
   },

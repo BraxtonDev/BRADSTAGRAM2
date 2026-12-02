@@ -29,7 +29,16 @@
     "createdAt": "2026-12-02T17:29:27.552Z",
     "expiresAt": "2026-12-17T17:29:27.552Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_12e85cef-a759-4d21-9b2d-b50407662db2",
+        "authorId": "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "ihateoliver",
+        "text": "shut up",
+        "createdAt": "2026-12-02T17:29:40.544Z"
+      }
+    ]
   },
   {
     "id": "post_d86ae824-1f0c-4487-8284-c406ac5b9a37",

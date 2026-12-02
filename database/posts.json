@@ -509,6 +509,14 @@
         "authorName": "f_in_chat",
         "text": "do you want an alt",
         "createdAt": "2026-12-02T06:42:57.763Z"
+      },
+      {
+        "id": "comment_4fd9dc76-d439-4f9a-87fa-1c7c2f6ee6e6",
+        "authorId": "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "Caldruki",
+        "text": "nah I'm good",
+        "createdAt": "2026-12-02T06:43:15.957Z"
       }
     ]
   },

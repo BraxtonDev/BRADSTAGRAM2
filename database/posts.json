@@ -13,7 +13,16 @@
     "createdAt": "2026-12-02T02:36:03.638Z",
     "expiresAt": "2026-12-17T02:36:03.638Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_6dc8c95f-5573-428a-a81c-78d1471b141d",
+        "authorId": "guest_46135b69-f6a9-42e3-b249-303724dadd99",
+        "fp": "fp_110xch3qo1y",
+        "authorName": "ihateoliver",
+        "text": "i think bradly took finns account",
+        "createdAt": "2026-12-02T02:36:27.644Z"
+      }
+    ]
   },
   {
     "id": "post_473b005f-254d-4e29-9299-50923dd02c69",

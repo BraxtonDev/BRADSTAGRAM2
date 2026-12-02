@@ -56,14 +56,6 @@
     "likes": [],
     "comments": [
       {
-        "id": "comment_3d196cee-0039-408e-9f12-13bd68d16b82",
-        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
-        "fp": "fp_3yrat6bm45",
-        "authorName": "Foot_licker",
-        "text": "have fun",
-        "createdAt": "2026-12-02T06:12:07.597Z"
-      },
-      {
         "id": "comment_07930ebe-be1e-4761-ba1b-e16df4a6c6e8",
         "authorId": "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e",
         "fp": "fp_2212ulay9fz",

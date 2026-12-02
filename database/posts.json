@@ -445,6 +445,14 @@
         "authorName": "f_in_chat",
         "text": "lol",
         "createdAt": "2026-12-02T06:39:29.502Z"
+      },
+      {
+        "id": "comment_608004e1-174b-4cfc-bbf7-87e415865490",
+        "authorId": "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "Caldruki",
+        "text": "r u lowk Oliver?",
+        "createdAt": "2026-12-02T06:39:30.048Z"
       }
     ]
   },

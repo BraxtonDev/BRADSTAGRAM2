@@ -281,31 +281,6 @@
     "editedAt": "2026-12-02T16:37:13.217Z"
   },
   {
-    "id": "post_8f2002fd-2b0b-4e5e-a66d-fc42972ee7ab",
-    "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
-    "fp": "fp_3yrat6bm45",
-    "authorName": "f_in_chat",
-    "caption": "k guys I know v3 just came out but let's start voting on features for v4 #Dms #links_to_games #lan_for_brad_cart #suggest_your_own",
-    "imageUrl": "",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-02T16:32:23.516Z",
-    "expiresAt": "2026-12-17T16:32:23.516Z",
-    "likes": [],
-    "comments": [
-      {
-        "id": "comment_13be0e15-b652-430c-8cf4-6f9a61689afd",
-        "authorId": "guest_71f86e26-6637-43c6-9f3d-75c015dff81a",
-        "fp": "fp_1yblpx1g7mi",
-        "authorName": "King Plug",
-        "text": "Dms plss",
-        "createdAt": "2026-12-02T16:33:48.898Z"
-      }
-    ]
-  },
-  {
     "id": "post_f8165fdb-c711-4ac3-9190-03afde8fe5f8",
     "authorId": "guest_71f86e26-6637-43c6-9f3d-75c015dff81a",
     "fp": "fp_1yblpx1g7mi",

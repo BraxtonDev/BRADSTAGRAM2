@@ -205,6 +205,14 @@
         "authorName": "Foot_licker",
         "text": "ok",
         "createdAt": "2026-12-02T06:28:03.989Z"
+      },
+      {
+        "id": "comment_96b472f6-391d-4610-aa51-500829b79be7",
+        "authorId": "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "Caldruki",
+        "text": "oh I see",
+        "createdAt": "2026-12-02T06:28:04.564Z"
       }
     ]
   },

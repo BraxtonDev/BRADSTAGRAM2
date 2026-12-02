@@ -29,6 +29,14 @@
         "authorName": "Caldruki",
         "text": "yo who r u...",
         "createdAt": "2026-12-02T06:08:49.202Z"
+      },
+      {
+        "id": "comment_93326bd9-15de-456a-a0ac-2bd6c206bd9b",
+        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Foot_licker",
+        "text": "I know everything",
+        "createdAt": "2026-12-02T06:08:52.241Z"
       }
     ]
   },

@@ -128,7 +128,16 @@
     "createdAt": "2026-12-02T16:36:23.655Z",
     "expiresAt": "2026-12-17T16:36:23.655Z",
     "likes": [],
-    "comments": [],
+    "comments": [
+      {
+        "id": "comment_5fc7200c-3bdc-4e51-b2c5-ab1021d99c09",
+        "authorId": "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "ihateoliver",
+        "text": "bro me too",
+        "createdAt": "2026-12-02T17:28:46.306Z"
+      }
+    ],
     "editedAt": "2026-12-02T16:37:13.217Z"
   },
   {

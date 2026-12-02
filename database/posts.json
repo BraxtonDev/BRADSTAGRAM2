@@ -253,6 +253,14 @@
         "authorName": "Caldruki",
         "text": "hold on for what",
         "createdAt": "2026-12-02T06:29:09.212Z"
+      },
+      {
+        "id": "comment_b48fc62e-bb73-487a-baca-106fa9edabdb",
+        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Foot_licker",
+        "text": "tada",
+        "createdAt": "2026-12-02T06:30:46.393Z"
       }
     ]
   },

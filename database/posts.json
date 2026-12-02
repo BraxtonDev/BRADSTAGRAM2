@@ -9,7 +9,16 @@
     "createdAt": "2026-12-02T01:15:41.025Z",
     "expiresAt": "2026-12-17T01:15:41.025Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_0758067f-7732-468a-ab59-c62d334b4f4c",
+        "authorId": "guest_5dd0d5f4-f06b-4692-bb6c-f3bb56bb3a24",
+        "fp": "fp_vgb3aoesdj",
+        "authorName": "Bradrot",
+        "text": "i agree",
+        "createdAt": "2026-12-02T01:17:54.484Z"
+      }
+    ]
   },
   {
     "id": "post_fa916042-997b-4db7-9f59-1e84b2559b28",

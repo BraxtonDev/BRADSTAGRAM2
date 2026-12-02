@@ -609,7 +609,15 @@
     "likes": [
       "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_1796228347385",
+        "authorId": "guest_09c9d7ab-ef5f-42d5-a1ce-953e1fc1488e",
+        "authorName": "Hamood",
+        "text": "what the helly",
+        "createdAt": "2026-12-02T16:19:07.385Z"
+      }
+    ]
   },
   {
     "id": "post_c7291528-db23-44b3-b9aa-93cc9c4c289e",

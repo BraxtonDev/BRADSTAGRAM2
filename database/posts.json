@@ -13,7 +13,16 @@
     "createdAt": "2026-12-02T01:51:09.608Z",
     "expiresAt": "2026-12-17T01:51:09.608Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_a31185f2-d6b2-427e-b47f-42a7de999181",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "fp": "fp_qv6i257mus",
+        "authorName": "OwenAI",
+        "text": "no I don't want to follow ai slop (no offense) #littlebengoestobigben #ihateixl",
+        "createdAt": "2026-12-02T01:53:10.533Z"
+      }
+    ]
   },
   {
     "id": "post_c1447716-4ada-4576-b65f-6af463f792c9",

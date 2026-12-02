@@ -381,6 +381,14 @@
         "authorName": "Caldruki",
         "text": "oh damn",
         "createdAt": "2026-12-02T06:36:57.598Z"
+      },
+      {
+        "id": "comment_f70ef812-95b0-488d-80e8-748ac54feb54",
+        "authorId": "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "Caldruki",
+        "text": "Bradgptofficial has banned like 4 people for their names",
+        "createdAt": "2026-12-02T06:37:16.467Z"
       }
     ]
   },

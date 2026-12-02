@@ -126,7 +126,16 @@
     "createdAt": "2026-12-02T03:22:45.783Z",
     "expiresAt": "2026-12-17T03:22:45.783Z",
     "likes": [],
-    "comments": [],
+    "comments": [
+      {
+        "id": "comment_a4d6b403-6591-4371-83d6-9b7d4efc1f7b",
+        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Foot_licker",
+        "text": "don't think you can on here",
+        "createdAt": "2026-12-02T04:24:34.407Z"
+      }
+    ],
     "editedAt": "2026-12-02T03:25:59.858Z"
   },
   {

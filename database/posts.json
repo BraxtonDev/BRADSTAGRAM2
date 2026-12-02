@@ -102,7 +102,16 @@
     "likes": [
       "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_a4ed3cb0-3622-4a97-a945-fe4e50e08020",
+        "authorId": "guest_6eab792c-6f5b-43d7-b52e-a8bc36afd0f8",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "IHATEHENRY",
+        "text": "HI oliver",
+        "createdAt": "2026-12-02T19:29:27.660Z"
+      }
+    ]
   },
   {
     "id": "post_bab8e442-da4c-430c-9fb7-7467315af8d2",

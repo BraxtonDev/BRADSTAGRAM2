@@ -1,21 +1,5 @@
 [
   {
-    "id": "post_2194fe7d-1ab6-4127-82ab-7d8621f9f93c",
-    "authorId": "guest_6eab792c-6f5b-43d7-b52e-a8bc36afd0f8",
-    "fp": "fp_3yrat6bm45",
-    "authorName": "IHATEHENRY",
-    "caption": "",
-    "imageUrl": "",
-    "videoUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/video_1796239971728_16joeeg.webm",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-02T19:32:53.716Z",
-    "expiresAt": "2026-12-17T19:32:53.716Z",
-    "likes": [],
-    "comments": []
-  },
-  {
     "id": "post_d4db778c-f87c-4ab7-986d-2bbe9c95c7ce",
     "authorId": "guest_6eab792c-6f5b-43d7-b52e-a8bc36afd0f8",
     "fp": "fp_3yrat6bm45",

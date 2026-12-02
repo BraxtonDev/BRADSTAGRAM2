@@ -9,7 +9,16 @@
     "createdAt": "2026-12-02T17:44:11.956Z",
     "expiresAt": "2026-12-17T17:44:11.956Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_7ec80114-e81d-400d-a10e-453000d1d3a1",
+        "authorId": "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "BradGPT Official",
+        "text": "nah bro",
+        "createdAt": "2026-12-02T17:44:49.816Z"
+      }
+    ]
   },
   {
     "id": "post_b0297aca-8ff6-491d-82d0-fce4542bc08e",

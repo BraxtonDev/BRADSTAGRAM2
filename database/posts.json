@@ -189,6 +189,14 @@
         "authorName": "Caldruki",
         "text": "I'm in ur grade",
         "createdAt": "2026-12-02T06:27:24.512Z"
+      },
+      {
+        "id": "comment_e48051d8-e76d-4a22-afbe-bac9c3c74469",
+        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Foot_licker",
+        "text": "no I just decompiled the doc",
+        "createdAt": "2026-12-02T06:27:50.942Z"
       }
     ]
   },

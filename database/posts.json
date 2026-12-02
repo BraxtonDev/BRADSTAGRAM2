@@ -320,6 +320,14 @@
         "authorName": "Caldruki",
         "text": "but fr... Who is real person",
         "createdAt": "2026-12-02T04:30:06.901Z"
+      },
+      {
+        "id": "comment_634275b3-9c12-40c4-ae83-670f769c4018",
+        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "f_in_chat",
+        "text": "n",
+        "createdAt": "2026-12-02T07:08:54.842Z"
       }
     ],
     "editedAt": "2026-12-02T05:53:43.895Z"

@@ -494,7 +494,16 @@
     "likes": [
       "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_b62ecf8d-f806-40aa-b681-3ed1d76c351b",
+        "authorId": "guest_c8c629c3-37bb-46b9-8d60-f8c832d90a90",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "ONIGED",
+        "text": "for me",
+        "createdAt": "2026-12-02T20:32:44.379Z"
+      }
+    ]
   },
   {
     "id": "post_20c3e2d6-52bb-4933-983d-b519acba0e9b",

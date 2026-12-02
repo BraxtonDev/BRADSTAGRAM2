@@ -123,7 +123,16 @@
     "likes": [
       "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_ae301169-1857-49a7-9349-30c68ccb3352",
+        "authorId": "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
+        "fp": "fp_10c3slfmnbs",
+        "authorName": "BradGPT Official",
+        "text": "ahhhh boii this is sooo toughhhhh - Dante",
+        "createdAt": "2026-12-02T16:00:14.544Z"
+      }
+    ]
   },
   {
     "id": "post_1ad5e9f5-dd4e-402d-b689-06ed75da2ece",

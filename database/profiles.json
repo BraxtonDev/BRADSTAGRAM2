@@ -326,7 +326,8 @@
     "following": [
       "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
       "guest_b87ce83b-8793-4f8a-87af-210f2c176a9b"
-    ]
+    ],
+    "bypass": true
   },
   "guest_8bd00fb0-0226-4cdf-89c4-29b896a0e3ca": {
     "name": "EVIL Uncle Ekber",

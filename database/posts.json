@@ -63,7 +63,16 @@
     "createdAt": "2026-12-02T18:35:39.556Z",
     "expiresAt": "2026-12-17T18:35:39.556Z",
     "likes": [],
-    "comments": [],
+    "comments": [
+      {
+        "id": "comment_ba7594d3-2e58-49bf-8e85-a4e0068ff921",
+        "authorId": "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "ihateoliver",
+        "text": "yo wsp atticus",
+        "createdAt": "2026-12-02T18:41:13.276Z"
+      }
+    ],
     "editedAt": "2026-12-02T18:36:04.072Z"
   },
   {

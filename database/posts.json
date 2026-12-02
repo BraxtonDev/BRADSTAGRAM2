@@ -53,6 +53,14 @@
         "authorName": "caldruki",
         "text": "yes",
         "createdAt": "2026-12-02T02:34:03.905Z"
+      },
+      {
+        "id": "comment_0ba96d34-411c-49b8-9c3b-2e48e4abaa89",
+        "authorId": "guest_46135b69-f6a9-42e3-b249-303724dadd99",
+        "fp": "fp_110xch3qo1y",
+        "authorName": "ihateoliver",
+        "text": "no it sucks oliver gpt so good",
+        "createdAt": "2026-12-02T02:36:05.544Z"
       }
     ]
   },

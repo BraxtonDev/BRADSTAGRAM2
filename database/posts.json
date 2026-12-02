@@ -13,7 +13,16 @@
     "createdAt": "2026-12-02T06:51:00.982Z",
     "expiresAt": "2026-12-17T06:51:00.982Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_6cce7e5b-8600-42f7-818c-628711c89d55",
+        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "f_in_chat",
+        "text": "Ctrl+a Ctrl+backspace Ctrl+v",
+        "createdAt": "2026-12-02T06:52:56.732Z"
+      }
+    ]
   },
   {
     "id": "post_e8bfd6d9-c826-43d1-bfba-c99a64291a15",

@@ -421,6 +421,14 @@
         "authorName": "Caldruki",
         "text": "yea",
         "createdAt": "2026-12-02T06:38:01.335Z"
+      },
+      {
+        "id": "comment_d37e036f-057a-4f0f-89d5-1b71f307f7e0",
+        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "f in chat",
+        "text": "that better?",
+        "createdAt": "2026-12-02T06:38:56.972Z"
       }
     ]
   },

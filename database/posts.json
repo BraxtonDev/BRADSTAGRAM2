@@ -101,6 +101,14 @@
         "authorName": "Caldruki",
         "text": "I'm finn",
         "createdAt": "2026-12-02T06:22:33.102Z"
+      },
+      {
+        "id": "comment_c0b8dddb-53f3-42e6-936d-d393f504c3bf",
+        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Foot_licker",
+        "text": "please don't share my identity",
+        "createdAt": "2026-12-02T06:23:04.969Z"
       }
     ]
   },

@@ -9,7 +9,16 @@
     "createdAt": "2026-12-02T15:00:43.713Z",
     "expiresAt": "2026-12-17T15:00:43.713Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_a431c6cf-6f3d-4a0a-8d43-a96bc54ec379",
+        "authorId": "guest_c8c629c3-37bb-46b9-8d60-f8c832d90a90",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "ONIGED",
+        "text": "Thats aura",
+        "createdAt": "2026-12-02T15:07:36.758Z"
+      }
+    ]
   },
   {
     "id": "post_b5c0f499-5266-4ec1-9783-c55d8ec9ae90",

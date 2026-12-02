@@ -62,7 +62,16 @@
     "createdAt": "2026-12-02T02:34:45.745Z",
     "expiresAt": "2026-12-17T02:34:45.745Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_c0c410a2-e6be-4e8e-b904-d383a7c2d12b",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "fp": "fp_qv6i257mus",
+        "authorName": "OwenAI",
+        "text": "STOP VIBE CODING #VibeCodingHasSchoolBathroomVibes #PowerToThePeople #IHateIXL",
+        "createdAt": "2026-12-02T02:37:24.055Z"
+      }
+    ]
   },
   {
     "id": "post_16515b3a-08b4-4070-aab0-a661ce30ce75",

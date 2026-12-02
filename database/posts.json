@@ -712,7 +712,16 @@
     "likes": [
       "guest_46135b69-f6a9-42e3-b249-303724dadd99"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_16d65c35-eb51-4b59-9636-7fde097f25b2",
+        "authorId": "guest_8896ddad-70f3-4525-bcb2-94414acd5795",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "judah",
+        "text": "bro find adin nd suck it",
+        "createdAt": "2026-12-02T15:22:59.065Z"
+      }
+    ]
   },
   {
     "id": "post_84183886-e9c2-402f-91c6-bed024d2a51c",

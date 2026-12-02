@@ -70,6 +70,14 @@
         "authorName": "The green goon",
         "text": "w leak",
         "createdAt": "2026-12-02T16:01:17.911Z"
+      },
+      {
+        "id": "comment_816e7ec7-83e6-417b-a5cc-75d51901279a",
+        "authorId": "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "Caldruki",
+        "text": "brad just told me he'll ban you",
+        "createdAt": "2026-12-02T16:02:10.574Z"
       }
     ]
   },

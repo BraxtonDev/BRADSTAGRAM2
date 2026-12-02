@@ -125,7 +125,11 @@
   "guest_09c9d7ab-ef5f-42d5-a1ce-953e1fc1488e": {
     "name": "Hamad Al Sandwich",
     "bio": "I'm hamad",
-    "nameRev": 1796233595321
+    "nameRev": 1796233595321,
+    "frames": [
+      "ruby"
+    ],
+    "frame": "ruby"
   },
   "guest_3296d6b7-deef-4780-98bd-cfa29f83427c": {
     "name": "simonfromaustin",

@@ -46,16 +46,7 @@
     "createdAt": "2026-12-02T06:10:53.715Z",
     "expiresAt": "2026-12-17T06:10:53.715Z",
     "likes": [],
-    "comments": [
-      {
-        "id": "comment_07930ebe-be1e-4761-ba1b-e16df4a6c6e8",
-        "authorId": "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e",
-        "fp": "fp_2212ulay9fz",
-        "authorName": "Caldruki",
-        "text": "lowk who r u foot_licker",
-        "createdAt": "2026-12-02T06:12:23.391Z"
-      }
-    ]
+    "comments": []
   },
   {
     "id": "post_08c950bf-f32d-41b5-96b8-ba8ac82a0c3e",

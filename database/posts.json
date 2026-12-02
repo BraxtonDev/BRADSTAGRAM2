@@ -1969,7 +1969,9 @@
     "videoUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/video_1796093998138_rgo64if.webm",
     "createdAt": "2026-12-01T03:00:05.748Z",
     "expiresAt": "2026-12-16T03:00:05.748Z",
-    "likes": [],
+    "likes": [
+      "guest_5dd0d5f4-f06b-4692-bb6c-f3bb56bb3a24"
+    ],
     "comments": [
       {
         "id": "comment_994812e7-08e0-4dbd-a7e9-1f1c06e727b3",

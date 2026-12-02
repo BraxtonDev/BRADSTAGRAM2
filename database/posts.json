@@ -21,6 +21,14 @@
         "authorName": "Crincle_Waffle2",
         "text": "If you disagree battle in the comments.",
         "createdAt": "2026-12-02T20:06:30.196Z"
+      },
+      {
+        "id": "comment_d6b82bb6-3196-4be4-b468-d27e5b95f817",
+        "authorId": "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
+        "fp": "fp_10c3slfmnbs",
+        "authorName": "BradGPT Official",
+        "text": "math is red",
+        "createdAt": "2026-12-02T20:12:42.615Z"
       }
     ]
   },

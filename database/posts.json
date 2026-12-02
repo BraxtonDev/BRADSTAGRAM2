@@ -52,6 +52,14 @@
         "authorName": "caldruki",
         "text": "ENDRIQUEEEE",
         "createdAt": "2026-12-02T02:06:21.891Z"
+      },
+      {
+        "id": "comment_9f8d84a7-42fa-45f0-80cd-90ba84df77f4",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "fp": "fp_qv6i257mus",
+        "authorName": "OwenAI",
+        "text": "Bradley how do you mention people with spaces in their usernames",
+        "createdAt": "2026-12-02T02:06:50.769Z"
       }
     ]
   },

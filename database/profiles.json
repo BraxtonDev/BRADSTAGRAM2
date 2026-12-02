@@ -447,6 +447,9 @@
     "name": "judah",
     "bio": "",
     "fp": "fp_1yblpx1g7mi",
-    "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1796224896761_f6pd6c9.jpg"
+    "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1796224896761_f6pd6c9.jpg",
+    "following": [
+      "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4"
+    ]
   }
 }

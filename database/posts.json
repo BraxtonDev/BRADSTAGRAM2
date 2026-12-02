@@ -282,14 +282,6 @@
     "likes": [],
     "comments": [
       {
-        "id": "comment_22fd3434-cf18-4dce-99a0-e6758073f40b",
-        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
-        "fp": "fp_3yrat6bm45",
-        "authorName": "f_in_chat",
-        "text": "Brad how could you",
-        "createdAt": "2026-12-02T04:25:42.569Z"
-      },
-      {
         "id": "comment_6a482f24-ad7a-4dcd-ac09-d75b03310534",
         "authorId": "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e",
         "fp": "fp_2212ulay9fz",

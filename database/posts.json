@@ -2002,7 +2002,15 @@
     "createdAt": "2026-12-02T07:04:11.655Z",
     "expiresAt": "2026-12-17T07:04:11.655Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_1796247466084",
+        "authorId": "guest_f42e5a9e-5eb0-460c-ab68-292242e88d67",
+        "authorName": "asian",
+        "text": "ban him",
+        "createdAt": "2026-12-02T21:37:46.085Z"
+      }
+    ]
   },
   {
     "id": "post_08c950bf-f32d-41b5-96b8-ba8ac82a0c3e",

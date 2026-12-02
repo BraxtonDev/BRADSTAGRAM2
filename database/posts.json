@@ -13,7 +13,16 @@
     "createdAt": "2026-12-02T05:38:52.272Z",
     "expiresAt": "2026-12-17T05:38:52.272Z",
     "likes": [],
-    "comments": [],
+    "comments": [
+      {
+        "id": "comment_eff4517b-5863-42e5-be14-e665a4dc6cb2",
+        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Foot_licker",
+        "text": "#mommylife #I_AM_A_REAL_PERSON #banrealpersons",
+        "createdAt": "2026-12-02T05:49:01.584Z"
+      }
+    ],
     "editedAt": "2026-12-02T05:40:21.939Z"
   },
   {

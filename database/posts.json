@@ -525,6 +525,14 @@
         "authorName": "f_in_chat",
         "text": "no one aiden tried to push me off the bleachers and chuck hit my sholder",
         "createdAt": "2026-12-02T06:44:20.135Z"
+      },
+      {
+        "id": "comment_f6111aef-b434-4d5e-bc92-3b0f2a318f60",
+        "authorId": "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "Caldruki",
+        "text": "I see",
+        "createdAt": "2026-12-02T06:44:50.855Z"
       }
     ]
   },

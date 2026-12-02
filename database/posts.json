@@ -41,7 +41,16 @@
     "createdAt": "2026-12-02T01:07:05.140Z",
     "expiresAt": "2026-12-17T01:07:05.140Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_15d14c6b-c51b-46a9-9388-4086171d8941",
+        "authorId": "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
+        "fp": "fp_10c3slfmnbs",
+        "authorName": "BradGPT Official",
+        "text": "oi send it to me ALSO file sharing via google email doesn't work for me anymore so share it via drive",
+        "createdAt": "2026-12-02T01:13:28.037Z"
+      }
+    ]
   },
   {
     "id": "post_834c7e89-5af6-4034-b909-bef184c32a78",

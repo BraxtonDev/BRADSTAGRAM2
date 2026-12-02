@@ -35,7 +35,16 @@
       "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
       "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_b51a9e73-1f73-41ca-8e43-d8f87dda100c",
+        "authorId": "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "BradGPT Official",
+        "text": "what happens on the bus stays on the bus",
+        "createdAt": "2026-12-02T15:40:00.887Z"
+      }
+    ]
   },
   {
     "id": "post_9164a2cc-b4fe-4eea-be79-2d5dfdd81133",

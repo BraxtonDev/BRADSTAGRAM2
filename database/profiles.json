@@ -19,7 +19,10 @@
     "name": "ihateoliver",
     "bio": "im gay and horny but at home rn",
     "fp": "fp_110xch3qo1y",
-    "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1796181227003_63valcs.jpg"
+    "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1796181227003_63valcs.jpg",
+    "following": [
+      "guest_ea133ec2-1619-48d3-8710-4af46fe240c4"
+    ]
   },
   "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4": {
     "name": "BradGPT Official",

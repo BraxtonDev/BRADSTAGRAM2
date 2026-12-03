@@ -37,6 +37,14 @@
         "authorName": "Bradrot",
         "text": "this is so corny",
         "createdAt": "2026-12-03T00:06:18.043Z"
+      },
+      {
+        "id": "comment_65e82dc8-defa-446d-b0e4-6cbd45a571e0",
+        "authorId": "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "OfficialEvilLucas",
+        "text": "yeah",
+        "createdAt": "2026-12-03T00:23:55.802Z"
       }
     ]
   },

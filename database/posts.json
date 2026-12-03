@@ -97,7 +97,16 @@
     "likes": [
       "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_862584a6-7cac-4bac-92b6-fa8ca7151183",
+        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "f_in_chat",
+        "text": "or green depends what else you have",
+        "createdAt": "2026-12-03T01:13:58.175Z"
+      }
+    ]
   },
   {
     "id": "post_7ef0cdd8-d77b-4db6-9376-39aa202b9793",

@@ -13,7 +13,16 @@
     "createdAt": "2026-12-03T01:15:18.983Z",
     "expiresAt": "2026-12-18T01:15:18.983Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_1f361356-bec4-431e-9c97-da2b800c5f8f",
+        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "f_in_chat",
+        "text": "RIP all who died in Jupiter 2011",
+        "createdAt": "2026-12-03T01:16:49.689Z"
+      }
+    ]
   },
   {
     "id": "post_cde1e7ab-1c4c-4b28-84a6-5325f9cd4870",

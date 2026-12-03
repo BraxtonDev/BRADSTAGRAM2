@@ -875,7 +875,16 @@
       "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e",
       "guest_5dd0d5f4-f06b-4692-bb6c-f3bb56bb3a24"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_8a244476-300c-4f7f-9352-7bf6a821ba29",
+        "authorId": "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "JoseHateElBooks",
+        "text": "cap",
+        "createdAt": "2026-12-03T15:31:27.842Z"
+      }
+    ]
   },
   {
     "id": "post_fa916042-997b-4db7-9f59-1e84b2559b28",

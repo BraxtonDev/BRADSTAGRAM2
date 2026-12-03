@@ -29,7 +29,16 @@
     "createdAt": "2026-12-03T20:55:57.271Z",
     "expiresAt": "2026-12-18T20:55:57.271Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_5372c28c-4267-411e-a8b4-3de6f0824ee2",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "fp": "fp_qv6i257mus",
+        "authorName": "OwenAI",
+        "text": "#StopTheSlop",
+        "createdAt": "2026-12-03T20:58:29.571Z"
+      }
+    ]
   },
   {
     "id": "post_c6384d83-ece2-4946-bc53-df239bcc5f90",

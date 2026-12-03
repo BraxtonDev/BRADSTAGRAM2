@@ -13,7 +13,16 @@
     "createdAt": "2026-12-03T18:39:11.557Z",
     "expiresAt": "2026-12-18T18:39:11.557Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_9ec9b1d5-52cf-4a02-88ca-9b9c8336fa04",
+        "authorId": "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "ihateoliver",
+        "text": "tuff bbg ily",
+        "createdAt": "2026-12-03T18:40:16.579Z"
+      }
+    ]
   },
   {
     "id": "post_775df9e7-6f72-48e6-b8d5-b2f8cb2a5a31",

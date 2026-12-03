@@ -72,7 +72,16 @@
     "createdAt": "2026-12-03T20:39:53.814Z",
     "expiresAt": "2026-12-18T20:39:53.814Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_f9015bd5-2b4a-4f0e-8826-5431d59e82e7",
+        "authorId": "guest_c189644e-8330-494a-8923-c7b1bdd5169a",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "August69",
+        "text": "penis",
+        "createdAt": "2026-12-03T20:42:34.383Z"
+      }
+    ]
   },
   {
     "id": "post_b8964302-4eb3-4e5b-8d7d-854fad8b4c7b",

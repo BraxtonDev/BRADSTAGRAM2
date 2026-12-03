@@ -13,7 +13,16 @@
     "createdAt": "2026-12-03T02:55:26.864Z",
     "expiresAt": "2026-12-18T02:55:26.864Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_e43f171b-0504-41a3-a43b-b3cc67bd6da5",
+        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "f_in_chat",
+        "text": "yes",
+        "createdAt": "2026-12-03T03:01:36.746Z"
+      }
+    ]
   },
   {
     "id": "post_d9e13564-b105-4e74-b98f-19cf85291065",

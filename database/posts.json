@@ -329,7 +329,16 @@
     "createdAt": "2026-12-03T17:23:08.684Z",
     "expiresAt": "2026-12-18T17:23:08.684Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_02a1c5b8-27a9-4d5b-b003-7b3d6db9dbd0",
+        "authorId": "guest_b725c213-ac0f-42ef-a6d1-cd31727e7678",
+        "fp": "fp_qv6i257mus",
+        "authorName": "IWalkDownSeniorCitizens",
+        "text": "Frog, Prey eyes, Start bone smashing immediately",
+        "createdAt": "2026-12-03T17:59:10.202Z"
+      }
+    ]
   },
   {
     "id": "post_a37e6b80-28e7-4da8-b622-6bf880166893",

@@ -86,7 +86,15 @@
     "createdAt": "2026-12-03T17:32:41.120Z",
     "expiresAt": "2026-12-18T17:32:41.120Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_5ab62655-cae5-424d-a520-f75751d62320",
+        "authorId": "guest_b4ccbf06-b50c-4056-bb67-21e2d67de7e5",
+        "authorName": "Bradstagrammer",
+        "text": "#banolivermurphy",
+        "createdAt": "2026-12-03T17:43:29.359Z"
+      }
+    ]
   },
   {
     "id": "post_dd852614-d16d-4ed0-98d4-247b4eace7ac",

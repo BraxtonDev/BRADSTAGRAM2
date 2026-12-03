@@ -6,9 +6,9 @@
       "createdAt": "2026-11-30T17:50:54.390Z"
     },
     {
-      "code": "KBK3-J7HS",
+      "code": "K4SY-5XFW",
       "color": "emerald",
-      "createdAt": "2026-12-03T14:54:39.962Z"
+      "createdAt": "2026-12-03T15:11:21.988Z"
     },
     {
       "code": "QEEB-WYQB",
@@ -103,6 +103,12 @@
   ],
   "used": [
     {
+      "code": "KBK3-J7HS",
+      "color": "emerald",
+      "by": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
+      "at": "2026-12-03T15:11:21.988Z"
+    },
+    {
       "code": "UQ6F-3ALH",
       "color": "amethyst",
       "by": "guest_a4cc21b9-e4e0-4559-baa5-b0ebd503fdb2",
@@ -133,5 +139,5 @@
       "at": "2026-11-30T17:50:00.389Z"
     }
   ],
-  "updatedAt": "2026-12-03T14:57:09.457Z"
+  "updatedAt": "2026-12-03T15:11:21.988Z"
 }

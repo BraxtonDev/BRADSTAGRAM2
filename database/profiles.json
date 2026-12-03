@@ -575,6 +575,9 @@
     "name": "Amelia6.9",
     "nameRev": 1796331388539,
     "bio": "Hey shawty",
-    "fp": "fp_2212ulay9fz"
+    "fp": "fp_2212ulay9fz",
+    "following": [
+      "guest_6c3cd9a8-a88d-4ba0-bd1d-dc32ae22b665"
+    ]
   }
 }

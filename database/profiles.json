@@ -573,6 +573,9 @@
     "name": "crangismcbasketball",
     "bio": "",
     "fp": "fp_1yblpx1g7mi",
-    "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1796318872171_ufaw95h.jpg"
+    "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1796318872171_ufaw95h.jpg",
+    "following": [
+      "guest_b725c213-ac0f-42ef-a6d1-cd31727e7678"
+    ]
   }
 }

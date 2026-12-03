@@ -50,7 +50,16 @@
     "createdAt": "2026-12-03T16:03:41.076Z",
     "expiresAt": "2026-12-18T16:03:41.076Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_28c362f3-c28a-4dd9-b6da-d34214a71e05",
+        "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
+        "fp": "fp_t4vq690tmp",
+        "authorName": "The green goon",
+        "text": "what's up oliver",
+        "createdAt": "2026-12-03T16:04:57.033Z"
+      }
+    ]
   },
   {
     "id": "post_f3562090-d1c0-458c-9367-9f3a290a43da",

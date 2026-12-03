@@ -80,6 +80,14 @@
         "authorName": "ihateoliver",
         "text": "wheres ur house",
         "createdAt": "2026-12-03T17:30:29.338Z"
+      },
+      {
+        "id": "comment_0a33ecf2-81b3-4b50-b2e8-944e2f5a09f7",
+        "authorId": "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
+        "fp": "fp_10c3slfmnbs",
+        "authorName": "BradGPT Official",
+        "text": "moi",
+        "createdAt": "2026-12-03T17:38:48.791Z"
       }
     ]
   },

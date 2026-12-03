@@ -13,7 +13,16 @@
     "createdAt": "2026-12-03T20:48:48.265Z",
     "expiresAt": "2026-12-18T20:48:48.265Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_691093ca-af5c-405e-97d7-e45c5cce7e7d",
+        "authorId": "guest_2aa61795-a206-44b9-a96d-65c1a3df3c4d",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "PrinceofGlobia",
+        "text": "This is cinema",
+        "createdAt": "2026-12-03T20:49:20.089Z"
+      }
+    ]
   },
   {
     "id": "post_7865c221-e03c-474a-871b-18cc485ce795",

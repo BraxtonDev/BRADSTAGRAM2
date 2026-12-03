@@ -47,16 +47,7 @@
     "createdAt": "2026-12-03T12:45:04.650Z",
     "expiresAt": "2026-12-18T12:45:04.650Z",
     "likes": [],
-    "comments": [
-      {
-        "id": "comment_7ad9c81b-85a1-4086-b297-93f3498956d7",
-        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
-        "fp": "fp_3yrat6bm45",
-        "authorName": "f_in_chat",
-        "text": "no?",
-        "createdAt": "2026-12-03T14:03:22.099Z"
-      }
-    ]
+    "comments": []
   },
   {
     "id": "post_50b0cb5d-a569-43b2-9c83-60ea15016ba2",

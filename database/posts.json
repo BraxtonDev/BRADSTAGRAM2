@@ -29,6 +29,14 @@
         "authorName": "takeaselphie",
         "text": "Oliver u should come over with me and Faye at my house tmrw and we can all go",
         "createdAt": "2026-12-03T17:30:15.492Z"
+      },
+      {
+        "id": "comment_7a1a365b-4e7e-49b9-8d87-a7cd2e920b36",
+        "authorId": "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "ihateoliver",
+        "text": "wheres ur house",
+        "createdAt": "2026-12-03T17:30:29.338Z"
       }
     ]
   },

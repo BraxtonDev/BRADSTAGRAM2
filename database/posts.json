@@ -13,7 +13,16 @@
     "createdAt": "2026-12-03T16:31:06.114Z",
     "expiresAt": "2026-12-18T16:31:06.114Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_a0a4a9cb-b105-4167-96f1-f6dc0f368f79",
+        "authorId": "guest_b725c213-ac0f-42ef-a6d1-cd31727e7678",
+        "fp": "fp_qv6i257mus",
+        "authorName": "IWalkDownSeniorCitizens",
+        "text": "#MogOrFrog",
+        "createdAt": "2026-12-03T16:31:37.246Z"
+      }
+    ]
   },
   {
     "id": "post_23753fb2-a11d-4856-b7f8-de875891a06d",

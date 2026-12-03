@@ -15,7 +15,16 @@
     "likes": [
       "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_dc9b9e94-a681-4bc6-bbd2-8f1412da825c",
+        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "f_in_chat",
+        "text": "who are you",
+        "createdAt": "2026-12-03T03:10:33.848Z"
+      }
+    ]
   },
   {
     "id": "post_9a21e97d-f63e-447f-8e4b-27a948891e59",

@@ -9,7 +9,16 @@
     "createdAt": "2026-12-03T16:06:30.462Z",
     "expiresAt": "2026-12-18T16:06:30.462Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_37f4aeb5-6d0b-4a78-a22c-51eee383cdf1",
+        "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
+        "fp": "fp_t4vq690tmp",
+        "authorName": "绿色恶棍",
+        "text": "aura also follow me #follow me",
+        "createdAt": "2026-12-03T16:07:13.685Z"
+      }
+    ]
   },
   {
     "id": "post_d45e296f-5864-445e-b1fd-e5883193f5cd",

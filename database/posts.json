@@ -45,7 +45,16 @@
     "createdAt": "2026-12-03T20:57:42.001Z",
     "expiresAt": "2026-12-18T20:57:42.001Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_0bec4c4b-2924-46a8-a443-6fcb6ac99c30",
+        "authorId": "guest_c189644e-8330-494a-8923-c7b1bdd5169a",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "August69",
+        "text": "Yes u are 😍",
+        "createdAt": "2026-12-03T21:13:32.795Z"
+      }
+    ]
   },
   {
     "id": "post_14339c79-3fce-4f58-b461-a2f2dcea818e",

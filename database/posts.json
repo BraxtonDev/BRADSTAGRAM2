@@ -82,7 +82,16 @@
     "createdAt": "2026-12-03T18:32:07.830Z",
     "expiresAt": "2026-12-18T18:32:07.830Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_f7b65ad8-c130-4fa2-940a-f0b6df676b8d",
+        "authorId": "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "Amelia.6.9",
+        "text": "tuff",
+        "createdAt": "2026-12-03T18:33:57.680Z"
+      }
+    ]
   },
   {
     "id": "post_65e0c991-e214-4478-8fef-3cf3251a495a",

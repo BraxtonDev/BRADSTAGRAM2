@@ -13,7 +13,16 @@
     "createdAt": "2026-12-03T18:34:28.751Z",
     "expiresAt": "2026-12-18T18:34:28.751Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_40a3e2fa-3b0f-4bd7-bbd9-02048c34f842",
+        "authorId": "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "ihateoliver",
+        "text": "im in science",
+        "createdAt": "2026-12-03T18:35:06.222Z"
+      }
+    ]
   },
   {
     "id": "post_6777254d-21e4-449e-8df6-b876aa1954d8",

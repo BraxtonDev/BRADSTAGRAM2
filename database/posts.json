@@ -1142,7 +1142,16 @@
     "createdAt": "2026-12-02T19:23:17.952Z",
     "expiresAt": "2026-12-17T19:23:17.952Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_6e096c97-5e7d-4615-bc86-74e229b97907",
+        "authorId": "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "OfficialEvilLucas",
+        "text": "Bro why are you using your yearbook photo. This is Bradstagram, not LinkeIn. #credittobradley",
+        "createdAt": "2026-12-03T01:44:17.511Z"
+      }
+    ]
   },
   {
     "id": "post_2f5fbf2c-78af-4c98-add8-e6e7aa2808b8",

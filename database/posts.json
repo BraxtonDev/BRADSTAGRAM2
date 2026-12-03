@@ -65,7 +65,15 @@
     "createdAt": "2026-12-03T16:05:11.557Z",
     "expiresAt": "2026-12-18T16:05:11.557Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_52d8f7c3-8856-4703-a796-e50d9a3aa6c1",
+        "authorId": "guest_895a06f4-56cb-4e46-a6ec-d5e0d5db286b",
+        "authorName": "MFS HOP OFFFFFF",
+        "text": "lowk",
+        "createdAt": "2026-12-03T16:10:21.526Z"
+      }
+    ]
   },
   {
     "id": "post_ea7ee2d9-0100-411e-ad84-204e08948624",

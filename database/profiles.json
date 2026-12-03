@@ -533,7 +533,10 @@
   "guest_a2319b5f-9d3d-4012-9dd8-008986f7476c": {
     "name": ".",
     "bio": "",
-    "fp": "fp_1t9wxyrnea6"
+    "fp": "fp_1t9wxyrnea6",
+    "following": [
+      "guest_bd596037-c909-44fa-8e86-fafa4b98d712"
+    ]
   },
   "guest_895a06f4-56cb-4e46-a6ec-d5e0d5db286b": {
     "name": "mfshopoff",

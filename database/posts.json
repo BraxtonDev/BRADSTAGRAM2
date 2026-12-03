@@ -13,7 +13,16 @@
     "createdAt": "2026-12-03T22:51:00.854Z",
     "expiresAt": "2026-12-18T22:51:00.854Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_f67ef9df-c636-40b7-a5f7-49dfb672ce19",
+        "authorId": "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "Amelia6.9",
+        "text": "Wow! What a proud father! 🥰😍🤯 #momlife #proud #smd #grrrthursdays #isreal",
+        "createdAt": "2026-12-03T22:55:17.128Z"
+      }
+    ]
   },
   {
     "id": "post_700f3eb3-1b2d-4e25-8958-a4f794bb9474",

@@ -420,16 +420,6 @@
     "bio": "guest",
     "nameRev": 1796139470605
   },
-  "guest_8605c1f0-2e9f-4dd0-97c6-d2ef413bee68": {
-    "name": "ㅤ",
-    "bio": "ㅤ",
-    "fp": "fp_ogeyzox04o",
-    "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1796307795219_p9i14d0.jpg",
-    "frames": [
-      "emerald"
-    ],
-    "frame": "emerald"
-  },
   "guest_9235e78b-54cb-457b-b14c-86b7af8eec4f": {
     "name": "JJJ_Sahur",
     "bio": "I go on brastigram for the fun and the fame.",
@@ -557,10 +547,5 @@
   "guest_0bdf0d18-82d6-4343-bbc9-34c5fbb98c4f": {
     "name": "Baffling Bandit",
     "bio": "Hi my friend I like chicken"
-  },
-  "guest_226ad8ff-90c3-4c4c-8ad9-2f3c6cdfc9c7": {
-    "name": "Cael",
-    "bio": "",
-    "fp": "fp_ogeyzox04o"
   }
 }

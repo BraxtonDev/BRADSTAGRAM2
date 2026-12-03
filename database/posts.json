@@ -72,16 +72,7 @@
     "likes": [
       "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e"
     ],
-    "comments": [
-      {
-        "id": "comment_2476e327-af15-46e4-b8c7-ecc91adf2207",
-        "authorId": "guest_abf20ede-97dc-49f0-8363-7afed3ac65ac",
-        "fp": "fp_3yrat6bm45",
-        "authorName": "dih with bih",
-        "text": "dih with bih here #fuhdat",
-        "createdAt": "2026-12-03T22:06:25.134Z"
-      }
-    ]
+    "comments": []
   },
   {
     "id": "post_9b65b885-3129-442b-ab2f-12f809a627d9",

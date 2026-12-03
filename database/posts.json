@@ -25,7 +25,16 @@
     "createdAt": "2026-12-03T16:03:52.858Z",
     "expiresAt": "2026-12-18T16:03:52.858Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_81f29134-2f9f-4304-b811-ecd13f706847",
+        "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
+        "fp": "fp_t4vq690tmp",
+        "authorName": "The green goon",
+        "text": "I did that definitly",
+        "createdAt": "2026-12-03T16:04:40.162Z"
+      }
+    ]
   },
   {
     "id": "post_bffee353-2278-4f19-89f5-fb5e4c59dc77",

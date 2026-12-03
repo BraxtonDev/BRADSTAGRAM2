@@ -127,7 +127,16 @@
     "createdAt": "2026-12-03T16:32:04.392Z",
     "expiresAt": "2026-12-18T16:32:04.392Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_fc4a9ff8-a1f0-4f54-8771-026baa9bd74a",
+        "authorId": "guest_895a06f4-56cb-4e46-a6ec-d5e0d5db286b",
+        "fp": "fp_qv6i257mus",
+        "authorName": "mfshopoff",
+        "text": "#banmommylife",
+        "createdAt": "2026-12-03T16:39:23.517Z"
+      }
+    ]
   },
   {
     "id": "post_ac797d3a-94f0-4781-81ee-92e38960ff33",

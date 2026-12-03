@@ -13,7 +13,16 @@
     "createdAt": "2026-12-03T17:51:27.045Z",
     "expiresAt": "2026-12-18T17:51:27.045Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_71e85284-5867-4ec6-a8a1-0c91a514b358",
+        "authorId": "guest_b725c213-ac0f-42ef-a6d1-cd31727e7678",
+        "fp": "fp_qv6i257mus",
+        "authorName": "IWalkDownSeniorCitizens",
+        "text": "slander",
+        "createdAt": "2026-12-03T17:54:43.064Z"
+      }
+    ]
   },
   {
     "id": "post_1ab5339e-125b-4404-ae27-c5d41c6f7319",

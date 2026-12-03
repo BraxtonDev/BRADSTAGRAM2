@@ -598,23 +598,6 @@
     "editedAt": "2026-12-03T01:38:27.204Z"
   },
   {
-    "id": "post_da145961-e6a8-40dc-ad78-ca59a43cef56",
-    "authorId": "guest_aaca5ddd-ee9f-4757-853e-dc91298c8b07",
-    "fp": "fp_3yrat6bm45",
-    "authorName": "#",
-    "caption": "#daddylife",
-    "imageUrl": "",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-03T01:35:19.913Z",
-    "expiresAt": "2026-12-18T01:35:19.913Z",
-    "likes": [],
-    "comments": [],
-    "editedAt": "2026-12-03T01:39:02.673Z"
-  },
-  {
     "id": "post_98687ace-4592-4e0c-b9dc-6d1d06a32b0b",
     "authorId": "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
     "fp": "fp_1yblpx1g7mi",

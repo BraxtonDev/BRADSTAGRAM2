@@ -45,7 +45,16 @@
     "createdAt": "2026-12-03T04:31:43.715Z",
     "expiresAt": "2026-12-18T04:31:43.715Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_3b4f3e99-99f9-4402-a875-88fe4bd4aa8c",
+        "authorId": "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "OfficialEvilLucas",
+        "text": "josé",
+        "createdAt": "2026-12-03T12:43:21.066Z"
+      }
+    ]
   },
   {
     "id": "post_a9a0a2be-a29f-4e81-be90-ddb9ee9a4085",

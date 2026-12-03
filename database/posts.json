@@ -13,7 +13,16 @@
     "createdAt": "2026-12-03T15:18:38.614Z",
     "expiresAt": "2026-12-18T15:18:38.614Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_8e986372-3e46-4955-bd19-dc73cee38df0",
+        "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
+        "fp": "fp_t4vq690tmp",
+        "authorName": "The green goon",
+        "text": "everybody follow me",
+        "createdAt": "2026-12-03T15:19:06.682Z"
+      }
+    ]
   },
   {
     "id": "post_e92be0e8-e40d-498e-b501-f6929dc6731e",

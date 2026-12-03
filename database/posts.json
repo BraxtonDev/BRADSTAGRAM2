@@ -112,7 +112,16 @@
     "createdAt": "2026-12-03T02:19:44.232Z",
     "expiresAt": "2026-12-18T02:19:44.232Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_575b9542-842c-4838-b475-f38bd7ebbec0",
+        "authorId": "guest_46135b69-f6a9-42e3-b249-303724dadd99",
+        "fp": "fp_110xch3qo1y",
+        "authorName": "ihateoliver",
+        "text": "hi henry",
+        "createdAt": "2026-12-03T03:21:26.152Z"
+      }
+    ]
   },
   {
     "id": "post_6f0f9982-c86d-4b1c-bef1-7a25f0372095",

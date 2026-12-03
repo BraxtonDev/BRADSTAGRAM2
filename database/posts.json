@@ -13,7 +13,16 @@
     "createdAt": "2026-12-03T20:35:29.452Z",
     "expiresAt": "2026-12-18T20:35:29.452Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_c5c21d99-7cc1-4d90-b6c9-f3f62b22956a",
+        "authorId": "guest_c189644e-8330-494a-8923-c7b1bdd5169a",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "August69",
+        "text": "wit",
+        "createdAt": "2026-12-03T20:35:42.510Z"
+      }
+    ]
   },
   {
     "id": "post_b8964302-4eb3-4e5b-8d7d-854fad8b4c7b",

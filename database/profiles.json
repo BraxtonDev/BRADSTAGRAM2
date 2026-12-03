@@ -552,5 +552,10 @@
   "guest_e1d70c0a-8f7f-4ce2-b97d-d9dcf6205b84": {
     "bypass": true,
     "fp": "fp_2212ulay9fz"
+  },
+  "guest_5cb322e0-f7f5-4742-aa3a-ee8458c1c5cb": {
+    "name": "Dante",
+    "bio": "",
+    "fp": "fp_2212ulay9fz"
   }
 }

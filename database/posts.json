@@ -848,6 +848,14 @@
         "authorName": "f_in_chat",
         "text": "who's alt this",
         "createdAt": "2026-12-03T01:17:38.757Z"
+      },
+      {
+        "id": "comment_ab918286-8618-4fda-b9d0-b08b435b950b",
+        "authorId": "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Crincle_Waffle2",
+        "text": "My dyslexic ass doesn't understand abbreviations. What does 'alt' mean?",
+        "createdAt": "2026-12-03T04:00:29.913Z"
       }
     ],
     "editedAt": "2026-12-03T00:52:11.017Z"

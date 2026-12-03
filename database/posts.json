@@ -24,6 +24,14 @@
         "authorName": "Amelia6.9",
         "text": "yeah okay",
         "createdAt": "2026-12-03T21:30:36.338Z"
+      },
+      {
+        "id": "comment_2d909594-525f-48f3-b1d0-93bc8664f335",
+        "authorId": "guest_f4ed3a14-66ad-48a3-ab2c-edf4f105dd29",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "bih with dih",
+        "text": "bih with dih here! #fuhdat",
+        "createdAt": "2026-12-03T21:47:57.564Z"
       }
     ]
   },

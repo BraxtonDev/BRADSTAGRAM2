@@ -1553,6 +1553,14 @@
         "authorName": "One peice Ohio verity",
         "text": "only thing to survive 11/11",
         "createdAt": "2026-11-30T20:58:26.329Z"
+      },
+      {
+        "id": "comment_2f27b8c8-3a5d-4695-82b8-5a765c9e71cf",
+        "authorId": "guest_895a06f4-56cb-4e46-a6ec-d5e0d5db286b",
+        "fp": "fp_qv6i257mus",
+        "authorName": "mfshopoff",
+        "text": "sigma",
+        "createdAt": "2026-12-03T16:40:35.099Z"
       }
     ],
     "keepUntil": "2027-01-03T22:46:45.817Z"

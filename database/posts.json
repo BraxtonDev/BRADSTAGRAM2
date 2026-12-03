@@ -233,6 +233,14 @@
         "authorName": "OfficialEvilLucas",
         "text": "that was dante",
         "createdAt": "2026-12-03T17:41:50.742Z"
+      },
+      {
+        "id": "comment_5091494e-3990-431d-a5f2-6cb20c2911cf",
+        "authorId": "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "JoseHateElBooks",
+        "text": "Dante's inferno reference",
+        "createdAt": "2026-12-03T18:27:10.958Z"
       }
     ]
   },

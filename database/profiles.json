@@ -552,7 +552,10 @@
   },
   "guest_e1d70c0a-8f7f-4ce2-b97d-d9dcf6205b84": {
     "bypass": true,
-    "fp": "fp_2212ulay9fz"
+    "fp": "fp_2212ulay9fz",
+    "name": "takeaselphie",
+    "bio": "half demon",
+    "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1796315427449_ok8jdz4.jpg"
   },
   "guest_5cb322e0-f7f5-4742-aa3a-ee8458c1c5cb": {
     "name": "Dante",

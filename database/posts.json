@@ -161,7 +161,16 @@
     "createdAt": "2026-12-03T16:38:18.641Z",
     "expiresAt": "2026-12-18T16:38:18.641Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_4b81d489-3078-4642-a323-5b7f95030798",
+        "authorId": "guest_b3e89b9e-ecc3-486b-8af6-44785d1d03a4",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "Guest",
+        "text": "please shut up",
+        "createdAt": "2026-12-03T17:26:25.084Z"
+      }
+    ]
   },
   {
     "id": "post_307229e4-9078-466f-a3d0-b18b240d2204",

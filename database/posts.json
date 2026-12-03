@@ -29,7 +29,16 @@
     "createdAt": "2026-12-02T23:50:01.639Z",
     "expiresAt": "2026-12-17T23:50:01.639Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_1cbcd59f-f6d9-4333-bb6f-2102a4bc9d35",
+        "authorId": "guest_5dd0d5f4-f06b-4692-bb6c-f3bb56bb3a24",
+        "fp": "fp_vgb3aoesdj",
+        "authorName": "Bradrot",
+        "text": "this is so corny",
+        "createdAt": "2026-12-03T00:06:18.043Z"
+      }
+    ]
   },
   {
     "id": "post_22f5e374-58fd-49b5-a0d1-913aed912515",

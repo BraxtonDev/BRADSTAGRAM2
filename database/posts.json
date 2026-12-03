@@ -4217,35 +4217,6 @@
     ]
   },
   {
-    "id": "post_a2b43e5f-bd97-4a07-9a00-15a234ebd0dd",
-    "authorId": "guest_dfa6b660-92d4-4802-9745-e46578282b63",
-    "authorName": "Alpha da cool1",
-    "caption": "I would like a pole... who HATES IXL comment below v",
-    "imageUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/post_1796164273362_nm1wc43.jpg",
-    "videoUrl": "",
-    "createdAt": "2026-12-01T22:31:14.857Z",
-    "expiresAt": "2026-12-16T22:31:14.857Z",
-    "likes": [
-      "guest_dfa6b660-92d4-4802-9745-e46578282b63",
-      "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
-      "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
-      "guest_ea133ec2-1619-48d3-8710-4af46fe240c4",
-      "guest_01f48d15-9dec-48c0-a1e3-a7ffef679b9c",
-      "guest_70a95daa-384e-4fac-b900-3bc6c466c262",
-      "guest_aaca5ddd-ee9f-4757-853e-dc91298c8b07"
-    ],
-    "comments": [
-      {
-        "id": "comment_f3b5b610-ca37-4456-9c2f-91b1451cdae8",
-        "authorId": "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
-        "fp": "fp_1yblpx1g7mi",
-        "authorName": "BradGPT Official",
-        "text": "moi",
-        "createdAt": "2026-12-01T23:45:07.835Z"
-      }
-    ]
-  },
-  {
     "id": "post_fd8bb16c-0042-419e-bdb7-e65f205f6db5",
     "authorId": "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
     "fp": "fp_1yblpx1g7mi",

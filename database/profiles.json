@@ -409,7 +409,11 @@
     "name": "ihateoliver",
     "bio": "",
     "fp": "fp_2eh7w7mxbe9",
-    "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1796307653151_7hnlikp.jpg"
+    "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1796307653151_7hnlikp.jpg",
+    "frames": [
+      "amethyst"
+    ],
+    "frame": "amethyst"
   },
   "guest_09ccafe8-d850-464f-afbf-25fbc7cc4b69": {
     "name": "RANDOM PERSON",

@@ -293,7 +293,11 @@
       "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
       "guest_76c57471-59b0-4812-a14f-8698ff356525"
     ],
-    "bypass": true
+    "bypass": true,
+    "frames": [
+      "amethyst"
+    ],
+    "frame": "amethyst"
   },
   "guest_f7159e94-7a78-4b71-9434-ce7ba6eb4b8b": {
     "name": "LTPlayz_76YT",

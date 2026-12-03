@@ -111,7 +111,16 @@
     "createdAt": "2026-12-03T16:41:19.260Z",
     "expiresAt": "2026-12-18T16:41:19.260Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_675a5516-a3f2-45d9-b9eb-508a0e7e89bd",
+        "authorId": "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "ihateoliver",
+        "text": "#banoliverdurphy",
+        "createdAt": "2026-12-03T17:23:59.202Z"
+      }
+    ]
   },
   {
     "id": "post_a76d7510-7dfe-44f1-9d73-effe2735b909",

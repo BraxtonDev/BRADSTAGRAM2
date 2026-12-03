@@ -548,7 +548,8 @@
     "fp": "fp_qv6i257mus",
     "following": [
       "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b"
-    ]
+    ],
+    "bypass": true
   },
   "guest_e1d70c0a-8f7f-4ce2-b97d-d9dcf6205b84": {
     "bypass": true,

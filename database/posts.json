@@ -13,7 +13,16 @@
     "createdAt": "2026-12-03T17:51:27.045Z",
     "expiresAt": "2026-12-18T17:51:27.045Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_9d733315-acb5-4917-8f58-fdf5e54141d1",
+        "authorId": "guest_b725c213-ac0f-42ef-a6d1-cd31727e7678",
+        "fp": "fp_qv6i257mus",
+        "authorName": "IWalkDownSeniorCitizens",
+        "text": "Cap",
+        "createdAt": "2026-12-03T17:53:58.611Z"
+      }
+    ]
   },
   {
     "id": "post_1ab5339e-125b-4404-ae27-c5d41c6f7319",

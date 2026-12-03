@@ -32,56 +32,6 @@
     "comments": []
   },
   {
-    "id": "post_57d4a53e-a129-4e7c-aa2a-406534547335",
-    "authorId": "guest_8605c1f0-2e9f-4dd0-97c6-d2ef413bee68",
-    "fp": "fp_ogeyzox04o",
-    "authorName": "ㅤ",
-    "caption": "lets GO i got a frame #mommylife",
-    "imageUrl": "",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-03T14:54:57.168Z",
-    "expiresAt": "2026-12-18T14:54:57.168Z",
-    "likes": [],
-    "comments": [
-      {
-        "id": "comment_4cc278b9-02c3-40ea-ac1d-daa7d6671fbb",
-        "authorId": "guest_8605c1f0-2e9f-4dd0-97c6-d2ef413bee68",
-        "fp": "fp_ogeyzox04o",
-        "authorName": "ㅤ",
-        "text": "i have aura now",
-        "createdAt": "2026-12-03T14:55:05.751Z"
-      },
-      {
-        "id": "comment_b9cfef8e-fa2a-401f-9c5b-ac0e3a87d1e4",
-        "authorId": "guest_8605c1f0-2e9f-4dd0-97c6-d2ef413bee68",
-        "fp": "fp_ogeyzox04o",
-        "authorName": "ㅤ",
-        "text": "this is public info btw you can just go on the github they are all right there",
-        "createdAt": "2026-12-03T14:56:27.047Z"
-      },
-      {
-        "id": "comment_4ba70fc5-4034-45c2-868c-980a33e905d1",
-        "authorId": "guest_8605c1f0-2e9f-4dd0-97c6-d2ef413bee68",
-        "fp": "fp_ogeyzox04o",
-        "authorName": "ㅤ",
-        "text": "i just realized each code is single use LOL",
-        "createdAt": "2026-12-03T14:59:39.261Z"
-      },
-      {
-        "id": "comment_7f295f89-3e75-4d04-b057-b0a13fbbdd45",
-        "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
-        "fp": "fp_t4vq690tmp",
-        "authorName": "The green goon",
-        "text": "who is this guy bro",
-        "createdAt": "2026-12-03T15:10:22.112Z"
-      }
-    ],
-    "editedAt": "2026-12-03T15:00:26.960Z"
-  },
-  {
     "id": "post_9c0bc373-f401-4c26-a529-b6ed43d99c94",
     "authorId": "guest_0bdf0d18-82d6-4343-bbc9-34c5fbb98c4f",
     "authorName": "Baffling Bandit",
@@ -126,22 +76,6 @@
     "comments": []
   },
   {
-    "id": "post_e758920f-7126-4d15-bf84-9b0332c74352",
-    "authorId": "guest_8605c1f0-2e9f-4dd0-97c6-d2ef413bee68",
-    "fp": "fp_ogeyzox04o",
-    "authorName": "ㅤ",
-    "caption": "wait i cant enter a message bypass code cuz my username is empty",
-    "imageUrl": "",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-03T14:27:14.146Z",
-    "expiresAt": "2026-12-18T14:27:14.146Z",
-    "likes": [],
-    "comments": []
-  },
-  {
     "id": "post_03ad2ed2-ebba-4c84-a5a7-c9aa4401a879",
     "authorId": "guest_a4cc21b9-e4e0-4559-baa5-b0ebd503fdb2",
     "fp": "fp_2eh7w7mxbe9",
@@ -170,22 +104,6 @@
     "fileSize": 0,
     "createdAt": "2026-12-03T14:22:44.441Z",
     "expiresAt": "2026-12-18T14:22:44.441Z",
-    "likes": [],
-    "comments": []
-  },
-  {
-    "id": "post_6141735b-958a-423c-a853-3116cc6443cc",
-    "authorId": "guest_8605c1f0-2e9f-4dd0-97c6-d2ef413bee68",
-    "fp": "fp_ogeyzox04o",
-    "authorName": "ㅤ",
-    "caption": "whats up guys",
-    "imageUrl": "",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-03T14:21:33.125Z",
-    "expiresAt": "2026-12-18T14:21:33.125Z",
     "likes": [],
     "comments": []
   },

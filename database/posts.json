@@ -13,7 +13,16 @@
     "createdAt": "2026-12-03T14:05:32.132Z",
     "expiresAt": "2026-12-18T14:05:32.132Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_3e0c5acc-bfcf-44eb-b267-3bd8cc4be105",
+        "authorId": "guest_aaca5ddd-ee9f-4757-853e-dc91298c8b07",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Communist",
+        "text": "also why did you delete this",
+        "createdAt": "2026-12-03T14:07:25.992Z"
+      }
+    ]
   },
   {
     "id": "post_c0a40e38-888b-49ff-a79d-e57516559640",

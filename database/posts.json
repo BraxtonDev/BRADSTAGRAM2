@@ -13,7 +13,16 @@
     "createdAt": "2026-12-03T14:54:57.168Z",
     "expiresAt": "2026-12-18T14:54:57.168Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_4cc278b9-02c3-40ea-ac1d-daa7d6671fbb",
+        "authorId": "guest_8605c1f0-2e9f-4dd0-97c6-d2ef413bee68",
+        "fp": "fp_ogeyzox04o",
+        "authorName": "ㅤ",
+        "text": "i have aura now",
+        "createdAt": "2026-12-03T14:55:05.751Z"
+      }
+    ]
   },
   {
     "id": "post_9c0bc373-f401-4c26-a529-b6ed43d99c94",

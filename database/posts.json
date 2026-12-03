@@ -312,16 +312,7 @@
     "createdAt": "2026-12-03T03:23:57.686Z",
     "expiresAt": "2026-12-18T03:23:57.686Z",
     "likes": [],
-    "comments": [
-      {
-        "id": "comment_30f6af33-3330-45cc-a299-c94477929380",
-        "authorId": "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
-        "fp": "fp_3yrat6bm45",
-        "authorName": "JoseHateElBooks",
-        "text": "why",
-        "createdAt": "2026-12-03T15:30:06.979Z"
-      }
-    ]
+    "comments": []
   },
   {
     "id": "post_86bffd8b-87bc-454a-8056-1b89e4fc3eb7",

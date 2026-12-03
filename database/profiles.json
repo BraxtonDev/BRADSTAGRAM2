@@ -559,6 +559,9 @@
   "guest_df01a321-37b3-4060-80c9-f7edfae7ad22": {
     "name": "crowparkeer",
     "bio": "am crowparkeer enguinerer and coderot",
-    "fp": "fp_3yrat6bm45"
+    "fp": "fp_3yrat6bm45",
+    "following": [
+      "guest_5dd0d5f4-f06b-4692-bb6c-f3bb56bb3a24"
+    ]
   }
 }

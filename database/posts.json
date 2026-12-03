@@ -1,5 +1,21 @@
 [
   {
+    "id": "post_cd6c587a-eaa5-436d-8153-102a3cc1b130",
+    "authorId": "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
+    "fp": "fp_1yblpx1g7mi",
+    "authorName": "OfficialEvilLucas",
+    "caption": "We need a new Bradcraft. The existing one is kind of bad, because it doesn't have beds or armor.",
+    "imageUrl": "",
+    "videoUrl": "",
+    "fileUrl": "",
+    "fileName": "",
+    "fileSize": 0,
+    "createdAt": "2026-12-03T23:53:16.444Z",
+    "expiresAt": "2026-12-18T23:53:16.444Z",
+    "likes": [],
+    "comments": []
+  },
+  {
     "id": "post_02600479-afb6-44f6-84b6-b7941ff7942c",
     "authorId": "guest_64c0c465-2a69-4f25-ae3b-1f03029d2a1e",
     "fp": "fp_3yrat6bm45",

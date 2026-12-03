@@ -4,7 +4,7 @@
     "authorId": "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295",
     "fp": "fp_3yrat6bm45",
     "authorName": "Crincle_Waffle2",
-    "caption": "Today, in robotics, Knox and Jose were in a group. Knox left for two seconds, came back, and started yelling a Jose for deleting half of their code! He couldn't stop screaming.🤣",
+    "caption": "Today, in robotics, Knox and Jose were in a group. Knox left for two seconds, came back, and started yelling at Jose for deleting half of their code! He couldn't stop screaming.🤣",
     "imageUrl": "",
     "videoUrl": "",
     "fileUrl": "",
@@ -13,7 +13,8 @@
     "createdAt": "2026-12-03T02:40:41.246Z",
     "expiresAt": "2026-12-18T02:40:41.246Z",
     "likes": [],
-    "comments": []
+    "comments": [],
+    "editedAt": "2026-12-03T02:40:59.230Z"
   },
   {
     "id": "post_e4042b89-27bc-484e-aafd-f8558d5ef85f",

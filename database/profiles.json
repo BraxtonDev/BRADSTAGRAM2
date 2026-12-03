@@ -577,7 +577,11 @@
   "guest_e1d70c0a-8f7f-4ce2-b97d-d9dcf6205b84": {
     "name": "takeaselphie",
     "bio": "half demon",
-    "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1796313915451_zzzqe46.jpg"
+    "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1796313915451_zzzqe46.jpg",
+    "fp": "fp_2212ulay9fz",
+    "following": [
+      "guest_895a06f4-56cb-4e46-a6ec-d5e0d5db286b"
+    ]
   },
   "guest_a2319b5f-9d3d-4012-9dd8-008986f7476c": {
     "name": ".",

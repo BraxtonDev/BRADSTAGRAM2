@@ -548,5 +548,9 @@
   "guest_895a06f4-56cb-4e46-a6ec-d5e0d5db286b": {
     "name": "MFS HOP OFFFFFF",
     "bio": "Im a rizzle"
+  },
+  "guest_e1d70c0a-8f7f-4ce2-b97d-d9dcf6205b84": {
+    "bypass": true,
+    "fp": "fp_2212ulay9fz"
   }
 }

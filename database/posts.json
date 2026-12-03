@@ -31,7 +31,15 @@
     "likes": [
       "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_1796319164441",
+        "authorId": "guest_68d4e0ca-2265-46c1-af65-cf33c7f2aed0",
+        "authorName": "TuffEpicVerity67911",
+        "text": "Grok: You press el delete button boiiii ts so dank",
+        "createdAt": "2026-12-03T17:32:44.441Z"
+      }
+    ]
   },
   {
     "id": "post_e765ad7b-9fd3-4819-9c7e-4efff09450fc",

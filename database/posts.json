@@ -15,7 +15,16 @@
     "likes": [
       "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_3d5ca4e7-7a62-4417-bcc4-d4e27f7f8da8",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "fp": "fp_qv6i257mus",
+        "authorName": "OwenAI",
+        "text": "well you have not posted that content in a while so I guess not anymore 👍",
+        "createdAt": "2026-12-03T20:52:21.544Z"
+      }
+    ]
   },
   {
     "id": "post_c6384d83-ece2-4946-bc53-df239bcc5f90",

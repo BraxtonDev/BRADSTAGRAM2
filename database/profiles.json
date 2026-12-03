@@ -541,6 +541,9 @@
   },
   "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb": {
     "bypass": true,
-    "fp": "fp_3yrat6bm45"
+    "fp": "fp_3yrat6bm45",
+    "following": [
+      "guest_76c57471-59b0-4812-a14f-8698ff356525"
+    ]
   }
 }

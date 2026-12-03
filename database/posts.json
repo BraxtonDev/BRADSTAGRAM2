@@ -13,7 +13,16 @@
     "createdAt": "2026-12-03T17:28:39.481Z",
     "expiresAt": "2026-12-18T17:28:39.481Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_f74521ed-5d44-4ab7-8bdc-a45140aca1dd",
+        "authorId": "guest_e1d70c0a-8f7f-4ce2-b97d-d9dcf6205b84",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "takeaselphie",
+        "text": "ME",
+        "createdAt": "2026-12-03T17:30:01.769Z"
+      }
+    ]
   },
   {
     "id": "post_9c4d097c-c1e1-45ea-b0a2-3037fa51445e",

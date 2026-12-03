@@ -1,24 +1,5 @@
 [
   {
-    "id": "post_8df08af2-8589-42e2-95ee-739f1c6cd529",
-    "authorId": "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e",
-    "fp": "fp_2212ulay9fz",
-    "authorName": "Amelia.6.9",
-    "caption": "",
-    "imageUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/post_1796331152243_c974ih7.jpg",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-03T20:52:33.952Z",
-    "expiresAt": "2026-12-18T20:52:33.952Z",
-    "likes": [
-      "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e",
-      "guest_6c3cd9a8-a88d-4ba0-bd1d-dc32ae22b665"
-    ],
-    "comments": []
-  },
-  {
     "id": "post_3e5d3bb9-f76e-48b8-bd45-63dd91e385c0",
     "authorId": "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e",
     "fp": "fp_2212ulay9fz",

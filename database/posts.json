@@ -1034,7 +1034,16 @@
     "createdAt": "2026-12-02T17:30:52.354Z",
     "expiresAt": "2026-12-17T17:30:52.354Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_0fc37caa-6921-4c76-af2f-fc9388969c03",
+        "authorId": "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "OfficialEvilLucas",
+        "text": "Notice the like count #moses #tungbrad",
+        "createdAt": "2026-12-03T00:17:23.159Z"
+      }
+    ]
   },
   {
     "id": "post_a80fa5c5-5209-4199-916f-893547e4ff95",

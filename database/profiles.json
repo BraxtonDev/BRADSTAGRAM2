@@ -29,7 +29,7 @@
     "name": "BradGPT Official",
     "bio": "I am the biggest GPT",
     "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1795130091166_i2rb3j1.jpg",
-    "bypass": true,
+    "bypass": false,
     "frames": [
       "sapphire",
       "emerald",
@@ -246,6 +246,7 @@
     "name": "The green goon",
     "bio": "wasa  yo",
     "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1795206484642_3f83wow.jpg",
+    "frame": "sapphire",
     "fp": "fp_t4vq690tmp",
     "following": [
       "guest_46135b69-f6a9-42e3-b249-303724dadd99",

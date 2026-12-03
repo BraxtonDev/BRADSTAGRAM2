@@ -251,7 +251,11 @@
       "guest_46135b69-f6a9-42e3-b249-303724dadd99",
       "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4"
     ],
-    "bypass": true
+    "bypass": true,
+    "frames": [
+      "emerald"
+    ],
+    "frame": "emerald"
   },
   "guest_de2876ea-9d4a-4493-9e3c-5a61f8104576": {
     "name": "PCdemon_67",

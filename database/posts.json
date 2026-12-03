@@ -13,7 +13,16 @@
     "createdAt": "2026-12-03T17:41:22.191Z",
     "expiresAt": "2026-12-18T17:41:22.191Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_bdd1a89d-c222-4453-bc55-fc8e4174655f",
+        "authorId": "guest_df826597-2062-4fdd-9b75-19ed6d327263",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Owen the best",
+        "text": "cuz ur a bum",
+        "createdAt": "2026-12-03T17:41:43.779Z"
+      }
+    ]
   },
   {
     "id": "post_74cea542-fdbb-4b47-94b8-297b36009bfd",

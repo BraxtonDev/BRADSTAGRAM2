@@ -13,7 +13,16 @@
     "createdAt": "2026-12-03T18:31:05.060Z",
     "expiresAt": "2026-12-18T18:31:05.060Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_a36497ce-700f-4e9b-88a9-cc5755842aed",
+        "authorId": "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "ihateoliver",
+        "text": "hi jacosn",
+        "createdAt": "2026-12-03T18:32:00.772Z"
+      }
+    ]
   },
   {
     "id": "post_bc77467c-cd71-423c-9f41-4789fab49024",

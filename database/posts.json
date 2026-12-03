@@ -15,7 +15,16 @@
     "likes": [
       "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_a58632c6-f434-46d2-a75a-5931963c03e5",
+        "authorId": "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
+        "fp": "fp_10c3slfmnbs",
+        "authorName": "BradGPT Official",
+        "text": "mayeb",
+        "createdAt": "2026-12-03T16:01:57.137Z"
+      }
+    ]
   },
   {
     "id": "post_1134da9e-012f-472e-92d1-2b979eee917a",

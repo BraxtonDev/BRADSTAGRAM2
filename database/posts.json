@@ -23,6 +23,14 @@
         "authorName": "PrinceofGlobia",
         "text": "This is cinema",
         "createdAt": "2026-12-03T20:49:20.089Z"
+      },
+      {
+        "id": "comment_87737737-3fbd-4136-a498-872962451b80",
+        "authorId": "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "Amelia.6.9",
+        "text": "ok",
+        "createdAt": "2026-12-03T20:50:07.194Z"
       }
     ]
   },

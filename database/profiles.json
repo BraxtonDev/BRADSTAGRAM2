@@ -423,9 +423,10 @@
     "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1796307795219_p9i14d0.jpg",
     "bypass": true,
     "frames": [
-      "emerald"
+      "emerald",
+      "sky"
     ],
-    "frame": "emerald"
+    "frame": "sky"
   },
   "guest_9235e78b-54cb-457b-b14c-86b7af8eec4f": {
     "name": "JJJ_Sahur",

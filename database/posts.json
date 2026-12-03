@@ -1773,6 +1773,14 @@
         "authorName": "The green goon",
         "text": "brad I don't see a rule for that",
         "createdAt": "2026-12-02T16:05:12.545Z"
+      },
+      {
+        "id": "comment_3307b44e-4299-4d51-b33b-1c8681663e0c",
+        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "f_in_chat",
+        "text": "rip",
+        "createdAt": "2026-12-03T01:22:15.998Z"
       }
     ]
   },

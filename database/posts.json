@@ -116,7 +116,16 @@
     "likes": [
       "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_acfc6f5e-9870-4382-b310-e22976467673",
+        "authorId": "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "ihateoliver",
+        "text": "meow meow meow",
+        "createdAt": "2026-12-03T20:21:52.437Z"
+      }
+    ]
   },
   {
     "id": "post_df215709-3002-4eef-93ac-8fc31b75d5cb",

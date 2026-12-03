@@ -42,7 +42,16 @@
     "likes": [
       "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295"
     ],
-    "comments": [],
+    "comments": [
+      {
+        "id": "comment_ff0f5a89-aae1-4852-83f0-d85e781b6e90",
+        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "f_in_chat",
+        "text": "I heard",
+        "createdAt": "2026-12-03T03:02:18.506Z"
+      }
+    ],
     "editedAt": "2026-12-03T02:40:59.230Z"
   },
   {

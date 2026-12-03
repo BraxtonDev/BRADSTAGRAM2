@@ -15,16 +15,7 @@
     "likes": [
       "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295"
     ],
-    "comments": [
-      {
-        "id": "comment_318336a4-35d4-47b0-a818-a6bdd1fc0974",
-        "authorId": "guest_01f48d15-9dec-48c0-a1e3-a7ffef679b9c",
-        "fp": "fp_f9tb9d4klr",
-        "authorName": "#",
-        "text": "who are you",
-        "createdAt": "2026-12-03T03:10:07.753Z"
-      }
-    ]
+    "comments": []
   },
   {
     "id": "post_9a21e97d-f63e-447f-8e4b-27a948891e59",

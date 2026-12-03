@@ -13,7 +13,16 @@
     "createdAt": "2026-12-03T16:42:02.277Z",
     "expiresAt": "2026-12-18T16:42:02.277Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_3a155d61-7e40-4da1-b772-038b1a7a4150",
+        "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
+        "fp": "fp_t4vq690tmp",
+        "authorName": "the green goon",
+        "text": "woah it does work",
+        "createdAt": "2026-12-03T16:42:12.027Z"
+      }
+    ]
   },
   {
     "id": "post_a98e4e13-b8dd-4b04-826b-d9da2559e725",

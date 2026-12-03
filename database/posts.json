@@ -136,7 +136,16 @@
     "createdAt": "2026-12-03T16:40:41.521Z",
     "expiresAt": "2026-12-18T16:40:41.521Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_c8a13609-c8a7-4cdf-b10d-ced823dc99d4",
+        "authorId": "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "ihateoliver",
+        "text": "i love henry",
+        "createdAt": "2026-12-03T17:24:09.670Z"
+      }
+    ]
   },
   {
     "id": "post_27b6ae45-5b98-4c98-9592-45205c0192cd",

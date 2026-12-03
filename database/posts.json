@@ -29,7 +29,16 @@
     "createdAt": "2026-12-03T16:37:59.958Z",
     "expiresAt": "2026-12-18T16:37:59.958Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_5a315229-cdd0-4c84-aba6-9ca494c8deff",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "fp": "fp_qv6i257mus",
+        "authorName": "OwenAI",
+        "text": "THIS IS SO SCARY @BGPT DELETE THIS NOW",
+        "createdAt": "2026-12-03T16:39:06.321Z"
+      }
+    ]
   },
   {
     "id": "post_8690d48a-a599-4c06-9e44-6dde6bedf0a6",

@@ -13,7 +13,16 @@
     "createdAt": "2026-12-03T20:19:56.283Z",
     "expiresAt": "2026-12-18T20:19:56.283Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_80567bf9-804a-4578-98ac-37589be2864c",
+        "authorId": "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "ihateoliver",
+        "text": "THATS AI IT NOT REAL",
+        "createdAt": "2026-12-03T20:20:09.139Z"
+      }
+    ]
   },
   {
     "id": "post_a3f82ebd-0529-4ccf-996b-3cfacff27f56",

@@ -9,7 +9,16 @@
     "createdAt": "2026-12-03T18:18:30.139Z",
     "expiresAt": "2026-12-18T18:18:30.139Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_bf6c4d95-5a7a-4d08-a571-a2907846b374",
+        "authorId": "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "ihateoliver",
+        "text": "who is bro 😭",
+        "createdAt": "2026-12-03T18:21:27.776Z"
+      }
+    ]
   },
   {
     "id": "post_d00c80ba-107a-4e96-ba6e-2126f55df848",

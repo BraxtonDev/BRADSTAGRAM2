@@ -312,7 +312,16 @@
     "createdAt": "2026-12-03T03:23:57.686Z",
     "expiresAt": "2026-12-18T03:23:57.686Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_d93aa52a-69ca-404b-93e0-01beb6db4df2",
+        "authorId": "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "JoseHateElBooks",
+        "text": "why bruuuuuuuuuü",
+        "createdAt": "2026-12-03T15:31:00.806Z"
+      }
+    ]
   },
   {
     "id": "post_86bffd8b-87bc-454a-8056-1b89e4fc3eb7",

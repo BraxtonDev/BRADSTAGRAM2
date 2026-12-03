@@ -2323,6 +2323,14 @@
         "authorName": "ihateoliver",
         "text": "bro me too",
         "createdAt": "2026-12-02T17:28:46.306Z"
+      },
+      {
+        "id": "comment_01148148-8564-4889-bb3f-f7937de79b61",
+        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "f_in_chat",
+        "text": "same",
+        "createdAt": "2026-12-03T04:34:40.760Z"
       }
     ],
     "editedAt": "2026-12-02T16:37:13.217Z"

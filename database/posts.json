@@ -15,7 +15,16 @@
     "likes": [
       "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_0c70f115-6cef-4b5f-bd22-3524ef865abd",
+        "authorId": "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "Amelia6.9",
+        "text": "yeah okay",
+        "createdAt": "2026-12-03T21:30:36.338Z"
+      }
+    ]
   },
   {
     "id": "post_bae1ca42-6957-4fbf-95ed-b59c7b6544f4",

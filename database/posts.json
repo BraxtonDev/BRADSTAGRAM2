@@ -29,7 +29,16 @@
     "createdAt": "2026-12-03T16:35:44.064Z",
     "expiresAt": "2026-12-18T16:35:44.064Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_52b78012-4ff7-472c-9e85-b956bf906fdc",
+        "authorId": "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "ihateoliver",
+        "text": "yes charlie frfrf",
+        "createdAt": "2026-12-03T16:36:38.708Z"
+      }
+    ]
   },
   {
     "id": "post_08d6c671-710b-4e17-8d12-795742a31cde",

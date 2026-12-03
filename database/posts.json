@@ -1432,16 +1432,7 @@
     "likes": [
       "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e"
     ],
-    "comments": [
-      {
-        "id": "comment_3cccc308-8d6a-45a3-80f2-0666d2ab8513",
-        "authorId": "guest_06b98e07-376a-4ae5-94c2-775cce82cb32",
-        "fp": "fp_3yrat6bm45",
-        "authorName": "Lesluk",
-        "text": "r a c c o o n",
-        "createdAt": "2026-12-03T01:04:49.148Z"
-      }
-    ]
+    "comments": []
   },
   {
     "id": "post_882ec59c-814b-4e21-970a-33493ff5f798",

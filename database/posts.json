@@ -62,7 +62,16 @@
     "createdAt": "2026-12-03T16:37:47.375Z",
     "expiresAt": "2026-12-18T16:37:47.375Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_7495e2a5-5229-4326-8b49-a78a00a56ab3",
+        "authorId": "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "ihateoliver",
+        "text": "btc",
+        "createdAt": "2026-12-03T16:40:35.635Z"
+      }
+    ]
   },
   {
     "id": "post_7f4b4053-294b-4552-bcb0-b0b8930aec3d",

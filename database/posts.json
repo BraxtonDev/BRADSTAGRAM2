@@ -34,80 +34,6 @@
     "comments": []
   },
   {
-    "id": "post_18d8a08b-d641-4fb1-85e8-62ce80383e9d",
-    "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
-    "fp": "fp_3yrat6bm45",
-    "authorName": "f_in_chat",
-    "caption": "I ♥ #communism #U262D",
-    "imageUrl": "",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-03T04:55:06.345Z",
-    "expiresAt": "2026-12-18T04:55:06.345Z",
-    "likes": [],
-    "comments": []
-  },
-  {
-    "id": "post_e0dd0c80-be4e-48fe-b9b6-c04188305058",
-    "authorId": "guest_aaca5ddd-ee9f-4757-853e-dc91298c8b07",
-    "fp": "fp_3yrat6bm45",
-    "authorName": "Communist",
-    "caption": "guys #communism #U262D (☭ uni code)",
-    "imageUrl": "",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-03T04:41:57.286Z",
-    "expiresAt": "2026-12-18T04:41:57.286Z",
-    "likes": [],
-    "comments": []
-  },
-  {
-    "id": "post_6ea3de6b-1f3a-491f-a496-f5bf6be92b54",
-    "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
-    "fp": "fp_3yrat6bm45",
-    "authorName": "f_in_chat",
-    "caption": "who is this???????????????????????????????????????????????????????",
-    "imageUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/post_1796272301860_fc3gdei.jpg",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-03T04:31:43.715Z",
-    "expiresAt": "2026-12-18T04:31:43.715Z",
-    "likes": [],
-    "comments": [
-      {
-        "id": "comment_3b4f3e99-99f9-4402-a875-88fe4bd4aa8c",
-        "authorId": "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
-        "fp": "fp_1yblpx1g7mi",
-        "authorName": "OfficialEvilLucas",
-        "text": "josé",
-        "createdAt": "2026-12-03T12:43:21.066Z"
-      }
-    ]
-  },
-  {
-    "id": "post_a9a0a2be-a29f-4e81-be90-ddb9ee9a4085",
-    "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
-    "fp": "fp_3yrat6bm45",
-    "authorName": "f_in_chat",
-    "caption": "#NoMoreHomework #WorkersUnite #LittleBenDoesNotGoToBigBen #daddylife",
-    "imageUrl": "",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-03T04:27:25.140Z",
-    "expiresAt": "2026-12-18T04:27:25.140Z",
-    "likes": [],
-    "comments": [],
-    "editedAt": "2026-12-03T04:28:03.742Z"
-  },
-  {
     "id": "post_50b0cb5d-a569-43b2-9c83-60ea15016ba2",
     "authorId": "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
     "fp": "fp_1yblpx1g7mi",
@@ -188,16 +114,7 @@
     "likes": [
       "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295"
     ],
-    "comments": [
-      {
-        "id": "comment_dc9b9e94-a681-4bc6-bbd2-8f1412da825c",
-        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
-        "fp": "fp_3yrat6bm45",
-        "authorName": "f_in_chat",
-        "text": "who are you",
-        "createdAt": "2026-12-03T03:10:33.848Z"
-      }
-    ]
+    "comments": []
   },
   {
     "id": "post_9fb1013a-dc53-4728-aab1-88c825596d6e",
@@ -215,16 +132,7 @@
     "likes": [
       "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295"
     ],
-    "comments": [
-      {
-        "id": "comment_e43f171b-0504-41a3-a43b-b3cc67bd6da5",
-        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
-        "fp": "fp_3yrat6bm45",
-        "authorName": "f_in_chat",
-        "text": "yes",
-        "createdAt": "2026-12-03T03:01:36.746Z"
-      }
-    ],
+    "comments": [],
     "editedAt": "2026-12-03T03:09:27.150Z"
   },
   {
@@ -243,16 +151,7 @@
     "likes": [
       "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295"
     ],
-    "comments": [
-      {
-        "id": "comment_ff0f5a89-aae1-4852-83f0-d85e781b6e90",
-        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
-        "fp": "fp_3yrat6bm45",
-        "authorName": "f_in_chat",
-        "text": "I heard",
-        "createdAt": "2026-12-03T03:02:18.506Z"
-      }
-    ],
+    "comments": [],
     "editedAt": "2026-12-03T02:40:59.230Z"
   },
   {
@@ -361,38 +260,6 @@
     "comments": []
   },
   {
-    "id": "post_9a322f88-039f-4271-840f-30ef7f05a4bc",
-    "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
-    "fp": "fp_3yrat6bm45",
-    "authorName": "f_in_chat",
-    "caption": "#I_suck_at_snake #daddylife #satisfiying",
-    "imageUrl": "",
-    "videoUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/video_1796263585557_vo5ym5f.webm",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-03T02:06:29.238Z",
-    "expiresAt": "2026-12-18T02:06:29.238Z",
-    "likes": [],
-    "comments": []
-  },
-  {
-    "id": "post_43a0052f-486d-42bf-854a-a14c522aec67",
-    "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
-    "fp": "fp_3yrat6bm45",
-    "authorName": "f_in_chat",
-    "caption": "#I_suck_at_snake #daddylife",
-    "imageUrl": "",
-    "videoUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/video_1796262666983_9rjw29n.webm",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-03T01:51:10.019Z",
-    "expiresAt": "2026-12-18T01:51:10.019Z",
-    "likes": [],
-    "comments": []
-  },
-  {
     "id": "post_f25c52fe-dd6d-4a19-9341-082487728ed8",
     "authorId": "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
     "fp": "fp_1yblpx1g7mi",
@@ -445,96 +312,6 @@
     "comments": []
   },
   {
-    "id": "post_0af275cc-c102-41cc-86fc-c9148548501a",
-    "authorId": "guest_70a95daa-384e-4fac-b900-3bc6c466c262",
-    "fp": "fp_3yrat6bm45",
-    "authorName": "#",
-    "caption": "#daddylife",
-    "imageUrl": "",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-03T01:30:47.155Z",
-    "expiresAt": "2026-12-18T01:30:47.155Z",
-    "likes": [],
-    "comments": [],
-    "editedAt": "2026-12-03T01:41:10.952Z"
-  },
-  {
-    "id": "post_b168b56b-e012-4993-b753-075f5caf7875",
-    "authorId": "guest_70a95daa-384e-4fac-b900-3bc6c466c262",
-    "fp": "fp_3yrat6bm45",
-    "authorName": "#",
-    "caption": "#daddylife",
-    "imageUrl": "",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-03T01:30:31.445Z",
-    "expiresAt": "2026-12-18T01:30:31.445Z",
-    "likes": [],
-    "comments": [],
-    "editedAt": "2026-12-03T01:41:21.891Z"
-  },
-  {
-    "id": "post_41006d4b-6091-4a77-bafe-c8003e14d0d0",
-    "authorId": "guest_70a95daa-384e-4fac-b900-3bc6c466c262",
-    "fp": "fp_3yrat6bm45",
-    "authorName": "#",
-    "caption": "#daddylife",
-    "imageUrl": "",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-03T01:30:01.014Z",
-    "expiresAt": "2026-12-18T01:30:01.014Z",
-    "likes": [],
-    "comments": [],
-    "editedAt": "2026-12-03T01:41:36.756Z"
-  },
-  {
-    "id": "post_b0a50ebd-b1c4-4cb8-915b-df6efd1cbe83",
-    "authorId": "guest_70a95daa-384e-4fac-b900-3bc6c466c262",
-    "authorName": "#",
-    "caption": "#daddylife",
-    "imageUrl": "",
-    "videoUrl": "",
-    "createdAt": "2026-12-03T01:23:44.383Z",
-    "expiresAt": "2026-12-18T01:23:44.383Z",
-    "likes": [],
-    "comments": [],
-    "editedAt": "2026-12-03T01:41:53.302Z"
-  },
-  {
-    "id": "post_a8c54efa-3265-4bc0-aefa-5135134fc7dc",
-    "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
-    "fp": "fp_3yrat6bm45",
-    "authorName": "f_in_chat",
-    "caption": "#daddylife #ihateoliver #ilovehenry #gaylove #xavierorionrose #alecwadekirk",
-    "imageUrl": "",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-03T01:15:18.983Z",
-    "expiresAt": "2026-12-18T01:15:18.983Z",
-    "likes": [],
-    "comments": [
-      {
-        "id": "comment_1f361356-bec4-431e-9c97-da2b800c5f8f",
-        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
-        "fp": "fp_3yrat6bm45",
-        "authorName": "f_in_chat",
-        "text": "RIP all who died in Jupiter 2011",
-        "createdAt": "2026-12-03T01:16:49.689Z"
-      }
-    ],
-    "editedAt": "2026-12-03T03:03:28.373Z"
-  },
-  {
     "id": "post_cde1e7ab-1c4c-4b28-84a6-5325f9cd4870",
     "authorId": "guest_06b98e07-376a-4ae5-94c2-775cce82cb32",
     "fp": "fp_3yrat6bm45",
@@ -571,14 +348,6 @@
     ],
     "comments": [
       {
-        "id": "comment_70b790ee-11a1-48ed-9d0c-a277bc8d6486",
-        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
-        "fp": "fp_3yrat6bm45",
-        "authorName": "f_in_chat",
-        "text": "who's alt this",
-        "createdAt": "2026-12-03T01:17:38.757Z"
-      },
-      {
         "id": "comment_ab918286-8618-4fda-b9d0-b08b435b950b",
         "authorId": "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295",
         "fp": "fp_3yrat6bm45",
@@ -606,14 +375,6 @@
       "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295"
     ],
     "comments": [
-      {
-        "id": "comment_9df98994-8d4f-41e0-bc16-c4b321f09ce5",
-        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
-        "fp": "fp_3yrat6bm45",
-        "authorName": "f_in_chat",
-        "text": "it always has been",
-        "createdAt": "2026-12-03T01:12:35.629Z"
-      },
       {
         "id": "comment_9a212aa8-0a66-4820-8036-49a3cf8ab69b",
         "authorId": "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295",
@@ -660,14 +421,6 @@
       "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295"
     ],
     "comments": [
-      {
-        "id": "comment_862584a6-7cac-4bac-92b6-fa8ca7151183",
-        "authorId": "guest_6017b0a1-3fa4-4f77-8f9f-25e1faf93cdb",
-        "fp": "fp_3yrat6bm45",
-        "authorName": "f_in_chat",
-        "text": "or green depends what else you have",
-        "createdAt": "2026-12-03T01:13:58.175Z"
-      },
       {
         "id": "comment_7a913690-336a-424e-b652-b352fe4de378",
         "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",

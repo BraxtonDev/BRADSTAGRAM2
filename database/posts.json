@@ -72,7 +72,16 @@
     "likes": [
       "guest_a4cc21b9-e4e0-4559-baa5-b0ebd503fdb2"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_8015a66f-afd2-411f-a8ad-e0b5191bdc9f",
+        "authorId": "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
+        "fp": "fp_10c3slfmnbs",
+        "authorName": "BradGPT Official",
+        "text": "ONE follower unfollowed me btw",
+        "createdAt": "2026-12-04T15:17:40.622Z"
+      }
+    ]
   },
   {
     "id": "post_b09597c2-b28b-4071-a3b2-3b3e2add760b",

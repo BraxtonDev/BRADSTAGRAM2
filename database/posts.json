@@ -29,7 +29,16 @@
     "createdAt": "2026-12-04T23:14:24.807Z",
     "expiresAt": "2026-12-19T23:14:24.807Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_624ebbb2-11f6-40d4-a344-8e1d291917dc",
+        "authorId": "guest_46135b69-f6a9-42e3-b249-303724dadd99",
+        "fp": "fp_110xch3qo1y",
+        "authorName": "olivergptsucks",
+        "text": "are you charlotte",
+        "createdAt": "2026-12-04T23:17:03.490Z"
+      }
+    ]
   },
   {
     "id": "post_a2bb48ee-e933-49df-a89b-47f5c12e0c1d",

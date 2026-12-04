@@ -195,7 +195,16 @@
     "createdAt": "2026-12-04T15:34:37.698Z",
     "expiresAt": "2026-12-19T15:34:37.698Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_d8923af7-51be-4862-b405-5af9af15a2a8",
+        "authorId": "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "OfficialEvilLucas",
+        "text": "he can ban you you know",
+        "createdAt": "2026-12-04T16:16:43.432Z"
+      }
+    ]
   },
   {
     "id": "post_6f8672d4-29d7-45a4-9ecf-5d2e121489b3",

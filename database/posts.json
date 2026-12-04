@@ -15,7 +15,16 @@
     "likes": [
       "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_2fa02178-d032-4716-b4bb-a54fc149998c",
+        "authorId": "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "BradGPT Official",
+        "text": "I would use it... you know you can add links to bradstagram right",
+        "createdAt": "2026-12-04T23:08:03.213Z"
+      }
+    ]
   },
   {
     "id": "post_d64e1518-7d86-4cf5-a6ef-472d7eb88184",

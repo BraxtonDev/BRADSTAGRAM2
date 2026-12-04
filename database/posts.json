@@ -47,6 +47,14 @@
         "authorName": "Amelia69",
         "text": "I haven't even picked my book 😰",
         "createdAt": "2026-12-04T02:08:21.886Z"
+      },
+      {
+        "id": "comment_a342c9ee-e374-4a0b-aeb8-f8cb09035c6a",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "fp": "fp_qv6i257mus",
+        "authorName": "OwenAI",
+        "text": "@Amelia69 wow and I thought I was cooked",
+        "createdAt": "2026-12-04T02:10:17.715Z"
       }
     ]
   },

@@ -167,6 +167,14 @@
         "authorName": "PrinceofGlobia",
         "text": "George?",
         "createdAt": "2026-12-04T14:55:26.245Z"
+      },
+      {
+        "id": "comment_93b26b49-04e3-485b-935e-4beedfbc2b61",
+        "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
+        "fp": "fp_t4vq690tmp",
+        "authorName": "the green goon",
+        "text": "what elijah",
+        "createdAt": "2026-12-04T15:32:49.396Z"
       }
     ]
   },

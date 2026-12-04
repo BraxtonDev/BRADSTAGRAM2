@@ -40,7 +40,16 @@
     "createdAt": "2026-12-04T14:47:04.688Z",
     "expiresAt": "2026-12-19T14:47:04.688Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_bdb8f09e-bb99-4301-bbba-764b2eb913f6",
+        "authorId": "guest_2aa61795-a206-44b9-a96d-65c1a3df3c4d",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "PrinceofGlobia",
+        "text": "I have no idea",
+        "createdAt": "2026-12-04T14:56:01.822Z"
+      }
+    ]
   },
   {
     "id": "post_4a022684-76a0-40b9-af2e-74d159f01c5b",

@@ -13,7 +13,16 @@
     "createdAt": "2026-12-04T15:52:03.177Z",
     "expiresAt": "2026-12-19T15:52:03.177Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_52f7b412-0d9c-4c1d-b4de-da0cde6ef5a0",
+        "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
+        "fp": "fp_t4vq690tmp",
+        "authorName": "the green goon",
+        "text": "that's why you should follow me",
+        "createdAt": "2026-12-04T15:53:04.291Z"
+      }
+    ]
   },
   {
     "id": "post_cc5b5f01-c6e8-4303-b88e-15c592c77e0f",

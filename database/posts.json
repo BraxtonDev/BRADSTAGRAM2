@@ -13,7 +13,16 @@
     "createdAt": "2026-12-04T03:34:21.475Z",
     "expiresAt": "2026-12-19T03:34:21.475Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_0418659c-7fe2-46e7-b3fc-c17bf956c5d2",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "fp": "fp_qv6i257mus",
+        "authorName": "OwenAI",
+        "text": "shouldn't you be working on your book report (I haven't finished my book so I might not even try, my parents would have to print it out, basically a lot of stuff would have to be done that I am deciding to put off until the weekend)",
+        "createdAt": "2026-12-04T03:35:30.372Z"
+      }
+    ]
   },
   {
     "id": "post_29a68aaa-d04d-478c-a1d4-e9eaa9b08342",

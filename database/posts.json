@@ -13,7 +13,16 @@
     "createdAt": "2026-12-04T22:43:58.044Z",
     "expiresAt": "2026-12-19T22:43:58.044Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_44319a10-f860-4adb-8027-b0b5cb545c5e",
+        "authorId": "guest_46135b69-f6a9-42e3-b249-303724dadd99",
+        "fp": "fp_110xch3qo1y",
+        "authorName": "olivergptsucks",
+        "text": "next is a game website",
+        "createdAt": "2026-12-04T22:44:09.283Z"
+      }
+    ]
   },
   {
     "id": "post_a03756ad-548a-40cb-9ad7-535779d51195",

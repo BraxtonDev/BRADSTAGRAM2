@@ -13,7 +13,16 @@
     "createdAt": "2026-12-04T14:37:35.760Z",
     "expiresAt": "2026-12-19T14:37:35.760Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_3b715b66-6df7-485a-a783-8d5f4ee3df1a",
+        "authorId": "guest_2aa61795-a206-44b9-a96d-65c1a3df3c4d",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "PrinceofGlobia",
+        "text": "It's French by the way.",
+        "createdAt": "2026-12-04T14:37:53.398Z"
+      }
+    ]
   },
   {
     "id": "post_0d9393b0-f029-4282-81b3-2f7fdbd269a2",

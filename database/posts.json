@@ -523,7 +523,16 @@
     "createdAt": "2026-12-04T10:10:57.345Z",
     "expiresAt": "2026-12-19T10:10:57.345Z",
     "likes": [],
-    "comments": [],
+    "comments": [
+      {
+        "id": "comment_dd07621a-5e4f-4916-b9a1-553dc8661102",
+        "authorId": "guest_895a06f4-56cb-4e46-a6ec-d5e0d5db286b",
+        "fp": "fp_qv6i257mus",
+        "authorName": "mfshopoff",
+        "text": "no",
+        "createdAt": "2026-12-04T16:19:07.038Z"
+      }
+    ],
     "editedAt": "2026-12-04T10:11:11.779Z"
   },
   {

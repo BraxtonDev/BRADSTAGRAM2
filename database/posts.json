@@ -95,6 +95,14 @@
         "authorName": "Oliver D",
         "text": "also what is happening",
         "createdAt": "2026-12-04T04:38:36.298Z"
+      },
+      {
+        "id": "comment_1caf2cf6-f366-43a3-923a-9e354486d0e8",
+        "authorId": "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "ihateoliver",
+        "text": "shut up bro",
+        "createdAt": "2026-12-04T14:10:37.698Z"
       }
     ]
   },

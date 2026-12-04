@@ -212,7 +212,16 @@
     "likes": [
       "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_e4fee8a8-6450-436e-9bce-18b6a3176ed6",
+        "authorId": "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "VerikirkenuienlyChad",
+        "text": "frfr that me",
+        "createdAt": "2026-12-04T01:17:30.456Z"
+      }
+    ]
   },
   {
     "id": "post_9b65b885-3129-442b-ab2f-12f809a627d9",

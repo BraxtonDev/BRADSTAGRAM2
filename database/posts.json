@@ -32,39 +32,6 @@
     "comments": []
   },
   {
-    "id": "post_f7be330e-6110-4c1c-a553-088e8f307a6f",
-    "authorId": "guest_2aa61795-a206-44b9-a96d-65c1a3df3c4d",
-    "fp": "fp_2212ulay9fz",
-    "authorName": "PrinceofGlobia",
-    "caption": "The green goon are you against the expansion of SI!",
-    "imageUrl": "",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-04T15:54:43.944Z",
-    "expiresAt": "2026-12-19T15:54:43.944Z",
-    "likes": [],
-    "comments": [
-      {
-        "id": "comment_e788206c-b6d8-4679-9ad1-759e13c84cb3",
-        "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
-        "fp": "fp_t4vq690tmp",
-        "authorName": "the green goon",
-        "text": "what is SI",
-        "createdAt": "2026-12-04T15:59:45.016Z"
-      },
-      {
-        "id": "comment_7e5c64d9-434d-44f1-9883-b2f3b140c94d",
-        "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
-        "fp": "fp_t4vq690tmp",
-        "authorName": "the green goon",
-        "text": "oh super inelligence",
-        "createdAt": "2026-12-04T15:59:55.559Z"
-      }
-    ]
-  },
-  {
     "id": "post_4e7a3c49-5865-4d7a-8a3f-99fc8c39101f",
     "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
     "fp": "fp_t4vq690tmp",
@@ -270,48 +237,6 @@
     "comments": []
   },
   {
-    "id": "post_d0190c0e-89b4-4db3-a222-121c01120189",
-    "authorId": "guest_2aa61795-a206-44b9-a96d-65c1a3df3c4d",
-    "fp": "fp_2212ulay9fz",
-    "authorName": "PrinceofGlobia",
-    "caption": "Who here wants to see Bradley make a real, certified company. We already have many successes with his AI and he could really make it work, and then you all would get more amazing games. If you want to see Brad co. comment below and tell Bradley in person.",
-    "imageUrl": "",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-04T14:56:05.332Z",
-    "expiresAt": "2026-12-19T14:56:05.332Z",
-    "likes": [],
-    "comments": [
-      {
-        "id": "comment_7d74cba9-5b15-4a11-bf91-b3dd2c3d7be4",
-        "authorId": "guest_5ad9c9db-c138-4684-bc2c-31b1c23c7c48",
-        "fp": "fp_vr6vxwbtod",
-        "authorName": "schaculac",
-        "text": "elijah did you follow george",
-        "createdAt": "2026-12-04T14:56:41.920Z"
-      },
-      {
-        "id": "comment_1a5c6ada-c028-4e6f-ac61-b3aa668a407f",
-        "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
-        "fp": "fp_t4vq690tmp",
-        "authorName": "the green goon",
-        "text": "yeah Elijah follow me",
-        "createdAt": "2026-12-04T15:27:54.965Z"
-      },
-      {
-        "id": "comment_6c4baa8b-ded3-4d48-b153-9507b2c28857",
-        "authorId": "guest_2aa61795-a206-44b9-a96d-65c1a3df3c4d",
-        "fp": "fp_2212ulay9fz",
-        "authorName": "PrinceofGlobia",
-        "text": "only if you follow me",
-        "createdAt": "2026-12-04T15:54:00.721Z"
-      }
-    ],
-    "editedAt": "2026-12-04T14:56:13.211Z"
-  },
-  {
     "id": "post_9d706c29-8de7-4899-954b-28824ce74bc3",
     "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
     "fp": "fp_t4vq690tmp",
@@ -330,14 +255,6 @@
     ],
     "comments": [
       {
-        "id": "comment_98836f1f-dd55-44af-90da-4d2c22249f77",
-        "authorId": "guest_2aa61795-a206-44b9-a96d-65c1a3df3c4d",
-        "fp": "fp_2212ulay9fz",
-        "authorName": "PrinceofGlobia",
-        "text": "George?",
-        "createdAt": "2026-12-04T14:55:26.245Z"
-      },
-      {
         "id": "comment_93b26b49-04e3-485b-935e-4beedfbc2b61",
         "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
         "fp": "fp_t4vq690tmp",
@@ -347,32 +264,6 @@
       }
     ],
     "editedAt": "2026-12-04T15:35:32.281Z"
-  },
-  {
-    "id": "post_5f536082-8261-4134-b473-5bff4d185f6f",
-    "authorId": "guest_2aa61795-a206-44b9-a96d-65c1a3df3c4d",
-    "fp": "fp_2212ulay9fz",
-    "authorName": "PrinceofGlobia",
-    "caption": "Développer l'IA!",
-    "imageUrl": "",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-04T14:37:35.760Z",
-    "expiresAt": "2026-12-19T14:37:35.760Z",
-    "likes": [],
-    "comments": [
-      {
-        "id": "comment_3b715b66-6df7-485a-a783-8d5f4ee3df1a",
-        "authorId": "guest_2aa61795-a206-44b9-a96d-65c1a3df3c4d",
-        "fp": "fp_2212ulay9fz",
-        "authorName": "PrinceofGlobia",
-        "text": "It's French by the way.",
-        "createdAt": "2026-12-04T14:37:53.398Z"
-      }
-    ],
-    "editedAt": "2026-12-04T14:55:00.723Z"
   },
   {
     "id": "post_7fee4ed5-6aa7-4457-9f6f-89e8aa47dfc2",
@@ -651,25 +542,6 @@
     ]
   },
   {
-    "id": "post_33503084-4fb7-4956-b06b-a3fef7dfe36a",
-    "authorId": "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e",
-    "fp": "fp_2212ulay9fz",
-    "authorName": "Amelia69",
-    "caption": "Going through something only Trisha paytas would understand",
-    "imageUrl": "",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-04T02:23:53.462Z",
-    "expiresAt": "2026-12-19T02:23:53.462Z",
-    "likes": [
-      "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e",
-      "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2"
-    ],
-    "comments": []
-  },
-  {
     "id": "post_1ac1c402-ec98-4a1c-8dcc-21bec6bcb7c8",
     "authorId": "guest_b284b8dd-e898-4e12-974e-7a836427f039",
     "authorName": "uncle ekber (NICHE)",
@@ -691,14 +563,6 @@
         "authorName": "OwenAI",
         "text": "RIP to me and Amelia tomorrow",
         "createdAt": "2026-12-04T02:22:38.707Z"
-      },
-      {
-        "id": "comment_6a5ab794-4613-432a-996d-14ffecf8873e",
-        "authorId": "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e",
-        "fp": "fp_2212ulay9fz",
-        "authorName": "Amelia69",
-        "text": "Fly high 🕊️",
-        "createdAt": "2026-12-04T02:24:31.589Z"
       }
     ]
   },
@@ -720,36 +584,12 @@
     ],
     "comments": [
       {
-        "id": "comment_9618955f-6e79-482b-937f-af451f1fcb2c",
-        "authorId": "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e",
-        "fp": "fp_2212ulay9fz",
-        "authorName": "Amelia69",
-        "text": "WHAT IS A BLOOM BALL",
-        "createdAt": "2026-12-04T02:02:56.213Z"
-      },
-      {
         "id": "comment_fa328f84-cae0-43cd-b79e-4c96d2a44680",
         "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
         "fp": "fp_qv6i257mus",
         "authorName": "OwenAI",
         "text": "@Amelia69 something teachers use to make book reports more fun ig even though it has the opposite effect",
         "createdAt": "2026-12-04T02:07:11.017Z"
-      },
-      {
-        "id": "comment_7c2755e5-4b76-412b-b66c-42ed3fa2f8ba",
-        "authorId": "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e",
-        "fp": "fp_2212ulay9fz",
-        "authorName": "Amelia69",
-        "text": "shit that's due tmrw?",
-        "createdAt": "2026-12-04T02:07:57.168Z"
-      },
-      {
-        "id": "comment_dbfe2382-b0c2-4e12-aa2b-a659077c8556",
-        "authorId": "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e",
-        "fp": "fp_2212ulay9fz",
-        "authorName": "Amelia69",
-        "text": "I haven't even picked my book 😰",
-        "createdAt": "2026-12-04T02:08:21.886Z"
       },
       {
         "id": "comment_a342c9ee-e374-4a0b-aeb8-f8cb09035c6a",
@@ -766,14 +606,6 @@
         "authorName": "uncle ekber (NICHE)",
         "text": "i haven't even started",
         "createdAt": "2026-12-04T02:40:55.668Z"
-      },
-      {
-        "id": "comment_f58eb564-14a1-4e47-9a7d-0567988d2a46",
-        "authorId": "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e",
-        "fp": "fp_2212ulay9fz",
-        "authorName": "Amelia69",
-        "text": "we, yes WE are ALL cooked",
-        "createdAt": "2026-12-04T02:45:11.571Z"
       }
     ]
   },
@@ -875,106 +707,6 @@
     "comments": []
   },
   {
-    "id": "post_ba4847d7-e97c-4110-9982-1773ebdc9761",
-    "authorId": "guest_f4ed3a14-66ad-48a3-ab2c-edf4f105dd29",
-    "fp": "fp_2212ulay9fz",
-    "authorName": "bih with dih",
-    "caption": "iSREALLLLLLLL BOIISIISISISIS",
-    "imageUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/post_1796338258571_cj3mazf.jpg",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-03T22:51:00.854Z",
-    "expiresAt": "2026-12-18T22:51:00.854Z",
-    "likes": [
-      "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e",
-      "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4"
-    ],
-    "comments": [
-      {
-        "id": "comment_23961d93-d8cd-4450-887d-5b4db629352b",
-        "authorId": "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e",
-        "fp": "fp_2212ulay9fz",
-        "authorName": "Amelia6.9",
-        "text": "Wow! What a proud father! 🥰😍🤯 #mommylife #proud #smd #grrrthursdays #isreal",
-        "createdAt": "2026-12-03T22:56:35.943Z"
-      },
-      {
-        "id": "comment_19b76a74-83ab-4fbb-bc8c-67915502790f",
-        "authorId": "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
-        "fp": "fp_10c3slfmnbs",
-        "authorName": "BradGPT Official",
-        "text": "He must be so proud to live in the great nation of Israel 🇮🇱❤🥰 #banoliverdurfee #moses #bradgpt #littlebengoestobigben",
-        "createdAt": "2026-12-04T01:32:50.556Z"
-      }
-    ]
-  },
-  {
-    "id": "post_700f3eb3-1b2d-4e25-8958-a4f794bb9474",
-    "authorId": "guest_f4ed3a14-66ad-48a3-ab2c-edf4f105dd29",
-    "fp": "fp_2212ulay9fz",
-    "authorName": "bih with dih",
-    "caption": "trio matching PFP ideas #isreal",
-    "imageUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/post_1796337202850_0m5t3gj.jpg",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-03T22:33:24.814Z",
-    "expiresAt": "2026-12-18T22:33:24.814Z",
-    "likes": [
-      "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e",
-      "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
-      "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2"
-    ],
-    "comments": [
-      {
-        "id": "comment_db37be8c-6c43-4fe4-b27b-0586486f13e9",
-        "authorId": "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e",
-        "fp": "fp_2212ulay9fz",
-        "authorName": "Amelia69",
-        "text": "Who's gonna match with me 👀",
-        "createdAt": "2026-12-04T02:40:10.365Z"
-      }
-    ]
-  },
-  {
-    "id": "post_9a7f735d-2e30-4e4d-ade2-007231b4e23c",
-    "authorId": "guest_f4ed3a14-66ad-48a3-ab2c-edf4f105dd29",
-    "fp": "fp_2212ulay9fz",
-    "authorName": "bih with dih",
-    "caption": "absolutely unbelievable bois #justiceforkanye #mommylife #banoliverdurphy",
-    "imageUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/post_1796336386606_tjgi21d.jpg",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-03T22:19:48.764Z",
-    "expiresAt": "2026-12-18T22:19:48.764Z",
-    "likes": [
-      "guest_f4ed3a14-66ad-48a3-ab2c-edf4f105dd29",
-      "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e",
-      "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
-      "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2"
-    ],
-    "comments": []
-  },
-  {
-    "id": "post_a13e1f72-71aa-4031-b274-eb176659eb25",
-    "authorId": "guest_e1d70c0a-8f7f-4ce2-b97d-d9dcf6205b84",
-    "authorName": "takeaselphie",
-    "caption": "hey guys I'm selah follow me",
-    "imageUrl": "",
-    "videoUrl": "",
-    "createdAt": "2026-12-03T22:03:53.355Z",
-    "expiresAt": "2026-12-18T22:03:53.355Z",
-    "likes": [
-      "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e"
-    ],
-    "comments": []
-  },
-  {
     "id": "post_55fc5745-d31b-4ec4-806c-1b1e7143ac1c",
     "authorId": "guest_c189644e-8330-494a-8923-c7b1bdd5169a",
     "fp": "fp_3yrat6bm45",
@@ -993,22 +725,6 @@
       "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2"
     ],
     "comments": [
-      {
-        "id": "comment_0c70f115-6cef-4b5f-bd22-3524ef865abd",
-        "authorId": "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e",
-        "fp": "fp_2212ulay9fz",
-        "authorName": "Amelia6.9",
-        "text": "yeah okay",
-        "createdAt": "2026-12-03T21:30:36.338Z"
-      },
-      {
-        "id": "comment_2d909594-525f-48f3-b1d0-93bc8664f335",
-        "authorId": "guest_f4ed3a14-66ad-48a3-ab2c-edf4f105dd29",
-        "fp": "fp_2212ulay9fz",
-        "authorName": "bih with dih",
-        "text": "bih with dih here! #fuhdat",
-        "createdAt": "2026-12-03T21:47:57.564Z"
-      },
       {
         "id": "comment_f1dea643-d4c7-4fbb-b469-3fc6d42bc0e6",
         "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
@@ -1056,58 +772,6 @@
     ]
   },
   {
-    "id": "post_9b65b885-3129-442b-ab2f-12f809a627d9",
-    "authorId": "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e",
-    "fp": "fp_2212ulay9fz",
-    "authorName": "Amelia6.9",
-    "caption": "I AM NOT GOONBAIT",
-    "imageUrl": "",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-03T20:57:42.001Z",
-    "expiresAt": "2026-12-18T20:57:42.001Z",
-    "likes": [
-      "guest_c189644e-8330-494a-8923-c7b1bdd5169a",
-      "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e"
-    ],
-    "comments": [
-      {
-        "id": "comment_0bec4c4b-2924-46a8-a443-6fcb6ac99c30",
-        "authorId": "guest_c189644e-8330-494a-8923-c7b1bdd5169a",
-        "fp": "fp_3yrat6bm45",
-        "authorName": "August69",
-        "text": "Yes u are 😍",
-        "createdAt": "2026-12-03T21:13:32.795Z"
-      },
-      {
-        "id": "comment_c4e1428b-c276-4ae4-81c1-20e25b843b66",
-        "authorId": "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e",
-        "fp": "fp_2212ulay9fz",
-        "authorName": "Amelia6.9",
-        "text": "oh",
-        "createdAt": "2026-12-03T21:31:42.804Z"
-      },
-      {
-        "id": "comment_fe60e3c4-9f88-4aca-b4f4-8cd14111686a",
-        "authorId": "guest_f4ed3a14-66ad-48a3-ab2c-edf4f105dd29",
-        "fp": "fp_2212ulay9fz",
-        "authorName": "bih with dih",
-        "text": "bih with dih here! #tunnelfuhdat",
-        "createdAt": "2026-12-03T21:48:44.781Z"
-      },
-      {
-        "id": "comment_21ff2073-6781-49c9-ab05-2e8e2c40f40f",
-        "authorId": "guest_a2319b5f-9d3d-4012-9dd8-008986f7476c",
-        "fp": "fp_1t9wxyrnea6",
-        "authorName": "Uhhhh",
-        "text": "Yes you are and I agree with August69",
-        "createdAt": "2026-12-04T00:26:58.582Z"
-      }
-    ]
-  },
-  {
     "id": "post_14339c79-3fce-4f58-b461-a2f2dcea818e",
     "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
     "fp": "fp_t4vq690tmp",
@@ -1141,14 +805,6 @@
         "authorName": "OfficialEvilLucas",
         "text": "we need part two",
         "createdAt": "2026-12-03T22:09:39.955Z"
-      },
-      {
-        "id": "comment_8acce564-a0fb-4d5d-ae75-d32e8cccf6fc",
-        "authorId": "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e",
-        "fp": "fp_2212ulay9fz",
-        "authorName": "Amelia6.9",
-        "text": "PART 2?!🙏",
-        "createdAt": "2026-12-03T22:49:29.019Z"
       }
     ]
   },
@@ -1188,14 +844,6 @@
         "authorName": "the green goon",
         "text": "w band",
         "createdAt": "2026-12-03T20:53:32.085Z"
-      },
-      {
-        "id": "comment_dec44406-5639-4480-a207-1b26598f457f",
-        "authorId": "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e",
-        "fp": "fp_2212ulay9fz",
-        "authorName": "Amelia6.9",
-        "text": "tuff",
-        "createdAt": "2026-12-03T20:56:45.027Z"
       },
       {
         "id": "comment_c41b41c1-4341-44db-9157-5c140db49c86",
@@ -2074,14 +1722,6 @@
         "authorName": "IWalkDownSeniorCitizens",
         "text": "Frog, Prey eyes, Start bone smashing immediately",
         "createdAt": "2026-12-03T17:59:10.202Z"
-      },
-      {
-        "id": "comment_8d8b1c35-f2a2-48bf-bf9c-0409d8d86aac",
-        "authorId": "guest_f4ed3a14-66ad-48a3-ab2c-edf4f105dd29",
-        "fp": "fp_2212ulay9fz",
-        "authorName": "bih with dih",
-        "text": "waste of oxygen 😭✌️",
-        "createdAt": "2026-12-03T22:01:59.353Z"
       }
     ]
   },

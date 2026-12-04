@@ -13,7 +13,16 @@
     "createdAt": "2026-12-04T23:16:51.175Z",
     "expiresAt": "2026-12-19T23:16:51.175Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_7a1d0e6b-c1aa-480b-bd56-360c8ebfc74f",
+        "authorId": "guest_4e2fd437-d0ba-47ef-80b1-2096c01a1129",
+        "fp": "fp_1mgcn0804o1",
+        "authorName": "Guest",
+        "text": "stop making claudeslop",
+        "createdAt": "2026-12-04T23:42:32.926Z"
+      }
+    ]
   },
   {
     "id": "post_2afe8864-581f-479f-ba4d-306749fa9c35",

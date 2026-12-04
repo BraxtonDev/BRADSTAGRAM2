@@ -263,52 +263,6 @@
     ]
   },
   {
-    "id": "post_d83c885d-c965-4758-ad63-f8b726ca72a8",
-    "authorId": "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e",
-    "fp": "fp_2212ulay9fz",
-    "authorName": "the devil😈",
-    "caption": "",
-    "imageUrl": "",
-    "videoUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/video_1796416344907_pxrwkr8.webm",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-04T20:32:27.581Z",
-    "expiresAt": "2026-12-19T20:32:27.581Z",
-    "likes": [
-      "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e",
-      "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e",
-      "guest_b284b8dd-e898-4e12-974e-7a836427f039",
-      "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4"
-    ],
-    "comments": [
-      {
-        "id": "comment_d5d152b3-97b7-4d0b-a289-988fe933bf5c",
-        "authorId": "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e",
-        "fp": "fp_2212ulay9fz",
-        "authorName": "the devil😈",
-        "text": "tuff",
-        "createdAt": "2026-12-04T20:39:14.248Z"
-      },
-      {
-        "id": "comment_4daa2c58-66fc-4397-842d-4d14efb3402a",
-        "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
-        "fp": "fp_t4vq690tmp",
-        "authorName": "the green goon",
-        "text": "who is ts bruh is this hank",
-        "createdAt": "2026-12-04T20:54:17.941Z"
-      },
-      {
-        "id": "comment_cf3390ba-6dd9-419c-8633-cdf29bc2df0e",
-        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
-        "fp": "fp_qv6i257mus",
-        "authorName": "OwenAI",
-        "text": "ikr who even are you",
-        "createdAt": "2026-12-04T20:56:36.740Z"
-      }
-    ]
-  },
-  {
     "id": "post_73eb0a97-b00a-4047-b9f8-4251a8729c47",
     "authorId": "guest_6eab792c-6f5b-43d7-b52e-a8bc36afd0f8",
     "fp": "fp_3yrat6bm45",

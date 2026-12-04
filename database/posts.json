@@ -29,7 +29,16 @@
     "createdAt": "2026-12-04T15:54:43.944Z",
     "expiresAt": "2026-12-19T15:54:43.944Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_e788206c-b6d8-4679-9ad1-759e13c84cb3",
+        "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
+        "fp": "fp_t4vq690tmp",
+        "authorName": "the green goon",
+        "text": "what is SI",
+        "createdAt": "2026-12-04T15:59:45.016Z"
+      }
+    ]
   },
   {
     "id": "post_4e7a3c49-5865-4d7a-8a3f-99fc8c39101f",

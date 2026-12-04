@@ -15,7 +15,16 @@
     "likes": [
       "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_02827d61-69d8-45a0-979b-c3f091df178c",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "fp": "fp_qv6i257mus",
+        "authorName": "OwenAI",
+        "text": "#tuffalert",
+        "createdAt": "2026-12-04T03:33:54.918Z"
+      }
+    ]
   },
   {
     "id": "post_dfd6d309-3e49-481f-9b53-0c382381b210",

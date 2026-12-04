@@ -1,21 +1,5 @@
 [
   {
-    "id": "post_63ff5437-21fc-4612-9d4e-86f2bd4d0991",
-    "authorId": "guest_f42e5a9e-5eb0-460c-ab68-292242e88d67",
-    "fp": "fp_2212ulay9fz",
-    "authorName": "asian",
-    "caption": "#followme",
-    "imageUrl": "",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-04T23:13:11.463Z",
-    "expiresAt": "2026-12-19T23:13:11.463Z",
-    "likes": [],
-    "comments": []
-  },
-  {
     "id": "post_a2bb48ee-e933-49df-a89b-47f5c12e0c1d",
     "authorId": "guest_46135b69-f6a9-42e3-b249-303724dadd99",
     "fp": "fp_110xch3qo1y",

@@ -55,6 +55,14 @@
         "authorName": "BradGPT Official",
         "text": "George you have 1 day",
         "createdAt": "2026-12-04T16:09:47.523Z"
+      },
+      {
+        "id": "comment_845a9b92-6759-403e-b904-6873cba28dcf",
+        "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
+        "fp": "fp_t4vq690tmp",
+        "authorName": "the green goon",
+        "text": "man you ain't even following me",
+        "createdAt": "2026-12-04T16:11:23.953Z"
       }
     ]
   },

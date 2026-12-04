@@ -95,7 +95,16 @@
     "likes": [
       "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_1485a24d-649f-4b7d-8a34-277b9f5e98df",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "fp": "fp_qv6i257mus",
+        "authorName": "OwenAI",
+        "text": "......why",
+        "createdAt": "2026-12-04T20:55:50.700Z"
+      }
+    ]
   },
   {
     "id": "post_44e817c2-65c3-4119-a4de-0e45237c1081",

@@ -47,7 +47,16 @@
     "createdAt": "2026-12-03T23:53:16.444Z",
     "expiresAt": "2026-12-18T23:53:16.444Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_f0de9e28-5182-4c93-9223-15ac6ce52508",
+        "authorId": "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
+        "fp": "fp_10c3slfmnbs",
+        "authorName": "BradGPT Official",
+        "text": "we are working...",
+        "createdAt": "2026-12-04T01:31:53.238Z"
+      }
+    ]
   },
   {
     "id": "post_02600479-afb6-44f6-84b6-b7941ff7942c",

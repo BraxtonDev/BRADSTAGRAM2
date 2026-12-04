@@ -46,9 +46,9 @@
       "createdAt": "2026-12-03T14:55:31.358Z"
     },
     {
-      "code": "VWML-YLU8",
+      "code": "BF2Q-4CRD",
       "color": "indigo",
-      "createdAt": "2026-11-30T22:29:41.915Z"
+      "createdAt": "2026-12-04T10:19:03.086Z"
     },
     {
       "code": "B5WR-VWRE",
@@ -103,6 +103,12 @@
   ],
   "used": [
     {
+      "code": "VWML-YLU8",
+      "color": "indigo",
+      "by": "guest_46135b69-f6a9-42e3-b249-303724dadd99",
+      "at": "2026-12-04T10:19:03.086Z"
+    },
+    {
       "code": "FBG2-SFPS",
       "color": "amethyst",
       "by": "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b",
@@ -145,5 +151,5 @@
       "at": "2026-11-30T17:50:00.389Z"
     }
   ],
-  "updatedAt": "2026-12-03T16:04:04.785Z"
+  "updatedAt": "2026-12-04T10:19:03.086Z"
 }

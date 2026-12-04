@@ -115,6 +115,14 @@
         "authorName": "schaculac",
         "text": "elijah did you follow george",
         "createdAt": "2026-12-04T14:56:41.920Z"
+      },
+      {
+        "id": "comment_1a5c6ada-c028-4e6f-ac61-b3aa668a407f",
+        "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
+        "fp": "fp_t4vq690tmp",
+        "authorName": "the green goon",
+        "text": "yeah Elijah follow me",
+        "createdAt": "2026-12-04T15:27:54.965Z"
       }
     ],
     "editedAt": "2026-12-04T14:56:13.211Z"

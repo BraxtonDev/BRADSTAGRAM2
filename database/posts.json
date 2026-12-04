@@ -68,7 +68,7 @@
     "authorId": "guest_2aa61795-a206-44b9-a96d-65c1a3df3c4d",
     "fp": "fp_2212ulay9fz",
     "authorName": "PrinceofGlobia",
-    "caption": "Arrêter l'IA!",
+    "caption": "Développer l'IA!",
     "imageUrl": "",
     "videoUrl": "",
     "fileUrl": "",
@@ -94,7 +94,8 @@
         "text": "poop",
         "createdAt": "2026-12-04T14:38:59.101Z"
       }
-    ]
+    ],
+    "editedAt": "2026-12-04T14:55:00.723Z"
   },
   {
     "id": "post_0d9393b0-f029-4282-81b3-2f7fdbd269a2",

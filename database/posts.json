@@ -53,6 +53,14 @@
         "authorName": "the green goon",
         "text": "that's why you should follow me",
         "createdAt": "2026-12-04T15:53:04.291Z"
+      },
+      {
+        "id": "comment_b31883c7-d260-49d4-a4cc-04af75a95c09",
+        "authorId": "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "ihateoliver",
+        "text": "no",
+        "createdAt": "2026-12-04T16:03:42.338Z"
       }
     ]
   },

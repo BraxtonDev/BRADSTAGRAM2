@@ -29,7 +29,16 @@
     "createdAt": "2026-12-04T14:56:05.332Z",
     "expiresAt": "2026-12-19T14:56:05.332Z",
     "likes": [],
-    "comments": [],
+    "comments": [
+      {
+        "id": "comment_7d74cba9-5b15-4a11-bf91-b3dd2c3d7be4",
+        "authorId": "guest_5ad9c9db-c138-4684-bc2c-31b1c23c7c48",
+        "fp": "fp_vr6vxwbtod",
+        "authorName": "schaculac",
+        "text": "elijah did you follow george",
+        "createdAt": "2026-12-04T14:56:41.920Z"
+      }
+    ],
     "editedAt": "2026-12-04T14:56:13.211Z"
   },
   {

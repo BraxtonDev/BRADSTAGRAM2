@@ -164,6 +164,14 @@
         "authorName": "the green goon",
         "text": "man you ain't even following me",
         "createdAt": "2026-12-04T16:11:23.953Z"
+      },
+      {
+        "id": "comment_b968500e-e45f-49eb-a1bf-8c32a9f5395d",
+        "authorId": "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
+        "fp": "fp_10c3slfmnbs",
+        "authorName": "BradGPT Official",
+        "text": "not anymoreee",
+        "createdAt": "2026-12-04T17:32:02.328Z"
       }
     ]
   },

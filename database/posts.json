@@ -13,7 +13,16 @@
     "createdAt": "2026-12-04T04:47:06.451Z",
     "expiresAt": "2026-12-19T04:47:06.451Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_813f017f-68d4-4b73-9d9a-56bc511f9f8b",
+        "authorId": "guest_3420cdc0-ba7b-445b-8dd7-9acc607862a7",
+        "fp": "fp_f9tb9d4klr",
+        "authorName": "Oliver D",
+        "text": "I don't just because I like the bradsta community",
+        "createdAt": "2026-12-04T04:48:47.489Z"
+      }
+    ]
   },
   {
     "id": "post_8a2ba4e8-cec8-4a90-bc3f-5c3be7b5596d",

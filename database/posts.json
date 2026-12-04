@@ -599,6 +599,14 @@
         "authorName": "ihateoliver",
         "text": "nu uh",
         "createdAt": "2026-12-04T15:58:16.855Z"
+      },
+      {
+        "id": "comment_bc6601bf-c733-42ef-8713-8c2db6a2c82a",
+        "authorId": "guest_4837f325-fb1b-44c2-8a35-6f36a94f63a4",
+        "fp": "fp_5uk96dkje",
+        "authorName": "theonewhogoon",
+        "text": "nu uh bro",
+        "createdAt": "2026-12-04T20:49:43.196Z"
       }
     ]
   },

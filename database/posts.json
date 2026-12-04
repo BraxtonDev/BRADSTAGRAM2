@@ -13,7 +13,16 @@
     "createdAt": "2026-12-04T04:31:15.742Z",
     "expiresAt": "2026-12-19T04:31:15.742Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_af27d40d-9fc0-49e3-b1e5-67df3efa1698",
+        "authorId": "guest_3420cdc0-ba7b-445b-8dd7-9acc607862a7",
+        "fp": "fp_f9tb9d4klr",
+        "authorName": "Oliver D",
+        "text": "also what is happening",
+        "createdAt": "2026-12-04T04:38:36.298Z"
+      }
+    ]
   },
   {
     "id": "post_aa1207c9-1303-4b23-b2a6-f936d451341f",

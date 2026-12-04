@@ -15,7 +15,16 @@
     "likes": [
       "guest_d7153ab8-c7a1-477e-9003-051a9acc8532"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_3662f3f7-ec5e-4f54-9a10-6d7e5d6c4f4d",
+        "authorId": "guest_ec70dbd0-3cef-49ea-94b4-f7660defa471",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "jdogsigma",
+        "text": "do you know quang",
+        "createdAt": "2026-12-04T21:45:56.819Z"
+      }
+    ]
   },
   {
     "id": "post_c9a2291a-360a-46b2-85b2-d05b51fd3a4e",

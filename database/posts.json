@@ -15,7 +15,16 @@
     "likes": [
       "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_9618955f-6e79-482b-937f-af451f1fcb2c",
+        "authorId": "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "Amelia69",
+        "text": "WHAT IS A BLOOM BALL",
+        "createdAt": "2026-12-04T02:02:56.213Z"
+      }
+    ]
   },
   {
     "id": "post_6f833c9d-c018-4936-a818-b83fa0b002b2",

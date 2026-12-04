@@ -793,7 +793,16 @@
     "likes": [
       "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_3d620033-ac7e-4c1b-8fca-9a2be63685b9",
+        "authorId": "guest_6eab792c-6f5b-43d7-b52e-a8bc36afd0f8",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "IHATEHENRY",
+        "text": "hii Oliver",
+        "createdAt": "2026-12-04T20:50:20.126Z"
+      }
+    ]
   },
   {
     "id": "post_2cdae2f4-a451-429a-92e0-bf0732c2f299",

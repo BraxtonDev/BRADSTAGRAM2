@@ -982,7 +982,16 @@
     "likes": [
       "guest_c189644e-8330-494a-8923-c7b1bdd5169a"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_ca3b44a3-6209-46e2-b691-3c99eebe5573",
+        "authorId": "guest_895a06f4-56cb-4e46-a6ec-d5e0d5db286b",
+        "fp": "fp_qv6i257mus",
+        "authorName": "mfshopoff",
+        "text": "august im ozzies friend from chior are u the august im thinking of",
+        "createdAt": "2026-12-04T16:12:10.706Z"
+      }
+    ]
   },
   {
     "id": "post_8e7dcacf-d976-4ac1-9120-f0e80d7a4aa6",

@@ -61,6 +61,14 @@
         "authorName": "ihateoliver",
         "text": "no",
         "createdAt": "2026-12-04T16:03:42.338Z"
+      },
+      {
+        "id": "comment_546c43e5-5d4b-4639-a43b-d020d13cfa4e",
+        "authorId": "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "ihateoliver",
+        "text": "actually yes",
+        "createdAt": "2026-12-04T16:03:51.392Z"
       }
     ]
   },

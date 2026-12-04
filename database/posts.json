@@ -1,22 +1,5 @@
 [
   {
-    "id": "post_fd107cb8-5cbb-4dbf-8a70-720db2c051ad",
-    "authorId": "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e",
-    "fp": "fp_2212ulay9fz",
-    "authorName": "Amelia69",
-    "caption": "keyskeyskeys #mommylife",
-    "imageUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/post_1796348017145_j1pbfvs.jpg",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-04T01:33:39.395Z",
-    "expiresAt": "2026-12-19T01:33:39.395Z",
-    "likes": [],
-    "comments": [],
-    "editedAt": "2026-12-04T01:33:51.086Z"
-  },
-  {
     "id": "post_6f833c9d-c018-4936-a818-b83fa0b002b2",
     "authorId": "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
     "fp": "fp_3yrat6bm45",

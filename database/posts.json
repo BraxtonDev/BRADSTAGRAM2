@@ -13,7 +13,16 @@
     "createdAt": "2026-12-04T03:27:47.624Z",
     "expiresAt": "2026-12-19T03:27:47.624Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_253a866c-ee4c-4984-af64-6806100f917c",
+        "authorId": "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
+        "fp": "fp_10c3slfmnbs",
+        "authorName": "BradGPT Official",
+        "text": "that was a hack done by OwenAI. we fixed it but it still might look like Owenstagram on your client",
+        "createdAt": "2026-12-04T03:31:28.178Z"
+      }
+    ]
   },
   {
     "id": "post_32ea0559-f3c6-494f-86d7-cef81f6248cf",

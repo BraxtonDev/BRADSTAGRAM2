@@ -156,7 +156,16 @@
     "createdAt": "2026-12-04T15:03:33.135Z",
     "expiresAt": "2026-12-19T15:03:33.135Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_548737fb-31ac-4535-8e77-a521898e5079",
+        "authorId": "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "ihateoliver",
+        "text": "nu uh",
+        "createdAt": "2026-12-04T15:58:16.855Z"
+      }
+    ]
   },
   {
     "id": "post_1baca1e1-fd58-4bb3-bc71-ba4de355fb26",

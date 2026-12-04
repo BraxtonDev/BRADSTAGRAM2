@@ -13,7 +13,16 @@
     "createdAt": "2026-12-04T15:32:07.965Z",
     "expiresAt": "2026-12-19T15:32:07.965Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_2bc7adb6-ff07-4c24-9852-c07392b93000",
+        "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
+        "fp": "fp_t4vq690tmp",
+        "authorName": "the green goon",
+        "text": "nooo wait I think he was following me I lost a follower ):",
+        "createdAt": "2026-12-04T15:33:14.144Z"
+      }
+    ]
   },
   {
     "id": "post_dcdd4620-c26c-45c5-9a38-bc2400eac87c",

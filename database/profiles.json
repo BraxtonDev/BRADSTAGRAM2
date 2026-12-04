@@ -25,7 +25,8 @@
       "guest_6eab792c-6f5b-43d7-b52e-a8bc36afd0f8"
     ],
     "frames": [],
-    "nameRev": 1796398103632
+    "nameRev": 1796398103632,
+    "bypass": true
   },
   "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4": {
     "name": "BradGPT Official",

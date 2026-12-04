@@ -12,7 +12,16 @@
       "guest_b284b8dd-e898-4e12-974e-7a836427f039",
       "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_96318732-e42d-47b2-8a02-1e26f38140b0",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "fp": "fp_qv6i257mus",
+        "authorName": "OwenAI",
+        "text": "RIP to me and Amelia tomorrow",
+        "createdAt": "2026-12-04T02:22:38.707Z"
+      }
+    ]
   },
   {
     "id": "post_1bde595e-ef4c-45b4-9e34-af36472428e0",

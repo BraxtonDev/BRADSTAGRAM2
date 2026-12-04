@@ -20,7 +20,7 @@
     "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
     "fp": "fp_t4vq690tmp",
     "authorName": "the green goon",
-    "caption": "I must get past Brad GPT",
+    "caption": "I must get past Brad GPT #followthegreengoon",
     "imageUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/post_1796398445670_q9pwqzp.jpg",
     "videoUrl": "",
     "fileUrl": "",
@@ -29,7 +29,8 @@
     "createdAt": "2026-12-04T15:34:07.594Z",
     "expiresAt": "2026-12-19T15:34:07.594Z",
     "likes": [],
-    "comments": []
+    "comments": [],
+    "editedAt": "2026-12-04T15:34:51.492Z"
   },
   {
     "id": "post_90302234-56ed-4ff7-a9b9-8a7fd4990152",

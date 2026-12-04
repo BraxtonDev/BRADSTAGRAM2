@@ -1,9 +1,9 @@
 {
   "codes": [
     {
-      "code": "SKZ8-7FFT",
+      "code": "KSKZ-BBGL",
       "color": "ruby",
-      "createdAt": "2026-11-30T17:50:54.390Z"
+      "createdAt": "2026-12-04T14:40:08.485Z"
     },
     {
       "code": "K4SY-5XFW",
@@ -103,6 +103,12 @@
   ],
   "used": [
     {
+      "code": "SKZ8-7FFT",
+      "color": "ruby",
+      "by": "guest_a4cc21b9-e4e0-4559-baa5-b0ebd503fdb2",
+      "at": "2026-12-04T14:40:08.485Z"
+    },
+    {
       "code": "VWML-YLU8",
       "color": "indigo",
       "by": "guest_46135b69-f6a9-42e3-b249-303724dadd99",
@@ -151,5 +157,5 @@
       "at": "2026-11-30T17:50:00.389Z"
     }
   ],
-  "updatedAt": "2026-12-04T10:19:03.086Z"
+  "updatedAt": "2026-12-04T14:40:08.485Z"
 }

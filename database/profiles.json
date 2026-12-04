@@ -640,27 +640,6 @@
     "fp": "fp_f9tb9d4klr",
     "bypass": true
   },
-  "guest_a4cc21b9-e4e0-4559-baa5-b0ebd503fdb2": {
-    "fp": "fp_2eh7w7mxbe9",
-    "following": [
-      "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
-      "guest_46135b69-f6a9-42e3-b249-303724dadd99",
-      "guest_6eab792c-6f5b-43d7-b52e-a8bc36afd0f8",
-      "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b"
-    ],
-    "frames": [
-      "ruby"
-    ],
-    "frame": "ruby",
-    "name": "ihateoliver",
-    "bio": ""
-  },
-  "guest_8605c1f0-2e9f-4dd0-97c6-d2ef413bee68": {
-    "name": "ㅤ",
-    "bio": "ㅤ",
-    "fp": "fp_ogeyzox04o",
-    "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1796394866839_cqm240o.jpg"
-  },
   "guest_2aa61795-a206-44b9-a96d-65c1a3df3c4d": {
     "name": "PrinceofGlobia",
     "bio": "I play Minecraft, and I am on my way to getting 1milly subs.",

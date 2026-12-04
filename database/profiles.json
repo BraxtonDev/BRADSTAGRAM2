@@ -681,6 +681,9 @@
     "name": "REAL tung tung",
     "bio": "",
     "fp": "fp_vr6vxwbtod",
-    "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1796396604780_ycfz4nx.jpg"
+    "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1796396604780_ycfz4nx.jpg",
+    "following": [
+      "guest_d7153ab8-c7a1-477e-9003-051a9acc8532"
+    ]
   }
 }

@@ -268,7 +268,16 @@
       "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
       "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_db37be8c-6c43-4fe4-b27b-0586486f13e9",
+        "authorId": "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "Amelia69",
+        "text": "Who's gonna match with me 👀",
+        "createdAt": "2026-12-04T02:40:10.365Z"
+      }
+    ]
   },
   {
     "id": "post_9a7f735d-2e30-4e4d-ade2-007231b4e23c",

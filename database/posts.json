@@ -41,22 +41,6 @@
     "comments": []
   },
   {
-    "id": "post_072ac3a7-ce21-4017-988d-61548da9ce6f",
-    "authorId": "guest_8605c1f0-2e9f-4dd0-97c6-d2ef413bee68",
-    "fp": "fp_ogeyzox04o",
-    "authorName": "ㅤ",
-    "caption": "tung tung tung utng utng utgn tung utng utng tung tungugng untguntgun gutng sahru",
-    "imageUrl": "",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-04T15:02:04.096Z",
-    "expiresAt": "2026-12-19T15:02:04.096Z",
-    "likes": [],
-    "comments": []
-  },
-  {
     "id": "post_1baca1e1-fd58-4bb3-bc71-ba4de355fb26",
     "authorId": "guest_5ad9c9db-c138-4684-bc2c-31b1c23c7c48",
     "fp": "fp_vr6vxwbtod",
@@ -123,14 +107,6 @@
         "authorName": "schaculac",
         "text": "elijah did you follow george",
         "createdAt": "2026-12-04T14:56:41.920Z"
-      },
-      {
-        "id": "comment_42d101a2-de60-4de3-90f4-905ce8c0ebb2",
-        "authorId": "guest_a4cc21b9-e4e0-4559-baa5-b0ebd503fdb2",
-        "fp": "fp_2eh7w7mxbe9",
-        "authorName": "ihateoliver",
-        "text": "Fuck yo. Isreal has committed genocide and war crimes to the people of Palestine for years now, and i wont fucking stand for little piss ants like you making light of the situation.",
-        "createdAt": "2026-12-04T15:00:39.809Z"
       }
     ],
     "editedAt": "2026-12-04T14:56:13.211Z"
@@ -163,63 +139,6 @@
     ]
   },
   {
-    "id": "post_f8691832-34dc-488f-bfc0-edecbd597010",
-    "authorId": "guest_a4cc21b9-e4e0-4559-baa5-b0ebd503fdb2",
-    "fp": "fp_2eh7w7mxbe9",
-    "authorName": "ihateoliver",
-    "caption": "how did bradly update the frame codes in the future?",
-    "imageUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/post_1796395623241_03rl2za.jpg",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-04T14:47:04.688Z",
-    "expiresAt": "2026-12-19T14:47:04.688Z",
-    "likes": [],
-    "comments": [
-      {
-        "id": "comment_bdb8f09e-bb99-4301-bbba-764b2eb913f6",
-        "authorId": "guest_2aa61795-a206-44b9-a96d-65c1a3df3c4d",
-        "fp": "fp_2212ulay9fz",
-        "authorName": "PrinceofGlobia",
-        "text": "I have no idea",
-        "createdAt": "2026-12-04T14:56:01.822Z"
-      }
-    ]
-  },
-  {
-    "id": "post_4a022684-76a0-40b9-af2e-74d159f01c5b",
-    "authorId": "guest_8605c1f0-2e9f-4dd0-97c6-d2ef413bee68",
-    "fp": "fp_ogeyzox04o",
-    "authorName": "ㅤ",
-    "caption": "follow me for a cooking",
-    "imageUrl": "",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-04T14:42:53.714Z",
-    "expiresAt": "2026-12-19T14:42:53.714Z",
-    "likes": [],
-    "comments": []
-  },
-  {
-    "id": "post_17c7faf6-04a9-43fa-b9eb-488164c17d53",
-    "authorId": "guest_a4cc21b9-e4e0-4559-baa5-b0ebd503fdb2",
-    "fp": "fp_2eh7w7mxbe9",
-    "authorName": "ihateoliver",
-    "caption": "grrrr im mad #banoliverdurphy",
-    "imageUrl": "",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-04T14:40:41.539Z",
-    "expiresAt": "2026-12-19T14:40:41.539Z",
-    "likes": [],
-    "comments": []
-  },
-  {
     "id": "post_5f536082-8261-4134-b473-5bff4d185f6f",
     "authorId": "guest_2aa61795-a206-44b9-a96d-65c1a3df3c4d",
     "fp": "fp_2212ulay9fz",
@@ -241,43 +160,9 @@
         "authorName": "PrinceofGlobia",
         "text": "It's French by the way.",
         "createdAt": "2026-12-04T14:37:53.398Z"
-      },
-      {
-        "id": "comment_70b3d1ba-ba53-406a-b27e-b038f2f1d392",
-        "authorId": "guest_8605c1f0-2e9f-4dd0-97c6-d2ef413bee68",
-        "fp": "fp_ogeyzox04o",
-        "authorName": "ㅤ",
-        "text": "poop",
-        "createdAt": "2026-12-04T14:38:59.101Z"
-      },
-      {
-        "id": "comment_124082be-3843-4c78-b5da-2ad031ce1e5a",
-        "authorId": "guest_a4cc21b9-e4e0-4559-baa5-b0ebd503fdb2",
-        "fp": "fp_2eh7w7mxbe9",
-        "authorName": "ihateoliver",
-        "text": "Fuck you. Isreal has committed genocide and war crimes to the people of Palestine for years now, and i wont fucking stand for little piss ants like you making light of the situation.",
-        "createdAt": "2026-12-04T15:01:37.392Z"
       }
     ],
     "editedAt": "2026-12-04T14:55:00.723Z"
-  },
-  {
-    "id": "post_0d9393b0-f029-4282-81b3-2f7fdbd269a2",
-    "authorId": "guest_8605c1f0-2e9f-4dd0-97c6-d2ef413bee68",
-    "fp": "fp_ogeyzox04o",
-    "authorName": "ㅤ",
-    "caption": "le ai slop",
-    "imageUrl": "",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-04T14:34:18.395Z",
-    "expiresAt": "2026-12-19T14:34:18.395Z",
-    "likes": [
-      "guest_8605c1f0-2e9f-4dd0-97c6-d2ef413bee68"
-    ],
-    "comments": []
   },
   {
     "id": "post_7fee4ed5-6aa7-4457-9f6f-89e8aa47dfc2",
@@ -882,14 +767,6 @@
         "authorName": "BradGPT Official",
         "text": "He must be so proud to live in the great nation of Israel 🇮🇱❤🥰 #banoliverdurfee #moses #bradgpt #littlebengoestobigben",
         "createdAt": "2026-12-04T01:32:50.556Z"
-      },
-      {
-        "id": "comment_0352acae-2132-4b3f-af1c-4f047891ae58",
-        "authorId": "guest_a4cc21b9-e4e0-4559-baa5-b0ebd503fdb2",
-        "fp": "fp_2eh7w7mxbe9",
-        "authorName": "ihateoliver",
-        "text": "Fuck you. Isreal has committed genocide and war crimes to the people of Palestine for years now, and i wont fucking stand for little piss ants like you making light of the situation.",
-        "createdAt": "2026-12-04T15:02:33.224Z"
       }
     ]
   },

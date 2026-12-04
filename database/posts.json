@@ -2246,7 +2246,16 @@
       "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295",
       "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_b6223f70-a796-4706-8f18-5d6f67c1bb80",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "fp": "fp_qv6i257mus",
+        "authorName": "OwenAI",
+        "text": "I hate squirrels recently they have been dropping nuts from the tree directly above my bedroom waking me up, however it is a pretty good alarm clock. however if they ever wake me up at 7:00 on a weekend and I can find a way to eradicate them from existence, I would.",
+        "createdAt": "2026-12-04T02:54:54.454Z"
+      }
+    ]
   },
   {
     "id": "post_9fb1013a-dc53-4728-aab1-88c825596d6e",

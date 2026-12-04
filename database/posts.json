@@ -273,7 +273,7 @@
     "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
     "fp": "fp_t4vq690tmp",
     "authorName": "the green goon",
-    "caption": "part 4",
+    "caption": "part 4 #followthegreengoon",
     "imageUrl": "",
     "videoUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/video_1796394351302_47citvh.webm",
     "fileUrl": "",
@@ -282,7 +282,8 @@
     "createdAt": "2026-12-04T14:25:57.023Z",
     "expiresAt": "2026-12-19T14:25:57.023Z",
     "likes": [],
-    "comments": []
+    "comments": [],
+    "editedAt": "2026-12-04T15:36:04.922Z"
   },
   {
     "id": "post_a4f807cd-603d-4b71-8931-f33ce371b139",

@@ -13,7 +13,16 @@
     "createdAt": "2026-12-04T20:07:04.290Z",
     "expiresAt": "2026-12-19T20:07:04.290Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_fa9c6ea8-6427-4e11-b4c4-3f738d9386cb",
+        "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
+        "fp": "fp_t4vq690tmp",
+        "authorName": "the green goon",
+        "text": "by that I mean like Brad flight sim and bradcraft",
+        "createdAt": "2026-12-04T20:07:24.402Z"
+      }
+    ]
   },
   {
     "id": "post_8150b16f-5d0d-4f2b-9f82-d610199cba4e",

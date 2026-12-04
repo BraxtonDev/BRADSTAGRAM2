@@ -64,6 +64,14 @@
         "authorName": "BradGPT Official",
         "text": "ONE follower unfollowed me btw",
         "createdAt": "2026-12-04T15:17:40.622Z"
+      },
+      {
+        "id": "comment_cd252bcd-e491-4e2d-936e-dccd5d67b2af",
+        "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
+        "fp": "fp_t4vq690tmp",
+        "authorName": "the green goon",
+        "text": "more to come",
+        "createdAt": "2026-12-04T15:27:39.880Z"
       }
     ]
   },

@@ -13,7 +13,16 @@
     "createdAt": "2026-12-04T16:07:22.786Z",
     "expiresAt": "2026-12-19T16:07:22.786Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_6971bcb7-7cc7-4ae6-9034-a9c7e700419d",
+        "authorId": "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "ihateoliver",
+        "text": "no #followthegreengoon",
+        "createdAt": "2026-12-04T16:08:08.188Z"
+      }
+    ]
   },
   {
     "id": "post_a16e7a09-0dae-4881-b222-780cb25ed529",

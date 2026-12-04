@@ -54,7 +54,16 @@
     "createdAt": "2026-12-04T20:05:40.028Z",
     "expiresAt": "2026-12-19T20:05:40.028Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_def963f9-b58b-4edc-93f4-db728582ce56",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "fp": "fp_qv6i257mus",
+        "authorName": "OwenAI",
+        "text": "SaveThe*********RepublicOf*******",
+        "createdAt": "2026-12-04T20:16:02.639Z"
+      }
+    ]
   },
   {
     "id": "post_1fd5845d-78b6-4322-a1dc-250fae4adf1d",

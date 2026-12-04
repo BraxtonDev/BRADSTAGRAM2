@@ -667,5 +667,11 @@
     "bio": "I play Minecraft, and I am on my way to getting 1milly subs.",
     "fp": "fp_2212ulay9fz",
     "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1796394897092_5b2f0xj.jpg"
+  },
+  "guest_5ad9c9db-c138-4684-bc2c-31b1c23c7c48": {
+    "fp": "fp_vr6vxwbtod",
+    "following": [
+      "guest_d7153ab8-c7a1-477e-9003-051a9acc8532"
+    ]
   }
 }

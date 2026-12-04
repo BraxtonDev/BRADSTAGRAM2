@@ -2444,7 +2444,7 @@
     "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
     "fp": "fp_t4vq690tmp",
     "authorName": "the green goon",
-    "caption": "bradely add a leaderboard for the most followed person",
+    "caption": "bradely add a leaderboard for the most followed person #followthegreengoon",
     "imageUrl": "",
     "videoUrl": "",
     "fileUrl": "",
@@ -2453,7 +2453,8 @@
     "createdAt": "2026-12-03T16:03:39.434Z",
     "expiresAt": "2026-12-18T16:03:39.434Z",
     "likes": [],
-    "comments": []
+    "comments": [],
+    "editedAt": "2026-12-04T15:37:52.632Z"
   },
   {
     "id": "post_ca344762-41d0-4ba8-be9b-71906b9203bc",

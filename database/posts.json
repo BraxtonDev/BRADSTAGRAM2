@@ -66,6 +66,14 @@
         "authorName": "BradGPT Official",
         "text": "that was a hack done by OwenAI. we fixed it but it still might look like Owenstagram on your client",
         "createdAt": "2026-12-04T03:31:28.178Z"
+      },
+      {
+        "id": "comment_071548ce-b733-4e6f-b26b-01c47e7b183f",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "fp": "fp_qv6i257mus",
+        "authorName": "OwenAI",
+        "text": "we see it as more of a...correction",
+        "createdAt": "2026-12-04T03:34:23.754Z"
       }
     ]
   },

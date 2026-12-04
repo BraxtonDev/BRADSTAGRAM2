@@ -45,6 +45,14 @@
         "authorName": "asian",
         "text": "yes bro follow me dude",
         "createdAt": "2026-12-04T23:19:36.891Z"
+      },
+      {
+        "id": "comment_3dd0081a-f3d1-42eb-8255-062a98cbda67",
+        "authorId": "guest_46135b69-f6a9-42e3-b249-303724dadd99",
+        "fp": "fp_110xch3qo1y",
+        "authorName": "olivergptsucks",
+        "text": "join olivecord",
+        "createdAt": "2026-12-04T23:22:07.817Z"
       }
     ]
   },

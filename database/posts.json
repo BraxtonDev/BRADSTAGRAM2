@@ -70,7 +70,16 @@
     "likes": [
       "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e"
     ],
-    "comments": [],
+    "comments": [
+      {
+        "id": "comment_910bd2cf-92eb-4dec-b727-34cb03809943",
+        "authorId": "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "the devil😈",
+        "text": "I have no words 😐",
+        "createdAt": "2026-12-04T20:35:24.314Z"
+      }
+    ],
     "editedAt": "2026-12-04T20:22:30.279Z"
   },
   {

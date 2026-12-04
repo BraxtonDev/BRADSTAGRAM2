@@ -3410,6 +3410,14 @@
         "authorName": "One peice Ohio verity",
         "text": "Yeah, ts so corny",
         "createdAt": "2026-12-03T13:31:00.472Z"
+      },
+      {
+        "id": "comment_12f0b691-0f26-4991-ac58-501c4c703365",
+        "authorId": "guest_6eab792c-6f5b-43d7-b52e-a8bc36afd0f8",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "IHATEHENRY",
+        "text": "why are we taking videos of me",
+        "createdAt": "2026-12-04T20:51:13.172Z"
       }
     ]
   },

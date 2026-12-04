@@ -207,6 +207,14 @@
         "authorName": "the green goon",
         "text": "yeah Elijah follow me",
         "createdAt": "2026-12-04T15:27:54.965Z"
+      },
+      {
+        "id": "comment_6c4baa8b-ded3-4d48-b153-9507b2c28857",
+        "authorId": "guest_2aa61795-a206-44b9-a96d-65c1a3df3c4d",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "PrinceofGlobia",
+        "text": "only if you follow me",
+        "createdAt": "2026-12-04T15:54:00.721Z"
       }
     ],
     "editedAt": "2026-12-04T14:56:13.211Z"

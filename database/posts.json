@@ -105,6 +105,14 @@
         "authorName": "ihateoliver",
         "text": "LETS GOOOOOOOOOOOO",
         "createdAt": "2026-12-04T15:57:40.489Z"
+      },
+      {
+        "id": "comment_e30bdfcf-4ce4-4ae0-b702-8bcede8fb933",
+        "authorId": "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "ihateoliver",
+        "text": "#wedidit",
+        "createdAt": "2026-12-04T15:57:50.442Z"
       }
     ]
   },

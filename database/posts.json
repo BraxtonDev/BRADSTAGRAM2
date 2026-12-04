@@ -13,7 +13,16 @@
     "createdAt": "2026-12-04T04:10:27.450Z",
     "expiresAt": "2026-12-19T04:10:27.450Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_4ce69255-0938-4d72-bb17-730168d3afb3",
+        "authorId": "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "BradGPT Official",
+        "text": "THE UPDATED VERSION HAS BEEN RELEASED, IT IS BRADSTAGRAMV3 as well but it has the updated key",
+        "createdAt": "2026-12-04T04:12:17.741Z"
+      }
+    ]
   },
   {
     "id": "post_8467f384-92fb-486b-9d10-eef21543eb09",

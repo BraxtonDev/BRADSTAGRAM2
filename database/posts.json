@@ -1,21 +1,5 @@
 [
   {
-    "id": "post_90b6ab88-8eb1-433a-89cb-871073b927a0",
-    "authorId": "guest_b284b8dd-e898-4e12-974e-7a836427f039",
-    "fp": "fp_ifu13bcxsg",
-    "authorName": "uncle ekber (NICHE)",
-    "caption": "hehe",
-    "imageUrl": "",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-05T17:51:14.773Z",
-    "expiresAt": "2026-12-20T17:51:14.773Z",
-    "likes": [],
-    "comments": []
-  },
-  {
     "id": "post_a5896ff4-1d32-4582-b51a-4ac7107d4744",
     "authorId": "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
     "fp": "fp_1yblpx1g7mi",

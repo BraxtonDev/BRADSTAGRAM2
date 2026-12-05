@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Bradstagram">
+  <rect width="512" height="512" rx="116" fill="#e11d48"/>
+  <g transform="translate(6 -14)">
+    <path fill="#ffffff" fill-rule="evenodd" d="M174 96 H262 A78 78 0 0 1 262 252 H270 A82 82 0 0 1 270 416 H236 Q200 436 148 472 Q150 442 150 416 V120 A24 24 0 0 1 174 96 Z M204 150 H248.5 A37.5 37.5 0 0 1 248.5 225 H204 Z M204 279 H256.5 A41.5 41.5 0 0 1 256.5 362 H204 Z"/>
+  </g>
+</svg>

@@ -15,7 +15,16 @@
     "likes": [
       "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_253d9fe2-7c10-4a43-b88e-f20d994de166",
+        "authorId": "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "Amelia69",
+        "text": "okay #keepoliverdurphrybanned",
+        "createdAt": "2026-12-05T20:03:22.943Z"
+      }
+    ]
   },
   {
     "id": "post_a5896ff4-1d32-4582-b51a-4ac7107d4744",

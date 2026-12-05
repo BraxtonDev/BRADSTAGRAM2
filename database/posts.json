@@ -15,7 +15,16 @@
     "likes": [
       "guest_b284b8dd-e898-4e12-974e-7a836427f039"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_5ed434ad-b2d4-4e18-83e0-da00a31c4458",
+        "authorId": "guest_b284b8dd-e898-4e12-974e-7a836427f039",
+        "fp": "fp_ifu13bcxsg",
+        "authorName": "uncle ekber (NICHE)",
+        "text": "cool",
+        "createdAt": "2026-12-05T16:38:45.209Z"
+      }
+    ]
   },
   {
     "id": "post_37dd1a6b-2300-45dd-91ad-04fd65eb911f",

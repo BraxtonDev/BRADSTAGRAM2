@@ -13,7 +13,16 @@
     "createdAt": "2026-12-05T04:47:45.098Z",
     "expiresAt": "2026-12-20T04:47:45.098Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_994498a2-b1aa-4707-95d7-68032f56abd8",
+        "authorId": "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "BradGPT Official",
+        "text": "new BRADGPT update",
+        "createdAt": "2026-12-05T04:47:53.367Z"
+      }
+    ]
   },
   {
     "id": "post_6996e781-a32d-4e70-ada6-012ec2167fc4",

@@ -163,6 +163,14 @@
         "authorName": "OwenAI",
         "text": "rip",
         "createdAt": "2026-12-05T16:05:51.652Z"
+      },
+      {
+        "id": "comment_d29377ad-59ad-464d-8229-66b2b29dcf1d",
+        "authorId": "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "BradGPT Official",
+        "text": "dang",
+        "createdAt": "2026-12-05T17:15:14.615Z"
       }
     ]
   },

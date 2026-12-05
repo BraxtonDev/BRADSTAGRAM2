@@ -15,7 +15,16 @@
     "likes": [
       "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_d7979d84-390b-4a1f-8abb-3128a4e4bd1c",
+        "authorId": "guest_46135b69-f6a9-42e3-b249-303724dadd99",
+        "fp": "fp_110xch3qo1y",
+        "authorName": "olivergptsucks",
+        "text": "we yes we",
+        "createdAt": "2026-12-05T04:09:38.248Z"
+      }
+    ]
   },
   {
     "id": "post_03576c0c-ff53-4059-b989-642cece7d905",

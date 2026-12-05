@@ -16,7 +16,16 @@
       "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
       "guest_b284b8dd-e898-4e12-974e-7a836427f039"
     ],
-    "comments": [],
+    "comments": [
+      {
+        "id": "comment_52bfb770-847b-432a-99ca-e2d1d8d2e11c",
+        "authorId": "guest_46135b69-f6a9-42e3-b249-303724dadd99",
+        "fp": "fp_110xch3qo1y",
+        "authorName": "olivergptsucks",
+        "text": "yeah",
+        "createdAt": "2026-12-05T18:38:12.334Z"
+      }
+    ],
     "editedAt": "2026-12-05T17:18:50.245Z"
   },
   {

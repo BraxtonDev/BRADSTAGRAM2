@@ -15,7 +15,16 @@
     "likes": [
       "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_4fc83585-88f0-41df-ba14-25e51d2230f3",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "fp": "fp_qv6i257mus",
+        "authorName": "OwenAI",
+        "text": "I agree, that is the only benefit of olivecord",
+        "createdAt": "2026-12-05T03:40:57.091Z"
+      }
+    ]
   },
   {
     "id": "post_7f462279-d608-417f-8850-962c8684a6ca",

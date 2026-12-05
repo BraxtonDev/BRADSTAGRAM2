@@ -6,9 +6,10 @@
     "bypass": true,
     "frames": [
       "gold",
-      "fall"
+      "fall",
+      "elite"
     ],
-    "frame": "fall",
+    "frame": "elite",
     "fp": "fp_ifu13bcxsg",
     "following": [
       "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",

@@ -5,9 +5,10 @@
     "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1795128005667_gf20du0.jpg",
     "bypass": true,
     "frames": [
-      "gold"
+      "gold",
+      "fall"
     ],
-    "frame": "gold",
+    "frame": "fall",
     "fp": "fp_ifu13bcxsg",
     "following": [
       "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",

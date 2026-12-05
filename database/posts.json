@@ -102,7 +102,16 @@
     "likes": [
       "guest_b284b8dd-e898-4e12-974e-7a836427f039"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_f60aeb0f-a0a7-4c44-9eb4-cd062c5abcfc",
+        "authorId": "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "BradGPT Official",
+        "text": "https://drive.google.com/file/d/1dcNs30L2xaMDl52iGckC1j4JSzwx_T54/view?usp=sharing",
+        "createdAt": "2026-12-05T17:15:05.677Z"
+      }
+    ]
   },
   {
     "id": "post_87b93c7d-f14a-45a1-b237-e6a4abc25023",

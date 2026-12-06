@@ -13,7 +13,16 @@
     "createdAt": "2026-12-06T17:05:52.799Z",
     "expiresAt": "2026-12-21T17:05:52.799Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_f9f6fb85-2bd7-485f-a9e5-83968ed8bb65",
+        "authorId": "guest_46135b69-f6a9-42e3-b249-303724dadd99",
+        "fp": "fp_110xch3qo1y",
+        "authorName": "olivergptsucks",
+        "text": "tuff",
+        "createdAt": "2026-12-06T20:09:23.495Z"
+      }
+    ]
   },
   {
     "id": "post_7026cb44-4e20-45bc-b3cb-f693901ce116",

@@ -304,7 +304,16 @@
     "createdAt": "2026-12-05T02:04:15.189Z",
     "expiresAt": "2026-12-20T02:04:15.189Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_d1e49b5d-d70a-4613-918a-b19f01779b4d",
+        "authorId": "guest_4837f325-fb1b-44c2-8a35-6f36a94f63a4",
+        "fp": "fp_t4vq690tmp",
+        "authorName": "theonewhogoon",
+        "text": "bruh wtf",
+        "createdAt": "2026-12-06T13:24:17.932Z"
+      }
+    ]
   },
   {
     "id": "post_25203159-70dc-4dad-8980-bd708613d233",

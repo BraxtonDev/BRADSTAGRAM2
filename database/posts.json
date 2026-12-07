@@ -15,7 +15,16 @@
     "likes": [
       "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_aab8836d-62f6-4c3b-b56c-e245ee32aa17",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "fp": "fp_qv6i257mus",
+        "authorName": "OwenAI",
+        "text": "🙏🦅",
+        "createdAt": "2026-12-07T19:31:45.772Z"
+      }
+    ]
   },
   {
     "id": "post_cfcc406a-8d1f-48d9-8a1b-63a2e67b0e17",

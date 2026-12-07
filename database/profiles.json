@@ -647,7 +647,10 @@
   "guest_ce028055-3f30-4fff-b890-26af1c24ddfe": {
     "name": "nupidsigger",
     "bio": "I'm lwk just a chill guy",
-    "fp": "fp_3yrat6bm45"
+    "fp": "fp_3yrat6bm45",
+    "following": [
+      "guest_cfbff3a0-45ab-4cea-84db-62e7b2e7e407"
+    ]
   },
   "guest_cfbff3a0-45ab-4cea-84db-62e7b2e7e407": {
     "name": "Undergroundragebaiter2.0",

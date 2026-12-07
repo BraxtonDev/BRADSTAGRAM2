@@ -4,7 +4,7 @@
     "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
     "fp": "fp_t4vq690tmp",
     "authorName": "the green goon",
-    "caption": "I am the 1# brad bird player",
+    "caption": "I am the 1# flappy brad",
     "imageUrl": "",
     "videoUrl": "",
     "fileUrl": "",
@@ -13,7 +13,8 @@
     "createdAt": "2026-12-07T20:22:03.163Z",
     "expiresAt": "2026-12-22T20:22:03.163Z",
     "likes": [],
-    "comments": []
+    "comments": [],
+    "editedAt": "2026-12-07T20:22:14.966Z"
   },
   {
     "id": "post_a6e817ba-76dc-4a38-b08b-c4a587cd62bf",

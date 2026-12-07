@@ -506,31 +506,6 @@
     ]
   },
   {
-    "id": "post_43fe9b08-783c-4171-adc3-f7d7bf5b2b97",
-    "authorId": "guest_f9e51889-0680-42d9-89d4-729bf6d88245",
-    "fp": "fp_3yrat6bm45",
-    "authorName": "undergroundragebaiter",
-    "caption": "",
-    "imageUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/post_1796655486376_pljvmoh.jpg",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-07T14:58:07.734Z",
-    "expiresAt": "2026-12-22T14:58:07.734Z",
-    "likes": [],
-    "comments": [
-      {
-        "id": "comment_67bfae54-cde9-4d12-93fd-7a7ebbd785ea",
-        "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
-        "fp": "fp_t4vq690tmp",
-        "authorName": "the green goon",
-        "text": "follow me",
-        "createdAt": "2026-12-07T15:17:28.921Z"
-      }
-    ]
-  },
-  {
     "id": "post_27214f04-ae55-4cf8-a0ee-729dd7ca067d",
     "authorId": "guest_cfbff3a0-45ab-4cea-84db-62e7b2e7e407",
     "fp": "fp_3yrat6bm45",

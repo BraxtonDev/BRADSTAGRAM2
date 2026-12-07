@@ -567,7 +567,8 @@
   "guest_155e4863-1117-4c09-a5a3-ce12f0daf21a": {
     "fp": "fp_13p7jc8ngij",
     "following": [
-      "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295"
+      "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295",
+      "guest_d7153ab8-c7a1-477e-9003-051a9acc8532"
     ],
     "name": "chrly",
     "bio": ""

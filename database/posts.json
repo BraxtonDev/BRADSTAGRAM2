@@ -15,7 +15,16 @@
     "likes": [
       "guest_d7153ab8-c7a1-477e-9003-051a9acc8532"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_1921e5f1-77b2-40d0-8890-c86e417a3dbd",
+        "authorId": "guest_cfbff3a0-45ab-4cea-84db-62e7b2e7e407",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Undergroundragebaiter2.0",
+        "text": "what's the password",
+        "createdAt": "2026-12-07T15:44:39.377Z"
+      }
+    ]
   },
   {
     "id": "post_c209137f-5b85-4fce-98cf-78e89357b66b",

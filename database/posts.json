@@ -13,7 +13,16 @@
     "createdAt": "2026-12-07T14:44:01.716Z",
     "expiresAt": "2026-12-22T14:44:01.716Z",
     "likes": [],
-    "comments": [],
+    "comments": [
+      {
+        "id": "comment_45704b64-65ed-44d8-bba3-7ed80c4755f8",
+        "authorId": "guest_ce028055-3f30-4fff-b890-26af1c24ddfe",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "nupidsigger",
+        "text": "This changed my life#cameronforever",
+        "createdAt": "2026-12-07T14:46:23.796Z"
+      }
+    ],
     "editedAt": "2026-12-07T14:44:24.603Z"
   },
   {

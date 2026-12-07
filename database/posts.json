@@ -1,21 +1,5 @@
 [
   {
-    "id": "post_b48c12e5-b2e9-4b6c-a853-62ee50910f37",
-    "authorId": "guest_cfbff3a0-45ab-4cea-84db-62e7b2e7e407",
-    "fp": "fp_3yrat6bm45",
-    "authorName": "Undergroundragebaiter2.0",
-    "caption": "",
-    "imageUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/post_1796655253642_flysv9y.jpg",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-07T14:54:15.151Z",
-    "expiresAt": "2026-12-22T14:54:15.151Z",
-    "likes": [],
-    "comments": []
-  },
-  {
     "id": "post_27214f04-ae55-4cf8-a0ee-729dd7ca067d",
     "authorId": "guest_cfbff3a0-45ab-4cea-84db-62e7b2e7e407",
     "fp": "fp_3yrat6bm45",

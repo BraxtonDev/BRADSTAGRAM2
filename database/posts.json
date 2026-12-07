@@ -31,7 +31,16 @@
     "createdAt": "2026-12-07T18:36:14.334Z",
     "expiresAt": "2026-12-22T18:36:14.334Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_3ecd2610-99dc-46b2-8b28-cb39878ca855",
+        "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
+        "fp": "fp_t4vq690tmp",
+        "authorName": "the green goon",
+        "text": "follow me boii",
+        "createdAt": "2026-12-07T19:24:17.098Z"
+      }
+    ]
   },
   {
     "id": "post_6fb387e0-cccf-4074-be5b-34235285467d",

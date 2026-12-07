@@ -78,7 +78,16 @@
     "createdAt": "2026-12-07T14:23:42.485Z",
     "expiresAt": "2026-12-22T14:23:42.485Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_37b9c263-d10f-4531-8fde-1b566be9b179",
+        "authorId": "guest_f9e51889-0680-42d9-89d4-729bf6d88245",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "undergroundragebaiter",
+        "text": "change the name gng",
+        "createdAt": "2026-12-07T14:33:05.882Z"
+      }
+    ]
   },
   {
     "id": "post_9708adb8-8e39-4c04-9d1d-a136eec9bc75",

@@ -108,7 +108,16 @@
     "createdAt": "2026-12-07T14:32:45.230Z",
     "expiresAt": "2026-12-22T14:32:45.230Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_b1782b0b-df11-4c4a-9731-02a5d2077474",
+        "authorId": "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "VerikirkenuienlyChad",
+        "text": "who is twuh",
+        "createdAt": "2026-12-07T15:08:25.744Z"
+      }
+    ]
   },
   {
     "id": "post_10a6fd90-ddfb-418d-8db2-5585d84ef2d0",

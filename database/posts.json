@@ -123,7 +123,16 @@
     "createdAt": "2026-12-07T20:19:40.389Z",
     "expiresAt": "2026-12-22T20:19:40.389Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_dc231fae-e503-4ff6-b0ec-2b49e56b1737",
+        "authorId": "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Crincle_Waffle2",
+        "text": "wtf is this",
+        "createdAt": "2026-12-07T23:26:20.439Z"
+      }
+    ]
   },
   {
     "id": "post_4e508d75-42ae-40cb-ba58-ee5df22ab6f0",

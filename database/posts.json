@@ -15,7 +15,16 @@
     "likes": [
       "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_72c84fd1-e8b9-41b0-a723-df6534f67281",
+        "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
+        "fp": "fp_t4vq690tmp",
+        "authorName": "the green goon",
+        "text": "ts is so buns",
+        "createdAt": "2026-12-07T19:24:51.916Z"
+      }
+    ]
   },
   {
     "id": "post_9b9a57a2-bbc1-4d10-8b73-8ad95afb96c2",

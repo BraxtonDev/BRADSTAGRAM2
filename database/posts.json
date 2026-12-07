@@ -32,58 +32,6 @@
     "comments": []
   },
   {
-    "id": "post_79cc5fcc-bd43-4e23-9bd0-40102daf3cb3",
-    "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
-    "fp": "fp_t4vq690tmp",
-    "authorName": "the green goon",
-    "caption": "",
-    "imageUrl": "",
-    "videoUrl": "",
-    "fileUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/file_1796658184042_835u85y.zip",
-    "fileName": "The bradley files.zip",
-    "fileSize": 1783490,
-    "createdAt": "2026-12-07T15:43:08.666Z",
-    "expiresAt": "2026-12-22T15:43:08.666Z",
-    "likes": [
-      "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
-      "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e"
-    ],
-    "comments": [
-      {
-        "id": "comment_1921e5f1-77b2-40d0-8890-c86e417a3dbd",
-        "authorId": "guest_cfbff3a0-45ab-4cea-84db-62e7b2e7e407",
-        "fp": "fp_3yrat6bm45",
-        "authorName": "Undergroundragebaiter2.0",
-        "text": "what's the password",
-        "createdAt": "2026-12-07T15:44:39.377Z"
-      },
-      {
-        "id": "comment_d53e2af0-4b59-425f-9148-c6affc02b63c",
-        "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
-        "fp": "fp_t4vq690tmp",
-        "authorName": "the green goon",
-        "text": "i dunno",
-        "createdAt": "2026-12-07T15:53:08.614Z"
-      },
-      {
-        "id": "comment_f8d7f1f5-d029-4fdc-ba55-38c72e77f4b8",
-        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
-        "fp": "fp_qv6i257mus",
-        "authorName": "OwenAI",
-        "text": "SaveTheCom******RepublicOfB******",
-        "createdAt": "2026-12-07T16:01:56.352Z"
-      },
-      {
-        "id": "comment_774326bf-692c-4933-941d-99208f6a443c",
-        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
-        "fp": "fp_qv6i257mus",
-        "authorName": "OwenAI",
-        "text": "btw I am the original maker of this file so I am DMCA taking down this",
-        "createdAt": "2026-12-07T16:06:38.995Z"
-      }
-    ]
-  },
-  {
     "id": "post_c209137f-5b85-4fce-98cf-78e89357b66b",
     "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
     "fp": "fp_t4vq690tmp",

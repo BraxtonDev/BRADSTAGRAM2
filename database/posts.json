@@ -29,7 +29,16 @@
     "createdAt": "2026-12-07T23:06:17.105Z",
     "expiresAt": "2026-12-22T23:06:17.105Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_707817ea-aad8-4ea0-a16d-7a8cb6dc2188",
+        "authorId": "guest_76c57471-59b0-4812-a14f-8698ff356525",
+        "fp": "fp_qv6i257mus",
+        "authorName": "Sonicgoon64",
+        "text": "what the hell is this also stand",
+        "createdAt": "2026-12-07T23:17:25.442Z"
+      }
+    ]
   },
   {
     "id": "post_5805ea61-71b7-4ec2-a677-a2929905b1f1",

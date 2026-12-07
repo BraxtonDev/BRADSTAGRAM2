@@ -15,7 +15,16 @@
     "likes": [
       "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_711efb87-bdc3-405e-b034-3c92631ecd92",
+        "authorId": "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "Amelia69",
+        "text": "W!",
+        "createdAt": "2026-12-07T16:42:25.837Z"
+      }
+    ]
   },
   {
     "id": "post_baf0329d-4784-4979-9c3d-d097fd3d1133",

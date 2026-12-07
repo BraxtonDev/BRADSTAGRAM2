@@ -147,7 +147,16 @@
     "likes": [
       "guest_d7153ab8-c7a1-477e-9003-051a9acc8532"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_dbdee03c-2aa5-468e-942c-d0e40b77fde5",
+        "authorId": "guest_f9e51889-0680-42d9-89d4-729bf6d88245",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "undergroundragebaiter",
+        "text": "your slop",
+        "createdAt": "2026-12-07T16:55:38.311Z"
+      }
+    ]
   },
   {
     "id": "post_43fe9b08-783c-4171-adc3-f7d7bf5b2b97",

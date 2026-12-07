@@ -628,7 +628,10 @@
     "name": "The_one_who_goons",
     "bio": "",
     "fp": "fp_t4vq690tmp",
-    "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1796417324084_o9n1qkt.jpg"
+    "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1796417324084_o9n1qkt.jpg",
+    "following": [
+      "guest_d7153ab8-c7a1-477e-9003-051a9acc8532"
+    ]
   },
   "guest_ec70dbd0-3cef-49ea-94b4-f7660defa471": {
     "name": "jdogsigma",

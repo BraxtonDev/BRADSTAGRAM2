@@ -420,7 +420,16 @@
       "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
       "guest_76c57471-59b0-4812-a14f-8698ff356525"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_4a7e54a3-f870-41f1-95fc-a009844ff380",
+        "authorId": "guest_76c57471-59b0-4812-a14f-8698ff356525",
+        "fp": "fp_qv6i257mus",
+        "authorName": "Sonicgoon64",
+        "text": "I'm so beautiful",
+        "createdAt": "2026-12-07T22:47:19.498Z"
+      }
+    ]
   },
   {
     "id": "post_19618522-0b3e-4c23-b2d1-7ee76c5dec8f",

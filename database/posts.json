@@ -15,7 +15,16 @@
     "likes": [
       "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_b1a96864-80aa-47ab-886b-e7dd3479f180",
+        "authorId": "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Crincle_Waffle2",
+        "text": "Not done yet. More updates on this drawing coming soon.",
+        "createdAt": "2026-12-07T22:56:53.738Z"
+      }
+    ]
   },
   {
     "id": "post_33d75261-b07a-48f9-8af9-ac93ebf23785",

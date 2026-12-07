@@ -29,7 +29,16 @@
     "createdAt": "2026-12-07T16:08:54.325Z",
     "expiresAt": "2026-12-22T16:08:54.325Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_54cfaaac-bf40-462a-8201-880430019fe5",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "fp": "fp_qv6i257mus",
+        "authorName": "OwenAI",
+        "text": "nvm I figured out how to delete it by...other means...",
+        "createdAt": "2026-12-07T16:32:21.671Z"
+      }
+    ]
   },
   {
     "id": "post_c209137f-5b85-4fce-98cf-78e89357b66b",

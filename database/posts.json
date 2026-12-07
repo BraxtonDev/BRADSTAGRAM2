@@ -31,6 +31,14 @@
         "authorName": "the green goon",
         "text": "i dunno",
         "createdAt": "2026-12-07T15:53:08.614Z"
+      },
+      {
+        "id": "comment_f8d7f1f5-d029-4fdc-ba55-38c72e77f4b8",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "fp": "fp_qv6i257mus",
+        "authorName": "OwenAI",
+        "text": "SaveTheCom******RepublicOfB******",
+        "createdAt": "2026-12-07T16:01:56.352Z"
       }
     ]
   },

@@ -13,7 +13,16 @@
     "createdAt": "2026-12-07T19:25:18.616Z",
     "expiresAt": "2026-12-22T19:25:18.616Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_d780d0b3-effd-4601-b258-d7f1079c7e65",
+        "authorId": "guest_ce028055-3f30-4fff-b890-26af1c24ddfe",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Tacomuncher_56",
+        "text": "ban oliver",
+        "createdAt": "2026-12-07T19:26:09.248Z"
+      }
+    ]
   },
   {
     "id": "post_aa0a17f1-9fb2-4ef9-836f-8d43631908e6",

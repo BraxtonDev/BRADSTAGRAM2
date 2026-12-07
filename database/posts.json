@@ -16,7 +16,16 @@
       "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
       "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_c22efb66-74e9-47c2-9aab-eb94dc424707",
+        "authorId": "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "BradGPT Official",
+        "text": "haha 😂 so funny ❤🇮🇱😈🚨🔥",
+        "createdAt": "2026-12-07T18:01:34.543Z"
+      }
+    ]
   },
   {
     "id": "post_f897e6f5-e495-4923-86c5-e6d7d137c728",

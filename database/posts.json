@@ -62,6 +62,14 @@
         "authorName": "olivergptsucks",
         "text": "tuff",
         "createdAt": "2026-12-06T20:09:23.495Z"
+      },
+      {
+        "id": "comment_b5804dd8-63d8-4369-9ec4-8c656a6feb0e",
+        "authorId": "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "BradGPT Official",
+        "text": "coo;",
+        "createdAt": "2026-12-07T01:31:04.479Z"
       }
     ]
   },

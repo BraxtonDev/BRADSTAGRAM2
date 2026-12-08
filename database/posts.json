@@ -108,7 +108,16 @@
     "createdAt": "2026-12-08T18:40:15.059Z",
     "expiresAt": "2026-12-23T18:40:15.059Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_6e835a0a-7779-4dd6-900b-703e570a8cf2",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "fp": "fp_qv6i257mus",
+        "authorName": "OwenAI",
+        "text": "guys this is outdated. he sent them 🎉",
+        "createdAt": "2026-12-08T19:26:12.893Z"
+      }
+    ]
   },
   {
     "id": "post_7dba8148-7cf7-4bea-b629-c0012b7d254d",

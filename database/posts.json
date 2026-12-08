@@ -13,7 +13,16 @@
     "createdAt": "2026-12-08T16:05:14.260Z",
     "expiresAt": "2026-12-23T16:05:14.260Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_5071d395-5428-4155-94ee-8b9bad629424",
+        "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
+        "fp": "fp_t4vq690tmp",
+        "authorName": "the green goon",
+        "text": "I should get it cuz im #1 on bradstagram",
+        "createdAt": "2026-12-08T16:05:27.014Z"
+      }
+    ]
   },
   {
     "id": "post_8fc95344-e605-45ba-965f-22a2f96b3daf",

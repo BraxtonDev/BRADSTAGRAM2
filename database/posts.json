@@ -714,6 +714,14 @@
         "authorName": "the green goon",
         "text": "follow me boii",
         "createdAt": "2026-12-07T19:24:17.098Z"
+      },
+      {
+        "id": "comment_ca14e8c6-ea83-419c-8929-8c97d917128c",
+        "authorId": "guest_2aa61795-a206-44b9-a96d-65c1a3df3c4d",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "PrinceofGlobia",
+        "text": "um... it isn't just to let you know",
+        "createdAt": "2026-12-08T15:43:34.802Z"
       }
     ]
   },

@@ -29,7 +29,16 @@
     "createdAt": "2026-12-08T10:40:47.251Z",
     "expiresAt": "2026-12-23T10:40:47.251Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_3c0bcf58-f5e3-423d-b5e2-95639c2e0d1c",
+        "authorId": "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "OfficialEvilLucas",
+        "text": "no one cares",
+        "createdAt": "2026-12-08T14:20:48.802Z"
+      }
+    ]
   },
   {
     "id": "post_8325c7f2-f907-4859-a92d-8df2a0fbe394",

@@ -72,7 +72,16 @@
     "createdAt": "2026-12-08T18:42:44.104Z",
     "expiresAt": "2026-12-23T18:42:44.104Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_9555fc73-d577-45ad-aacd-32eb5dd68770",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "fp": "fp_qv6i257mus",
+        "authorName": "OwenAI",
+        "text": "what are you talking about I am literally a composer, I use logic pro, b08 was just a goofy thing",
+        "createdAt": "2026-12-08T19:25:46.786Z"
+      }
+    ]
   },
   {
     "id": "post_932c786e-56a2-4fb4-b1f1-b10751c69415",

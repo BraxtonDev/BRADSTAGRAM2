@@ -994,6 +994,14 @@
         "authorName": "Crincle_Waffle2",
         "text": "wtf is this",
         "createdAt": "2026-12-07T23:26:20.439Z"
+      },
+      {
+        "id": "comment_c48d50aa-0a24-4b24-9923-cc4fef3200db",
+        "authorId": "guest_7dd206f2-c394-422c-ad99-eb4a782e9e77",
+        "fp": "fp_1pqol5bj4vx",
+        "authorName": "Guest",
+        "text": "hell no Colgate",
+        "createdAt": "2026-12-08T10:34:20.958Z"
       }
     ]
   },

@@ -47,7 +47,16 @@
     "likes": [
       "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_c7b6f5f5-0817-4db1-9f3f-2574db6a5beb",
+        "authorId": "guest_ce028055-3f30-4fff-b890-26af1c24ddfe",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Tacomuncher_56",
+        "text": "gng✌🥀🥀",
+        "createdAt": "2026-12-08T16:04:57.213Z"
+      }
+    ]
   },
   {
     "id": "post_2685449e-1a38-410c-a660-cfb1879784a9",

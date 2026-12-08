@@ -31,7 +31,16 @@
     "likes": [
       "guest_d7153ab8-c7a1-477e-9003-051a9acc8532"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_279fa671-28fd-49b4-b05b-4c26a1a10de7",
+        "authorId": "guest_08ef7d4a-9831-4d10-81b4-6a9a06379750",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "DivineEmpireofFredrick",
+        "text": "The green goon has the same followers as Bradgpt official right now",
+        "createdAt": "2026-12-08T15:52:41.412Z"
+      }
+    ]
   },
   {
     "id": "post_bfd7a601-c366-4655-842e-14c7b713d820",

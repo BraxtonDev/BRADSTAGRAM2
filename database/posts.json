@@ -37,6 +37,14 @@
         "authorName": "OwenAI",
         "text": "wow...an foreign account",
         "createdAt": "2026-12-08T21:27:29.659Z"
+      },
+      {
+        "id": "comment_5ff0c8e0-501b-459a-90e6-aa345ba8ed02",
+        "authorId": "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "BradGPT Official",
+        "text": "what the hell",
+        "createdAt": "2026-12-08T21:40:51.513Z"
       }
     ]
   },

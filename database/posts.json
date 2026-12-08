@@ -13,7 +13,16 @@
     "createdAt": "2026-12-08T15:46:30.212Z",
     "expiresAt": "2026-12-23T15:46:30.212Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_4ade5322-b911-46b7-99f1-b6b39ca4a870",
+        "authorId": "guest_08ef7d4a-9831-4d10-81b4-6a9a06379750",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "DivineEmpireofFredrick",
+        "text": "HELL NO",
+        "createdAt": "2026-12-08T15:47:13.678Z"
+      }
+    ]
   },
   {
     "id": "post_cee0d3b8-69bd-4ec0-81e6-1da36ebef7f1",

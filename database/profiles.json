@@ -733,7 +733,10 @@
   "guest_47fc61f1-0fbf-4b42-8455-2f0f79e518c2": {
     "name": "Finn's_#1Fan",
     "bio": "",
-    "fp": "fp_hwwajyut6n"
+    "fp": "fp_hwwajyut6n",
+    "following": [
+      "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e"
+    ]
   },
   "guest_8605c1f0-2e9f-4dd0-97c6-d2ef413bee68": {
     "fp": "fp_ogeyzox04o",

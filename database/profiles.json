@@ -716,7 +716,10 @@
   "guest_9e7de0d7-2e49-4b01-afa1-194811291220": {
     "name": "olivergptthabest",
     "bio": "",
-    "fp": "fp_hwwajyut6n"
+    "fp": "fp_hwwajyut6n",
+    "following": [
+      "guest_46135b69-f6a9-42e3-b249-303724dadd99"
+    ]
   },
   "guest_b85f118b-a360-4d59-882c-62546d761837": {
     "name": "we all tootin",

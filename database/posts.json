@@ -13,7 +13,16 @@
     "createdAt": "2026-12-08T10:15:04.451Z",
     "expiresAt": "2026-12-23T10:15:04.451Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_07ccdf02-7b01-4110-a4a8-b8ff3df96f65",
+        "authorId": "guest_46135b69-f6a9-42e3-b249-303724dadd99",
+        "fp": "fp_110xch3qo1y",
+        "authorName": "olivergptsucks",
+        "text": "dis so real bromiesexuals 😢✌️🥀",
+        "createdAt": "2026-12-08T10:18:08.907Z"
+      }
+    ]
   },
   {
     "id": "post_d1abf1c6-f541-462b-9e0d-52f63d5d1667",

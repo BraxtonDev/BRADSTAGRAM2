@@ -29,7 +29,16 @@
     "createdAt": "2026-12-08T21:07:49.040Z",
     "expiresAt": "2026-12-23T21:07:49.040Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_878e36fa-d5a8-45cc-9b4c-66642a684c10",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "fp": "fp_qv6i257mus",
+        "authorName": "OwenAI",
+        "text": "wow...an foreign account",
+        "createdAt": "2026-12-08T21:27:29.659Z"
+      }
+    ]
   },
   {
     "id": "post_9fdea171-932c-4c1b-ba3b-b2e6ac58153b",

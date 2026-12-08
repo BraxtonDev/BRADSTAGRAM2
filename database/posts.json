@@ -31,7 +31,16 @@
     "likes": [
       "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_6d374d63-a9fe-4713-974a-f064b6dd971a",
+        "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
+        "fp": "fp_t4vq690tmp",
+        "authorName": "the green goon",
+        "text": "yessir",
+        "createdAt": "2026-12-08T15:44:43.229Z"
+      }
+    ]
   },
   {
     "id": "post_a7b65f0e-d21d-4942-931c-142f7d28c72b",

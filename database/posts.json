@@ -74,6 +74,14 @@
         "authorName": "PrinceofGlobia",
         "text": "Join or Die!!!",
         "createdAt": "2026-12-08T15:48:07.685Z"
+      },
+      {
+        "id": "comment_2c06c849-473b-4b87-83ce-9043262748f4",
+        "authorId": "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "OfficialEvilLucas",
+        "text": "Viva la people",
+        "createdAt": "2026-12-08T16:03:20.118Z"
       }
     ]
   },

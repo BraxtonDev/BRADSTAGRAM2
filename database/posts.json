@@ -15,7 +15,16 @@
     "likes": [
       "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_dc7def83-8fa9-4995-a636-15a6cba9c7bf",
+        "authorId": "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "OfficialEvilLucas",
+        "text": "#hatersgonnahate",
+        "createdAt": "2026-12-08T02:59:38.603Z"
+      }
+    ]
   },
   {
     "id": "post_b783577e-8972-44f3-8e06-c5cbf99bb671",

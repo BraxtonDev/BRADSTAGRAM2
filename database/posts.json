@@ -33,31 +33,6 @@
     "editedAt": "2026-12-07T23:32:02.464Z"
   },
   {
-    "id": "post_6b6f1f30-e705-446a-802c-ef02ea9dc11a",
-    "authorId": "guest_d8ec070a-be8c-4916-853a-d5ee758bcaf3",
-    "fp": "fp_1mnt4es5su7",
-    "authorName": "olivergptthebest",
-    "caption": "owen u kinda suck at flappy bird #imthebest #1 #hoponolivecord #olivecord",
-    "imageUrl": "",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-07T23:15:07.162Z",
-    "expiresAt": "2026-12-22T23:15:07.162Z",
-    "likes": [],
-    "comments": [
-      {
-        "id": "comment_b3e831e2-cd60-4484-81f1-70b8e0ac9db8",
-        "authorId": "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295",
-        "fp": "fp_3yrat6bm45",
-        "authorName": "Crincle_Waffle2",
-        "text": "you bet he does",
-        "createdAt": "2026-12-07T23:56:47.855Z"
-      }
-    ]
-  },
-  {
     "id": "post_2cf82152-aee3-4443-9047-89334b4b4753",
     "authorId": "guest_d8ec070a-be8c-4916-853a-d5ee758bcaf3",
     "fp": "fp_1mnt4es5su7",

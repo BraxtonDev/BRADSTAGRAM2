@@ -756,6 +756,9 @@
   "guest_08ef7d4a-9831-4d10-81b4-6a9a06379750": {
     "name": "DivineEmpireofFredrick",
     "bio": "",
-    "fp": "fp_3yrat6bm45"
+    "fp": "fp_3yrat6bm45",
+    "following": [
+      "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4"
+    ]
   }
 }

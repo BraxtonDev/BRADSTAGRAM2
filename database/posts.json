@@ -13,7 +13,16 @@
     "createdAt": "2026-12-08T19:40:33.102Z",
     "expiresAt": "2026-12-23T19:40:33.102Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_b6df3ab5-e94c-4a38-bb20-02fd99ebc242",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "fp": "fp_qv6i257mus",
+        "authorName": "OwenAI",
+        "text": "good job",
+        "createdAt": "2026-12-08T19:43:09.335Z"
+      }
+    ]
   },
   {
     "id": "post_72db66e2-b1ef-4477-b9ef-106c9ba97c77",

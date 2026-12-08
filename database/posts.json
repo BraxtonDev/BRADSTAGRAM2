@@ -55,6 +55,14 @@
         "authorName": "the green goon",
         "text": "yessir",
         "createdAt": "2026-12-08T15:44:43.229Z"
+      },
+      {
+        "id": "comment_3efb72ff-134f-41df-a07d-08261d0b28db",
+        "authorId": "guest_76c57471-59b0-4812-a14f-8698ff356525",
+        "fp": "fp_qv6i257mus",
+        "authorName": "Sonicgoon64",
+        "text": "Everyone follow BradGPT official, we cannot stand for this",
+        "createdAt": "2026-12-08T15:46:49.125Z"
       }
     ]
   },

@@ -84,7 +84,16 @@
       "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295",
       "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_80c3b5fb-5827-4de2-bfed-0488d2e797c2",
+        "authorId": "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Crincle_Waffle2",
+        "text": "Follow for part 2!",
+        "createdAt": "2026-12-08T22:15:41.752Z"
+      }
+    ]
   },
   {
     "id": "post_f66e1ee7-2ac2-440f-b623-97aaea4b1e02",

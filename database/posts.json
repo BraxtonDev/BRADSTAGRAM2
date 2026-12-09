@@ -344,6 +344,14 @@
         "authorName": "Tacomuncher_56",
         "text": "your not funny",
         "createdAt": "2026-12-09T18:47:29.579Z"
+      },
+      {
+        "id": "comment_5db7fb91-391f-45dc-aaed-75e1a2a0d027",
+        "authorId": "guest_de2876ea-9d4a-4493-9e3c-5a61f8104576",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "PCdemon_X",
+        "text": "die",
+        "createdAt": "2026-12-09T21:44:09.265Z"
       }
     ]
   },

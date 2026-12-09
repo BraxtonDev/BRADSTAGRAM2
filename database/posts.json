@@ -155,6 +155,14 @@
         "authorName": "OwenAI",
         "text": "I think you are addicted",
         "createdAt": "2026-12-09T20:14:00.203Z"
+      },
+      {
+        "id": "comment_651e725c-55ac-4ad4-b4b3-b23d6430fcee",
+        "authorId": "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "OfficialEvilLucas",
+        "text": "Hacker",
+        "createdAt": "2026-12-09T22:21:41.987Z"
       }
     ]
   },

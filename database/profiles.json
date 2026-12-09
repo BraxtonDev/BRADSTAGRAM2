@@ -788,6 +788,9 @@
     "name": "otissery chicken",
     "bio": "cool",
     "fp": "fp_2212ulay9fz",
-    "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1796833703200_tf3mpnq.jpg"
+    "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1796833703200_tf3mpnq.jpg",
+    "following": [
+      "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c"
+    ]
   }
 }

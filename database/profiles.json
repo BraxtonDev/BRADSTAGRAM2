@@ -870,5 +870,11 @@
     "following": [
       "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295"
     ]
+  },
+  "guest_b5fa32df-048b-4065-8178-7ffe78c9a0f4": {
+    "name": "Bea",
+    "bio": "I am Bea :)",
+    "fp": "fp_3yrat6bm45",
+    "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1796850795973_sngmmbx.jpg"
   }
 }

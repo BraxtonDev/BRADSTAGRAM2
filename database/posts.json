@@ -64,7 +64,16 @@
     "likes": [
       "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_3b624033-9959-4e9b-8b94-699992c023c4",
+        "authorId": "guest_81467896-6d71-4d3c-bab2-5cd771e564c8",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Ihave13inches",
+        "text": "4",
+        "createdAt": "2026-12-09T21:11:23.845Z"
+      }
+    ]
   },
   {
     "id": "post_7d97a379-0133-45b2-9faf-5764dd3917b9",

@@ -151,35 +151,6 @@
     "comments": []
   },
   {
-    "id": "post_5608b3af-79a2-44aa-8023-a1baaa9c0e96",
-    "authorId": "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e",
-    "fp": "fp_2212ulay9fz",
-    "authorName": "Bradrot",
-    "caption": "",
-    "imageUrl": "",
-    "videoUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/video_1796839866123_bgnhnbx.mp4",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-09T18:11:09.901Z",
-    "expiresAt": "2026-12-24T18:11:09.901Z",
-    "likes": [
-      "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e",
-      "guest_bd596037-c909-44fa-8e86-fafa4b98d712",
-      "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab"
-    ],
-    "comments": [
-      {
-        "id": "comment_a3535a8d-995d-47fc-a1e7-3ee4b5718e4c",
-        "authorId": "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
-        "fp": "fp_3yrat6bm45",
-        "authorName": "VerikirkenuienlyChad",
-        "text": "peak",
-        "createdAt": "2026-12-09T18:35:52.090Z"
-      }
-    ]
-  },
-  {
     "id": "post_5d10031a-cc87-420b-b883-08b3718d832b",
     "authorId": "guest_bd596037-c909-44fa-8e86-fafa4b98d712",
     "fp": "fp_3yrat6bm45",

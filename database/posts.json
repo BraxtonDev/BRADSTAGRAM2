@@ -4022,7 +4022,9 @@
     "fileSize": 0,
     "createdAt": "2026-12-03T23:53:16.444Z",
     "expiresAt": "2026-12-18T23:53:16.444Z",
-    "likes": [],
+    "likes": [
+      "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c"
+    ],
     "comments": [
       {
         "id": "comment_f0de9e28-5182-4c93-9223-15ac6ce52508",

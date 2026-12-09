@@ -491,6 +491,14 @@
         "authorName": "VerikirkenuienlyChad",
         "text": "who's there?",
         "createdAt": "2026-12-09T18:36:49.182Z"
+      },
+      {
+        "id": "comment_ab62bf30-1781-4037-a8d2-afd8f79d9aa7",
+        "authorId": "guest_71f86e26-6637-43c6-9f3d-75c015dff81a",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "King Plug",
+        "text": "* explodes *",
+        "createdAt": "2026-12-09T21:37:14.306Z"
       }
     ]
   },

@@ -256,6 +256,14 @@
         "authorName": "otissery chicken",
         "text": "YOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO I don't have this",
         "createdAt": "2026-12-09T17:30:42.427Z"
+      },
+      {
+        "id": "comment_e9de943f-1a6d-4986-80e7-1fc2e3bf49df",
+        "authorId": "guest_f4faba65-944e-499c-b700-6b4afc2324ee",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "the dude in the photo",
+        "text": "beautiful program",
+        "createdAt": "2026-12-09T18:43:42.019Z"
       }
     ]
   },

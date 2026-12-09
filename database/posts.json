@@ -173,6 +173,14 @@
         "authorName": "King Plug",
         "text": "Knock knock",
         "createdAt": "2026-12-09T17:52:20.583Z"
+      },
+      {
+        "id": "comment_3a498c37-ba2f-49db-829d-10eba0e7186a",
+        "authorId": "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "VerikirkenuienlyChad",
+        "text": "who's there?",
+        "createdAt": "2026-12-09T18:36:49.182Z"
       }
     ]
   },

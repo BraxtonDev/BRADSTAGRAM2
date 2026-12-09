@@ -16,31 +16,6 @@
     "comments": []
   },
   {
-    "id": "post_f8f0cb53-1d2e-456b-aeb1-98d37d2ac84c",
-    "authorId": "guest_b5fa32df-048b-4065-8178-7ffe78c9a0f4",
-    "fp": "fp_3yrat6bm45",
-    "authorName": "Bea",
-    "caption": "",
-    "imageUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/post_1796850816983_ygnt8a8.jpg",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-09T21:13:38.916Z",
-    "expiresAt": "2026-12-24T21:13:38.916Z",
-    "likes": [],
-    "comments": [
-      {
-        "id": "comment_ded96a2f-cea1-46c8-ab01-dee3932c4914",
-        "authorId": "guest_f4ed3a14-66ad-48a3-ab2c-edf4f105dd29",
-        "fp": "fp_2212ulay9fz",
-        "authorName": "period blood",
-        "text": "ew ew kill it",
-        "createdAt": "2026-12-09T21:32:25.690Z"
-      }
-    ]
-  },
-  {
     "id": "post_92d04ce0-4bb4-430a-9d11-f83170b12628",
     "authorId": "guest_81467896-6d71-4d3c-bab2-5cd771e564c8",
     "fp": "fp_3yrat6bm45",

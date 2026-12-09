@@ -138,6 +138,14 @@
         "authorName": "the dude in the photo",
         "text": "this is me",
         "createdAt": "2026-12-09T18:54:01.665Z"
+      },
+      {
+        "id": "comment_98accb24-7b5e-4fc1-8fe0-92dea252285b",
+        "authorId": "guest_1bfd0ee6-b11c-4b5d-9e8f-b9287d7635ea",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "julien and otis are hot",
+        "text": "I love you  otis",
+        "createdAt": "2026-12-09T20:13:58.438Z"
       }
     ],
     "editedAt": "2026-12-09T18:54:09.244Z"

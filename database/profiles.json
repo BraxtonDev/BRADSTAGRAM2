@@ -830,5 +830,10 @@
     "name": "NicheNeegy",
     "bio": "Hewo my kittens, I am vewy pleased to be in dis fine Bradstagram, pwease follow me my uwu kitten empire. (Enrique slowed+reverb)",
     "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1796842149939_j2k0od8.jpg"
+  },
+  "guest_anonymous": {
+    "name": "the-one-who-goons",
+    "bio": "",
+    "fp": "fp_anonymous"
   }
 }

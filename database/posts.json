@@ -16,43 +16,6 @@
     "comments": []
   },
   {
-    "id": "post_d294c653-ab37-43cb-9f8e-529b3db3e34a",
-    "authorId": "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e",
-    "fp": "fp_2212ulay9fz",
-    "authorName": "Bradrot",
-    "caption": "",
-    "imageUrl": "",
-    "videoUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/video_1796839947484_6kdmq02.webm",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-09T18:12:30.156Z",
-    "expiresAt": "2026-12-24T18:12:30.156Z",
-    "likes": [
-      "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e",
-      "guest_bd596037-c909-44fa-8e86-fafa4b98d712",
-      "guest_f4ed3a14-66ad-48a3-ab2c-edf4f105dd29"
-    ],
-    "comments": [
-      {
-        "id": "comment_71a693d3-bd82-47c1-8828-dd3f7d75ebdb",
-        "authorId": "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e",
-        "fp": "fp_2212ulay9fz",
-        "authorName": "Bradrot",
-        "text": ":)",
-        "createdAt": "2026-12-09T18:12:53.608Z"
-      },
-      {
-        "id": "comment_05f720cc-2919-4ae5-912d-7832c4d83b3f",
-        "authorId": "guest_f4ed3a14-66ad-48a3-ab2c-edf4f105dd29",
-        "fp": "fp_2212ulay9fz",
-        "authorName": "I have a big fat dikc",
-        "text": "tightest of them all",
-        "createdAt": "2026-12-09T18:15:06.390Z"
-      }
-    ]
-  },
-  {
     "id": "post_3749d366-22d3-4a1c-a78c-84f11e808950",
     "authorId": "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e",
     "fp": "fp_2212ulay9fz",

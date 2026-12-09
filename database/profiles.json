@@ -796,7 +796,9 @@
     "bio": "cool",
     "fp": "fp_2212ulay9fz",
     "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1796833703200_tf3mpnq.jpg",
-    "following": []
+    "following": [
+      "guest_11247e23-b205-4b81-874b-1ef0da89ff5e"
+    ]
   },
   "guest_f4ed3a14-66ad-48a3-ab2c-edf4f105dd29": {
     "fp": "fp_2212ulay9fz",

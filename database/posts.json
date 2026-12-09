@@ -96,7 +96,16 @@
     "likes": [
       "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_9bab4c87-1546-4017-96bb-0708aa383075",
+        "authorId": "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "OfficialEvilLucas",
+        "text": "WHO EVEN ARE YOU BRO!?!?",
+        "createdAt": "2026-12-09T03:51:01.457Z"
+      }
+    ]
   },
   {
     "id": "post_98e8b983-e4b0-478d-8eeb-cec6f9a447d9",

@@ -13,7 +13,16 @@
     "createdAt": "2026-12-09T19:27:28.736Z",
     "expiresAt": "2026-12-24T19:27:28.736Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_88a947c6-d2e5-4cbd-a2fb-dd9281ace517",
+        "authorId": "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Crincle_Waffle2",
+        "text": "recommendation from King Plug",
+        "createdAt": "2026-12-09T19:28:14.097Z"
+      }
+    ]
   },
   {
     "id": "post_05dcca2e-4a0e-45e5-bb0a-66a50d92324d",

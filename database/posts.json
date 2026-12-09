@@ -15,7 +15,16 @@
     "likes": [
       "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_c3fd7424-e521-44a4-b64a-1cb5320c8f49",
+        "authorId": "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "Amelia69",
+        "text": "ALSO what happens when you go on a blocked website? First it shows up as blocked but then the URL changes and it looks like Israel and Amazon. I know they are related. More information soon.",
+        "createdAt": "2026-12-09T10:51:13.851Z"
+      }
+    ]
   },
   {
     "id": "post_294c1efd-88d2-40a0-be97-033ea3c74e33",

@@ -48,7 +48,16 @@
     "createdAt": "2026-12-09T18:39:44.495Z",
     "expiresAt": "2026-12-24T18:39:44.495Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_60307676-d40f-47fd-99ea-70cf69a0c26a",
+        "authorId": "guest_ce028055-3f30-4fff-b890-26af1c24ddfe",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Tacomuncher_56",
+        "text": "your not funny",
+        "createdAt": "2026-12-09T18:47:29.579Z"
+      }
+    ]
   },
   {
     "id": "post_23c9f386-9c9c-4fd8-a3e4-59dc0686d4c0",

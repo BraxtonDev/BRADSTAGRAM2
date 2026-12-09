@@ -337,6 +337,14 @@
         "authorName": "King Plug",
         "text": "from goon bait to... whatever this is",
         "createdAt": "2026-12-09T17:31:21.897Z"
+      },
+      {
+        "id": "comment_dd04487c-72a6-4b67-b479-41fb7477b80f",
+        "authorId": "guest_f4ed3a14-66ad-48a3-ab2c-edf4f105dd29",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "period blood",
+        "text": "goon bait",
+        "createdAt": "2026-12-09T18:28:59.181Z"
       }
     ]
   },

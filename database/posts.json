@@ -176,7 +176,16 @@
     "likes": [
       "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_1c4fd503-cb3a-411d-9d1e-464f009f2318",
+        "authorId": "guest_c954047e-6b39-4ff1-9744-e67d1512c95d",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "otissery chicken",
+        "text": "no",
+        "createdAt": "2026-12-09T16:29:21.153Z"
+      }
+    ]
   },
   {
     "id": "post_25a64e93-15c3-4de7-8f60-beb5ec64b3c9",

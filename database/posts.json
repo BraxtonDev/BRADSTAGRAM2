@@ -59,7 +59,16 @@
       "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e",
       "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_e6cb92ad-4612-4fae-aaef-445fc2f118d9",
+        "authorId": "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "VerikirkenuienlyChad",
+        "text": "tuff bro",
+        "createdAt": "2026-12-09T13:42:06.624Z"
+      }
+    ]
   },
   {
     "id": "post_0048f2c4-6ef6-455f-883f-c8c1f23a6240",

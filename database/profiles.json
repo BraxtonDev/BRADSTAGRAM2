@@ -822,7 +822,10 @@
     "name": "the dude in the photo",
     "bio": "I'm the dude in the photo",
     "fp": "fp_2212ulay9fz",
-    "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1796841032243_z8zl737.jpg"
+    "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1796841032243_z8zl737.jpg",
+    "following": [
+      "guest_c954047e-6b39-4ff1-9744-e67d1512c95d"
+    ]
   },
   "guest_d1a65b25-c416-4112-bed2-be2109cd0aff": {
     "fp": "fp_2212ulay9fz",

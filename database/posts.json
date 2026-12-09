@@ -166,7 +166,16 @@
     "createdAt": "2026-12-09T18:42:12.437Z",
     "expiresAt": "2026-12-24T18:42:12.437Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_a1cbfad8-eb6e-4dd1-8e08-813987f4a563",
+        "authorId": "guest_4837f325-fb1b-44c2-8a35-6f36a94f63a4",
+        "fp": "fp_t4vq690tmp",
+        "authorName": "The_one_who_goons",
+        "text": "¯\\_( ͡° ͜ʖ ͡°)_/¯ nope",
+        "createdAt": "2026-12-09T19:49:42.026Z"
+      }
+    ]
   },
   {
     "id": "post_d9d5c674-0728-41ae-84c4-6ed31cd1477d",

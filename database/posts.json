@@ -300,6 +300,14 @@
         "authorName": "julien and otis are hot",
         "text": "I love you  otis",
         "createdAt": "2026-12-09T20:13:58.438Z"
+      },
+      {
+        "id": "comment_3e6f26fe-a9de-4afc-99f4-60b1d7a053ee",
+        "authorId": "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "OfficialEvilLucas",
+        "text": "otis",
+        "createdAt": "2026-12-09T22:22:53.599Z"
       }
     ],
     "editedAt": "2026-12-09T18:54:09.244Z"

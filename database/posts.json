@@ -33,7 +33,16 @@
       "guest_b284b8dd-e898-4e12-974e-7a836427f039",
       "guest_b5fa32df-048b-4065-8178-7ffe78c9a0f4"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_b8d8d749-e0ab-4928-a461-2cd255834921",
+        "authorId": "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "OfficialEvilLucas",
+        "text": "who are they",
+        "createdAt": "2026-12-09T23:52:40.147Z"
+      }
+    ]
   },
   {
     "id": "post_92d04ce0-4bb4-430a-9d11-f83170b12628",

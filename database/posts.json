@@ -13,7 +13,16 @@
     "createdAt": "2026-12-09T18:36:15.560Z",
     "expiresAt": "2026-12-24T18:36:15.560Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_8fac092f-e205-4b8d-896e-f5fcf2fe2664",
+        "authorId": "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "VerikirkenuienlyChad",
+        "text": "frfr dude",
+        "createdAt": "2026-12-09T18:37:03.969Z"
+      }
+    ]
   },
   {
     "id": "post_23c9f386-9c9c-4fd8-a3e4-59dc0686d4c0",

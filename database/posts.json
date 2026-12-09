@@ -1,21 +1,5 @@
 [
   {
-    "id": "post_92d07272-27dd-4c5e-8509-e560b1d6a1dc",
-    "authorId": "guest_f4ed3a14-66ad-48a3-ab2c-edf4f105dd29",
-    "fp": "fp_2212ulay9fz",
-    "authorName": "period blood",
-    "caption": "",
-    "imageUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/post_1796852282793_smy7lmw.jpg",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-09T21:38:04.648Z",
-    "expiresAt": "2026-12-24T21:38:04.648Z",
-    "likes": [],
-    "comments": []
-  },
-  {
     "id": "post_c5b55459-3269-43ea-98ec-7b66fe9cb77d",
     "authorId": "guest_81467896-6d71-4d3c-bab2-5cd771e564c8",
     "fp": "fp_3yrat6bm45",

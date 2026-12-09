@@ -388,7 +388,9 @@
     "fileSize": 0,
     "createdAt": "2026-12-09T18:39:44.495Z",
     "expiresAt": "2026-12-24T18:39:44.495Z",
-    "likes": [],
+    "likes": [
+      "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295"
+    ],
     "comments": [
       {
         "id": "comment_60307676-d40f-47fd-99ea-70cf69a0c26a",

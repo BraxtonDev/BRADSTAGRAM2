@@ -834,6 +834,7 @@
   "guest_anonymous": {
     "name": "the_one_who_goons",
     "bio": "",
-    "fp": "fp_anonymous"
+    "fp": "fp_anonymous",
+    "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1796846944378_cdxljy9.jpg"
   }
 }

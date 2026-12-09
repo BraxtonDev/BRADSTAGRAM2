@@ -161,7 +161,16 @@
     "likes": [
       "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_b460c8f4-1634-4809-ab45-c8f256c233c9",
+        "authorId": "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "OfficialEvilLucas",
+        "text": "#ban\"#lmao\"",
+        "createdAt": "2026-12-09T13:28:55.030Z"
+      }
+    ]
   },
   {
     "id": "post_710a5971-5091-4107-9f09-d7989ecc3ba6",

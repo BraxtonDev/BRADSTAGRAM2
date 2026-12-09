@@ -82,7 +82,16 @@
     "likes": [
       "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_1a0e9bf9-9521-42d4-8b38-31ed48bf20b1",
+        "authorId": "guest_71f86e26-6637-43c6-9f3d-75c015dff81a",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "King Plug",
+        "text": "not me in the background",
+        "createdAt": "2026-12-09T18:25:22.214Z"
+      }
+    ]
   },
   {
     "id": "post_6cdd3843-0dbe-4307-9063-1f0f38b670f0",

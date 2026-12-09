@@ -139,6 +139,14 @@
         "authorName": "Ihave13inches",
         "text": "4",
         "createdAt": "2026-12-09T21:11:23.845Z"
+      },
+      {
+        "id": "comment_23f21c5a-ea4a-4709-a593-770ba6d9e35b",
+        "authorId": "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "OfficialEvilLucas",
+        "text": "x = (-39±√2013)/6",
+        "createdAt": "2026-12-09T23:58:06.497Z"
       }
     ]
   },

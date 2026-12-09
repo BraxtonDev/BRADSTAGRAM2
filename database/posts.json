@@ -29,7 +29,16 @@
     "createdAt": "2026-12-09T16:31:06.359Z",
     "expiresAt": "2026-12-24T16:31:06.359Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_c22670e6-2a3d-4521-a72e-027ad630bf08",
+        "authorId": "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "OfficialEvilLucas",
+        "text": "hi Otis",
+        "createdAt": "2026-12-09T16:37:28.478Z"
+      }
+    ]
   },
   {
     "id": "post_a1a8044c-7be3-4fa9-9c79-83c94912ee22",

@@ -13,7 +13,16 @@
     "createdAt": "2026-12-09T19:46:01.396Z",
     "expiresAt": "2026-12-24T19:46:01.396Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_01a9c56d-f6be-4ac7-99ce-161255b5a143",
+        "authorId": "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "VerikirkenuienlyChad",
+        "text": "yo hop off twuh",
+        "createdAt": "2026-12-09T19:48:33.438Z"
+      }
+    ]
   },
   {
     "id": "post_9e5a839e-ee29-44ee-9924-a40a52536054",

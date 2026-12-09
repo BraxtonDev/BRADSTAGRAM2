@@ -39,6 +39,14 @@
         "authorName": "OwenAI",
         "text": "@OfficialEvilLucas what do you mean I literally credited you in the screenshot",
         "createdAt": "2026-12-09T17:19:04.301Z"
+      },
+      {
+        "id": "comment_cc332ee9-a93f-4e73-afd2-55bc22082a97",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "fp": "fp_qv6i257mus",
+        "authorName": "OwenAI",
+        "text": "Update: An optimization has been made, reducing the file size from 5.4 MB to 4.7 MB (13% decrease!) by compressing the loading screen and icon.",
+        "createdAt": "2026-12-09T17:23:11.709Z"
       }
     ]
   },

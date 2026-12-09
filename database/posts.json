@@ -13,7 +13,16 @@
     "createdAt": "2026-12-09T21:13:38.916Z",
     "expiresAt": "2026-12-24T21:13:38.916Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_ded96a2f-cea1-46c8-ab01-dee3932c4914",
+        "authorId": "guest_f4ed3a14-66ad-48a3-ab2c-edf4f105dd29",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "period blood",
+        "text": "ew ew kill it",
+        "createdAt": "2026-12-09T21:32:25.690Z"
+      }
+    ]
   },
   {
     "id": "post_92d04ce0-4bb4-430a-9d11-f83170b12628",

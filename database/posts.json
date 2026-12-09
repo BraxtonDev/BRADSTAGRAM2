@@ -17,7 +17,16 @@
       "guest_11247e23-b205-4b81-874b-1ef0da89ff5e",
       "guest_f4ed3a14-66ad-48a3-ab2c-edf4f105dd29"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_c34f1b0c-4294-45ee-93a0-a450c3035aa9",
+        "authorId": "guest_71f86e26-6637-43c6-9f3d-75c015dff81a",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "King Plug",
+        "text": "yoo",
+        "createdAt": "2026-12-09T18:24:10.392Z"
+      }
+    ]
   },
   {
     "id": "post_d6e49ff9-3658-465f-ab24-137ecbc5e04b",

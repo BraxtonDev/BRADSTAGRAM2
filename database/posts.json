@@ -140,6 +140,14 @@
         "authorName": "the dude in the photo",
         "text": "hey that's me",
         "createdAt": "2026-12-09T18:30:39.647Z"
+      },
+      {
+        "id": "comment_60bbe737-3af0-4915-af06-3df322f5e50b",
+        "authorId": "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "VerikirkenuienlyChad",
+        "text": "is that THE king plug in the background",
+        "createdAt": "2026-12-09T18:36:37.343Z"
       }
     ]
   },

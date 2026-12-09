@@ -13,7 +13,16 @@
     "createdAt": "2026-12-09T10:46:09.226Z",
     "expiresAt": "2026-12-24T10:46:09.226Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_ca33f1e1-b463-4b91-8fee-8d566dc9074f",
+        "authorId": "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "Amelia69",
+        "text": "ALSO what happens when you go on a blocked website? It shows up as blocked but if you look at the URL it almost.... looks like Israel.....",
+        "createdAt": "2026-12-09T10:48:28.102Z"
+      }
+    ]
   },
   {
     "id": "post_294c1efd-88d2-40a0-be97-033ea3c74e33",

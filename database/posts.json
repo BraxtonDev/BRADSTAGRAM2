@@ -13,7 +13,16 @@
     "createdAt": "2026-12-09T16:31:46.225Z",
     "expiresAt": "2026-12-24T16:31:46.225Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_d1431d7b-f8e8-4da3-8ed9-4c3b7844526c",
+        "authorId": "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "OfficialEvilLucas",
+        "text": "You forgot to credit me...... 😡😤💢",
+        "createdAt": "2026-12-09T16:38:32.160Z"
+      }
+    ]
   },
   {
     "id": "post_8473331e-f092-44ae-b780-5bef647ea443",

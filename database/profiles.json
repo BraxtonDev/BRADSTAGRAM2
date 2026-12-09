@@ -866,6 +866,9 @@
     "name": "Ihave13inches",
     "bio": "",
     "fp": "fp_3yrat6bm45",
-    "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1796850378272_2r8a2eg.jpg"
+    "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1796850378272_2r8a2eg.jpg",
+    "following": [
+      "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295"
+    ]
   }
 }

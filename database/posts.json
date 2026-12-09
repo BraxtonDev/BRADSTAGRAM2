@@ -13,7 +13,16 @@
     "createdAt": "2026-12-09T20:24:34.204Z",
     "expiresAt": "2026-12-24T20:24:34.204Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_15da8e6b-e057-4447-9d96-96968e008872",
+        "authorId": "guest_eb1b8d0a-ca6b-4a46-95fe-cc5cdfdfc1fa",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "Petrichor",
+        "text": "Hey Phlashing_Eagle!!!!",
+        "createdAt": "2026-12-09T20:45:35.721Z"
+      }
+    ]
   },
   {
     "id": "post_30f85c2c-9807-4acb-a1f1-c928f7fa531c",

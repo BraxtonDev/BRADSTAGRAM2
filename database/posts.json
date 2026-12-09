@@ -98,6 +98,14 @@
         "authorName": "King Plug",
         "text": "not me in the background",
         "createdAt": "2026-12-09T18:25:22.214Z"
+      },
+      {
+        "id": "comment_d265f3f7-760a-4f17-b8e5-f6d0d873da82",
+        "authorId": "guest_f4faba65-944e-499c-b700-6b4afc2324ee",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "the dude in the photo",
+        "text": "hey that's me",
+        "createdAt": "2026-12-09T18:30:39.647Z"
       }
     ]
   },

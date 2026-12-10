@@ -16,7 +16,16 @@
       "guest_0f79532b-68f3-425b-9789-973f7ee93a83",
       "guest_c189644e-8330-494a-8923-c7b1bdd5169a"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_1faced56-e1f6-434b-bd67-faf7f5acf641",
+        "authorId": "guest_c189644e-8330-494a-8923-c7b1bdd5169a",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "August69",
+        "text": "OMG I'm so hot",
+        "createdAt": "2026-12-10T15:23:38.060Z"
+      }
+    ]
   },
   {
     "id": "post_2b15f049-5d42-4a3d-a2b8-d1f58c410300",

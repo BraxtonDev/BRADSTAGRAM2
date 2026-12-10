@@ -267,7 +267,16 @@
       "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e",
       "guest_f4ed3a14-66ad-48a3-ab2c-edf4f105dd29"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_a6934b3d-85ec-4d0f-8a26-e9a0e64b1e92",
+        "authorId": "guest_47fc61f1-0fbf-4b42-8455-2f0f79e518c2",
+        "fp": "fp_hwwajyut6n",
+        "authorName": "Finn's_#1Fan",
+        "text": "OMG FINN UR SO FUNNY LOLLLLL",
+        "createdAt": "2026-12-10T14:23:13.426Z"
+      }
+    ]
   },
   {
     "id": "post_85563d3f-b6ff-463e-bcf9-a9ba883b6e80",

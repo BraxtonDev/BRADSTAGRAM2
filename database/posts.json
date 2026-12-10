@@ -230,6 +230,14 @@
         "authorName": "ilona",
         "text": "delete this",
         "createdAt": "2026-12-10T15:23:52.194Z"
+      },
+      {
+        "id": "comment_6d8b5641-a686-4695-831b-220b6de8abe5",
+        "authorId": "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "ihateoliver",
+        "text": "no way is that finly",
+        "createdAt": "2026-12-10T16:03:57.497Z"
       }
     ]
   },

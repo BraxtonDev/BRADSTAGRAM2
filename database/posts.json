@@ -13,7 +13,16 @@
     "createdAt": "2026-12-10T04:05:55.269Z",
     "expiresAt": "2026-12-25T04:05:55.269Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_93ef0fa5-1765-410e-b5ea-dae93dbf5b1b",
+        "authorId": "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "OfficialEvilLucas",
+        "text": "I don't know what this is but it weird's me out",
+        "createdAt": "2026-12-10T04:08:20.691Z"
+      }
+    ]
   },
   {
     "id": "post_26afe383-748c-4b1d-86bd-d2c214d09357",

@@ -23,6 +23,14 @@
         "authorName": "VerikirkenuienlyChad",
         "text": "what bro???",
         "createdAt": "2026-12-10T18:15:27.292Z"
+      },
+      {
+        "id": "comment_8711f406-d0d4-47ea-83b3-769bdc31e052",
+        "authorId": "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "BradGPT Official",
+        "text": ".",
+        "createdAt": "2026-12-10T18:18:31.891Z"
       }
     ]
   },

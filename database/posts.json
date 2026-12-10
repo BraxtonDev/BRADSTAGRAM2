@@ -79,7 +79,16 @@
     "createdAt": "2026-12-10T21:06:25.441Z",
     "expiresAt": "2026-12-25T21:06:25.441Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_f8dba9bf-0aac-4141-b17f-e8927abc2202",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "fp": "fp_qv6i257mus",
+        "authorName": "OwenAI",
+        "text": "LMAO GET REKD NOOB",
+        "createdAt": "2026-12-10T21:27:50.800Z"
+      }
+    ]
   },
   {
     "id": "post_1f935704-4e01-40c1-87eb-63ec4739719a",

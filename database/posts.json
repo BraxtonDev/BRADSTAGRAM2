@@ -13,7 +13,16 @@
     "createdAt": "2026-12-10T14:40:22.365Z",
     "expiresAt": "2026-12-25T14:40:22.365Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_76c25388-f948-47bb-ba3e-a09ac52832ad",
+        "authorId": "guest_c189644e-8330-494a-8923-c7b1bdd5169a",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Ough6969",
+        "text": "OUUU shi are you in 7th",
+        "createdAt": "2026-12-10T14:41:50.711Z"
+      }
+    ]
   },
   {
     "id": "post_d5a18152-b987-455e-ac0c-fd9225404ab7",

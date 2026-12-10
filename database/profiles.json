@@ -742,7 +742,7 @@
     "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1796684740757_pm8zfie.jpg"
   },
   "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e": {
-    "name": "enfant français",
+    "name": "Finn est nul.",
     "bio": "Je déteste Bradley",
     "fp": "fp_2212ulay9fz",
     "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1796876525404_6wzpyzr.jpg",
@@ -751,7 +751,8 @@
       "guest_5dd0d5f4-f06b-4692-bb6c-f3bb56bb3a24",
       "guest_9235e78b-54cb-457b-b14c-86b7af8eec4f",
       "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4"
-    ]
+    ],
+    "nameRev": 1796926559424
   },
   "guest_0792dd29-e39c-4898-9c77-7bdf40771c75": {
     "name": "@BradcoinOfficial",

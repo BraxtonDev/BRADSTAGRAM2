@@ -13,7 +13,16 @@
     "createdAt": "2026-12-10T18:10:06.287Z",
     "expiresAt": "2026-12-25T18:10:06.287Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_abcc53f7-2dfd-4b9d-96b4-dd23a7ada689",
+        "authorId": "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "VerikirkenuienlyChad",
+        "text": "WE need a proxy",
+        "createdAt": "2026-12-10T18:11:22.204Z"
+      }
+    ]
   },
   {
     "id": "post_ebad1cf4-71a2-414d-8aba-fbab0c574f87",

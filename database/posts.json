@@ -137,7 +137,16 @@
     "createdAt": "2026-12-10T21:05:28.065Z",
     "expiresAt": "2026-12-25T21:05:28.065Z",
     "likes": [],
-    "comments": [],
+    "comments": [
+      {
+        "id": "comment_67e0754a-082e-4afb-ade8-e21510398ea5",
+        "authorId": "guest_f757dd09-0eaf-45c1-8acb-5f2df12c80a0",
+        "fp": "fp_16bujmg2o5p",
+        "authorName": "Ja keel",
+        "text": "You are so right",
+        "createdAt": "2026-12-10T21:30:09.437Z"
+      }
+    ],
     "editedAt": "2026-12-10T21:08:00.520Z"
   },
   {

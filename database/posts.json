@@ -16,7 +16,16 @@
       "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e",
       "guest_f4ed3a14-66ad-48a3-ab2c-edf4f105dd29"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_5cbcc92a-a702-42a4-a30f-68c473cacc59",
+        "authorId": "guest_71f86e26-6637-43c6-9f3d-75c015dff81a",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "King Plug",
+        "text": "He's prolly already made like 5 alts",
+        "createdAt": "2026-12-10T18:39:33.788Z"
+      }
+    ]
   },
   {
     "id": "post_09d7189b-5999-413d-9234-ac91a8225a6b",

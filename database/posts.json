@@ -13,7 +13,16 @@
     "createdAt": "2026-12-10T17:21:19.279Z",
     "expiresAt": "2026-12-25T17:21:19.279Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_76a7b021-25aa-4d6a-9c75-e595fb4b3979",
+        "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
+        "fp": "fp_t4vq690tmp",
+        "authorName": "the green goon",
+        "text": "oh I have a frame now hooray",
+        "createdAt": "2026-12-10T17:21:39.219Z"
+      }
+    ]
   },
   {
     "id": "post_14bcc976-cfe7-4bd0-88db-fa82e5e3b116",

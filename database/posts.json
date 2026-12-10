@@ -13,7 +13,16 @@
     "createdAt": "2026-12-10T21:27:41.262Z",
     "expiresAt": "2026-12-25T21:27:41.262Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_a9cb188c-dfb4-436b-9593-cf7ad1a2b686",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "fp": "fp_qv6i257mus",
+        "authorName": "OwenAI",
+        "text": "yeah but only if you use bradley's token",
+        "createdAt": "2026-12-10T21:28:22.667Z"
+      }
+    ]
   },
   {
     "id": "post_0f36cdfd-3439-49ba-89db-95b2e50c5558",

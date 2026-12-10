@@ -327,6 +327,14 @@
         "authorName": "THE King Plug",
         "text": "i cant tell if this is a joke or not",
         "createdAt": "2026-12-10T21:15:24.227Z"
+      },
+      {
+        "id": "comment_d09896f8-8c5b-4cb1-8d4f-3ae8cff10763",
+        "authorId": "guest_9235e78b-54cb-457b-b14c-86b7af8eec4f",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "JJJ_Sahur",
+        "text": "Remember what happened the day I was absent guys. Never forget that.",
+        "createdAt": "2026-12-10T21:36:20.986Z"
       }
     ]
   },

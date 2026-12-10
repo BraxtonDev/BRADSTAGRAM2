@@ -1221,7 +1221,16 @@
     "likes": [
       "guest_b62c9b9b-126b-40ca-bdba-8166046a9f37"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_d6c07019-95eb-46cc-9db8-84114a2c6c14",
+        "authorId": "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "VerikirkenuienlyChad",
+        "text": "eat it",
+        "createdAt": "2026-12-10T16:57:17.960Z"
+      }
+    ]
   },
   {
     "id": "post_dca32061-f792-4f87-a737-e59bfc0019c4",

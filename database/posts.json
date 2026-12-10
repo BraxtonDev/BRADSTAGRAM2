@@ -13,7 +13,16 @@
     "createdAt": "2026-12-10T17:46:34.596Z",
     "expiresAt": "2026-12-25T17:46:34.596Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_af6b5f31-edfc-47da-ba4d-825ed3057b83",
+        "authorId": "guest_9235e78b-54cb-457b-b14c-86b7af8eec4f",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "JJJ_Sahur",
+        "text": "WSPPPP FINNNN",
+        "createdAt": "2026-12-10T17:48:57.361Z"
+      }
+    ]
   },
   {
     "id": "post_1987bf74-ae57-4220-9508-981d9e421f59",

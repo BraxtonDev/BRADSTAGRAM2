@@ -13,7 +13,16 @@
     "createdAt": "2026-12-10T04:31:31.370Z",
     "expiresAt": "2026-12-25T04:31:31.370Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_4623c0df-7bca-4c7b-a1be-1b73e00986b8",
+        "authorId": "guest_f42e5a9e-5eb0-460c-ab68-292242e88d67",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "asian",
+        "text": "I feel as if you're one of them",
+        "createdAt": "2026-12-10T04:32:40.053Z"
+      }
+    ]
   },
   {
     "id": "post_b5efa6e4-b33d-45dc-ab7c-04a87c97be09",

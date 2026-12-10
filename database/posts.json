@@ -20,7 +20,7 @@
     "authorId": "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e",
     "fp": "fp_2212ulay9fz",
     "authorName": "enfant français",
-    "caption": "Je déteste Bradley",
+    "caption": "Je préfère Bradley à George.",
     "imageUrl": "",
     "videoUrl": "",
     "fileUrl": "",
@@ -31,7 +31,8 @@
     "likes": [
       "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295"
     ],
-    "comments": []
+    "comments": [],
+    "editedAt": "2026-12-10T04:26:15.186Z"
   },
   {
     "id": "post_26b512ad-81a9-44cb-ad73-c7ee70e7c8db",

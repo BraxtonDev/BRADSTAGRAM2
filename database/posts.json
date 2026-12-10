@@ -16,7 +16,16 @@
       "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
       "guest_0f79532b-68f3-425b-9789-973f7ee93a83"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_ce55e3ed-d342-4100-b9de-6dc8e858b507",
+        "authorId": "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "enfant français",
+        "text": "S'il vous plaît, pas le mien",
+        "createdAt": "2026-12-10T15:50:18.480Z"
+      }
+    ]
   },
   {
     "id": "post_9dd41699-0ecc-4cd7-afc1-5b95bad1e8f2",

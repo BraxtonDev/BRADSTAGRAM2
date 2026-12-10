@@ -730,7 +730,10 @@
     "name": "enfant français",
     "bio": "Je déteste Bradley",
     "fp": "fp_2212ulay9fz",
-    "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1796876525404_6wzpyzr.jpg"
+    "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1796876525404_6wzpyzr.jpg",
+    "following": [
+      "guest_6c3cd9a8-a88d-4ba0-bd1d-dc32ae22b665"
+    ]
   },
   "guest_0792dd29-e39c-4898-9c77-7bdf40771c75": {
     "name": "@BradcoinOfficial",

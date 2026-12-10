@@ -758,6 +758,14 @@
         "authorName": "ilona",
         "text": "ok",
         "createdAt": "2026-12-10T17:26:26.265Z"
+      },
+      {
+        "id": "comment_caea824f-f211-4709-a6ac-b152e6be7601",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "fp": "fp_qv6i257mus",
+        "authorName": "OwenAI",
+        "text": "@August69 How dare you. We duel at jazz factory.",
+        "createdAt": "2026-12-10T19:44:53.964Z"
       }
     ]
   },

@@ -1,21 +1,5 @@
 [
   {
-    "id": "post_3550041a-ac08-40d0-b5d1-cb3d0cb853b5",
-    "authorId": "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e",
-    "fp": "fp_2212ulay9fz",
-    "authorName": "Amelia69",
-    "caption": "ok bru",
-    "imageUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/post_1796865159063_ip2rq3z.jpg",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-10T01:12:41.600Z",
-    "expiresAt": "2026-12-25T01:12:41.600Z",
-    "likes": [],
-    "comments": []
-  },
-  {
     "id": "post_9bd0782b-e73e-4286-8e41-784ea0ec8baf",
     "authorId": "guest_ec70dbd0-3cef-49ea-94b4-f7660defa471",
     "fp": "fp_3yrat6bm45",

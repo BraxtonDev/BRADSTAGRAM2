@@ -926,6 +926,9 @@
   "guest_b62c9b9b-126b-40ca-bdba-8166046a9f37": {
     "name": "Sillyz_Clown",
     "bio": "I like drawing and reading and playing TFC!",
-    "fp": "fp_3yrat6bm45"
+    "fp": "fp_3yrat6bm45",
+    "following": [
+      "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295"
+    ]
   }
 }

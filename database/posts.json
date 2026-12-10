@@ -40,7 +40,16 @@
     "createdAt": "2026-12-10T20:17:58.754Z",
     "expiresAt": "2026-12-25T20:17:58.754Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_e56b7818-01f0-4ba2-8f12-b427db341698",
+        "authorId": "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "VerikirkenuienlyChad",
+        "text": "frfr",
+        "createdAt": "2026-12-10T20:31:34.760Z"
+      }
+    ]
   },
   {
     "id": "post_b398e5a6-6248-4d94-a48e-bbb1882f31bb",

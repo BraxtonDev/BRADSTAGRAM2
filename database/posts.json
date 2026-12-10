@@ -357,6 +357,14 @@
         "authorName": "VerikirkenuienlyChad",
         "text": "what is this for",
         "createdAt": "2026-12-10T15:12:44.567Z"
+      },
+      {
+        "id": "comment_5f41f791-e8bc-4a5b-a10a-b1c2984aacfa",
+        "authorId": "guest_06b98e07-376a-4ae5-94c2-775cce82cb32",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Lesluk",
+        "text": "YES",
+        "createdAt": "2026-12-10T16:26:12.142Z"
       }
     ]
   },

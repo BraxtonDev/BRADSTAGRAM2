@@ -15,7 +15,16 @@
     "likes": [
       "guest_f4ed3a14-66ad-48a3-ab2c-edf4f105dd29"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_63ada013-0611-4943-af6f-925c42e3e030",
+        "authorId": "guest_f4ed3a14-66ad-48a3-ab2c-edf4f105dd29",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "period blood",
+        "text": "right",
+        "createdAt": "2026-12-10T20:49:02.666Z"
+      }
+    ]
   },
   {
     "id": "post_b70608d0-1db3-4234-aadf-ba8d7f7bc750",

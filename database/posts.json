@@ -285,6 +285,14 @@
         "authorName": "Charlotte baker",
         "text": "#mybraddychat",
         "createdAt": "2026-12-10T05:02:53.189Z"
+      },
+      {
+        "id": "comment_97e5d483-e20e-4b17-a0de-0cd7d87c2b27",
+        "authorId": "guest_f42e5a9e-5eb0-460c-ab68-292242e88d67",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "asian",
+        "text": "#fuhgirls",
+        "createdAt": "2026-12-10T05:03:38.900Z"
       }
     ]
   },

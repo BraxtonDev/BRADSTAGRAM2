@@ -91,6 +91,14 @@
         "authorName": "ilona",
         "text": "no",
         "createdAt": "2026-12-10T15:49:52.737Z"
+      },
+      {
+        "id": "comment_d14d8053-ac4c-4627-90d0-d233a8ea10f7",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "fp": "fp_qv6i257mus",
+        "authorName": "OwenAI",
+        "text": "this post is not appropriate",
+        "createdAt": "2026-12-10T16:05:46.025Z"
       }
     ]
   },

@@ -31,7 +31,16 @@
     "likes": [
       "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_3c2e6859-77ff-4b8e-807f-462fbfcb23c5",
+        "authorId": "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "OfficialEvilLucas",
+        "text": "I think \"Isrelay\" might just mean \"is relay\"",
+        "createdAt": "2026-12-10T00:58:42.798Z"
+      }
+    ]
   },
   {
     "id": "post_63774588-de79-4ec5-8178-4a5261ceb168",

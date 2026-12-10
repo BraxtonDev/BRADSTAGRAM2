@@ -46,6 +46,14 @@
         "authorName": "OfficialEvilLucas",
         "text": "WHO even are you bro",
         "createdAt": "2026-12-10T04:11:35.119Z"
+      },
+      {
+        "id": "comment_c344c77d-67e2-493c-93ca-b880052bde65",
+        "authorId": "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "Bradrot",
+        "text": "J'aime le pain perdu et les gaufres",
+        "createdAt": "2026-12-10T04:15:55.490Z"
       }
     ]
   },

@@ -15,7 +15,16 @@
     "likes": [
       "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_7eca38dd-034e-4dfb-89e1-c68140737f61",
+        "authorId": "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "enfant français",
+        "text": "that's very rude",
+        "createdAt": "2026-12-10T17:45:58.102Z"
+      }
+    ]
   },
   {
     "id": "post_7af40df0-6b1e-4574-b4b0-570e461bfdf6",

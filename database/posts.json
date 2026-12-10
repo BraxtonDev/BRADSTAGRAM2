@@ -13,7 +13,16 @@
     "createdAt": "2026-12-10T19:31:10.687Z",
     "expiresAt": "2026-12-25T19:31:10.687Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_3235847c-3c6c-4e07-b40b-22300c99c423",
+        "authorId": "guest_c189644e-8330-494a-8923-c7b1bdd5169a",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "August69",
+        "text": "Ok mijo",
+        "createdAt": "2026-12-10T19:31:39.912Z"
+      }
+    ]
   },
   {
     "id": "post_8806033d-c93f-46da-8d05-559c01cb8a7a",

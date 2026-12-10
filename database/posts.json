@@ -4,7 +4,7 @@
     "authorId": "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e",
     "fp": "fp_2212ulay9fz",
     "authorName": "enfant français",
-    "caption": "Tapez 1 dans le chat si vous n'êtes pas français.",
+    "caption": "Tapez 1 dans le chat si vous n'êtes pas français.\nTapez 2 dans le chat si vous êtes français.",
     "imageUrl": "",
     "videoUrl": "",
     "fileUrl": "",
@@ -16,7 +16,8 @@
       "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e",
       "guest_ac204d8c-290d-4a72-a071-9bf1049e63f6"
     ],
-    "comments": []
+    "comments": [],
+    "editedAt": "2026-12-10T04:58:11.587Z"
   },
   {
     "id": "post_034d1f14-aa88-4010-bc17-ebf4462ea1a0",

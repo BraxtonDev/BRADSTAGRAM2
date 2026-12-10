@@ -13,7 +13,16 @@
     "createdAt": "2026-12-10T17:42:22.303Z",
     "expiresAt": "2026-12-25T17:42:22.303Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_50c55ad8-b7bd-4fb8-af15-d5102c69321b",
+        "authorId": "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "VerikirkenuienlyChad",
+        "text": "bro is the better goon also HOP OFF",
+        "createdAt": "2026-12-10T17:42:51.531Z"
+      }
+    ]
   },
   {
     "id": "post_7c52bbff-942c-4df5-bfb8-26679e696ada",

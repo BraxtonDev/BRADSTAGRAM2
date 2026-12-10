@@ -263,7 +263,16 @@
     "createdAt": "2026-12-10T21:29:14.693Z",
     "expiresAt": "2026-12-25T21:29:14.693Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_28e31873-6f88-403f-90a0-9345843acb1a",
+        "authorId": "guest_71f86e26-6637-43c6-9f3d-75c015dff81a",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "THE King Plug",
+        "text": "draw a spooky lil guy",
+        "createdAt": "2026-12-10T21:57:42.245Z"
+      }
+    ]
   },
   {
     "id": "post_fa27f168-e2c6-4481-bd0e-9ecee67466fb",

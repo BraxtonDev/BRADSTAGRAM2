@@ -13,7 +13,16 @@
     "createdAt": "2026-12-10T21:37:39.504Z",
     "expiresAt": "2026-12-25T21:37:39.504Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_38895bc1-5292-495b-908d-68e5e495b41f",
+        "authorId": "guest_b62c9b9b-126b-40ca-bdba-8166046a9f37",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Sillyz_Clown",
+        "text": "hi",
+        "createdAt": "2026-12-10T21:38:01.284Z"
+      }
+    ]
   },
   {
     "id": "post_fa0504bf-0e2b-4040-805e-2b87f8d77dc6",

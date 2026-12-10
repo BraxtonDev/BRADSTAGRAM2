@@ -13,7 +13,16 @@
     "createdAt": "2026-12-10T21:33:35.633Z",
     "expiresAt": "2026-12-25T21:33:35.633Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_8020acec-6412-4a54-a35b-1e215cba6489",
+        "authorId": "guest_f757dd09-0eaf-45c1-8acb-5f2df12c80a0",
+        "fp": "fp_16bujmg2o5p",
+        "authorName": "Ja keel",
+        "text": "You are ugly",
+        "createdAt": "2026-12-10T21:34:09.671Z"
+      }
+    ]
   },
   {
     "id": "post_14b5817e-7950-45aa-87f6-804daa034fca",

@@ -134,7 +134,16 @@
       "guest_f69c1829-e012-4c3a-baa1-f0ab36c46dce",
       "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_39999ffb-370a-4335-a311-e8fbe17a648a",
+        "authorId": "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "Amelia69",
+        "text": "wow is this really how you treat your followerssss?!",
+        "createdAt": "2026-12-10T20:52:55.032Z"
+      }
+    ]
   },
   {
     "id": "post_77117618-30cd-4bad-8f31-6eb46c055eac",

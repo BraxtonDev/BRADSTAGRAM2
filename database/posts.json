@@ -13,7 +13,16 @@
     "createdAt": "2026-12-10T21:27:05.064Z",
     "expiresAt": "2026-12-25T21:27:05.064Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_49cb0930-ea75-4117-91c2-67dce94555a5",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "fp": "fp_qv6i257mus",
+        "authorName": "OwenAI",
+        "text": "also you misspelled \"Bradstagram\" like how do you even do that",
+        "createdAt": "2026-12-10T21:27:37.724Z"
+      }
+    ]
   },
   {
     "id": "post_5211a0db-a099-4d53-b0fa-fd072923649e",

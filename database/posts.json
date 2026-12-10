@@ -13,7 +13,16 @@
     "createdAt": "2026-12-10T20:44:49.539Z",
     "expiresAt": "2026-12-25T20:44:49.539Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_1837d94e-473c-439d-bffd-f3ffe8da76ad",
+        "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
+        "fp": "fp_t4vq690tmp",
+        "authorName": "the green goon",
+        "text": "#followthegreengoon",
+        "createdAt": "2026-12-10T20:45:05.063Z"
+      }
+    ]
   },
   {
     "id": "post_043d653f-a10f-47ec-bb7c-6fb8ad674a37",

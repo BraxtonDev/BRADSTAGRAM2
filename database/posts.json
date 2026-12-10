@@ -48,6 +48,14 @@
         "authorName": "asian",
         "text": "I feel as if you're one of them",
         "createdAt": "2026-12-10T04:32:40.053Z"
+      },
+      {
+        "id": "comment_ee62b86b-edbc-4045-a5ea-d16260ae138b",
+        "authorId": "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "OfficialEvilLucas",
+        "text": "If you don't reveal yourself, we're just gonna go ahead and assume you're a 7th grader.",
+        "createdAt": "2026-12-10T04:34:24.191Z"
       }
     ]
   },

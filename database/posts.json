@@ -15,7 +15,16 @@
     "likes": [
       "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_40eac66c-56aa-4eb9-9f83-4643c594d682",
+        "authorId": "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "Amelia69",
+        "text": "ok bruuuu",
+        "createdAt": "2026-12-10T20:42:46.827Z"
+      }
+    ]
   },
   {
     "id": "post_b951b7a1-1d4d-4b4b-887e-dcdd72f68427",

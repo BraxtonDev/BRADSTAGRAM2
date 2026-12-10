@@ -40,7 +40,16 @@
     "likes": [
       "guest_f4ed3a14-66ad-48a3-ab2c-edf4f105dd29"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_3919b2b2-861c-4792-9098-f9e624006921",
+        "authorId": "guest_f4ed3a14-66ad-48a3-ab2c-edf4f105dd29",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "period blood",
+        "text": "dammmm how did it get spread around that fast??? wth",
+        "createdAt": "2026-12-10T14:43:10.836Z"
+      }
+    ]
   },
   {
     "id": "post_bbb23dc8-1003-4962-990e-2653f6d6b609",

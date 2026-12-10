@@ -13,7 +13,16 @@
     "createdAt": "2026-12-10T19:45:52.511Z",
     "expiresAt": "2026-12-25T19:45:52.511Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_e8f58300-9708-482b-bc80-e1a1d548c7d4",
+        "authorId": "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "ihateoliver",
+        "text": "even Oliver gpt is on it",
+        "createdAt": "2026-12-10T19:48:47.331Z"
+      }
+    ]
   },
   {
     "id": "post_dc4e97af-8885-404b-acd8-a52cdc3190f9",

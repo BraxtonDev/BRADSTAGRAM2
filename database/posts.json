@@ -13,7 +13,16 @@
     "createdAt": "2026-12-10T04:34:43.620Z",
     "expiresAt": "2026-12-25T04:34:43.620Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_38c6e753-cfd9-4607-bd6d-455549059f6d",
+        "authorId": "guest_f42e5a9e-5eb0-460c-ab68-292242e88d67",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "asian",
+        "text": "#fuhgirls",
+        "createdAt": "2026-12-10T04:34:58.900Z"
+      }
+    ]
   },
   {
     "id": "post_4087b852-e3db-4485-9b4c-93eb6af5a5c4",

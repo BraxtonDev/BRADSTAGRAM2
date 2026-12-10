@@ -13,7 +13,16 @@
     "createdAt": "2026-12-10T17:38:38.508Z",
     "expiresAt": "2026-12-25T17:38:38.508Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_38fce227-ad06-4756-84d5-66ddf61faabd",
+        "authorId": "guest_4837f325-fb1b-44c2-8a35-6f36a94f63a4",
+        "fp": "fp_t4vq690tmp",
+        "authorName": "The_one_who_goons",
+        "text": "you gotta buy the double jump",
+        "createdAt": "2026-12-10T17:39:47.833Z"
+      }
+    ]
   },
   {
     "id": "post_44921b74-7a66-473a-afa3-9c76172b4c19",

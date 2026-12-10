@@ -42,6 +42,14 @@
         "authorName": "enfant français",
         "text": "S'il vous plaît, pas le mien",
         "createdAt": "2026-12-10T15:50:18.480Z"
+      },
+      {
+        "id": "comment_dd342535-2226-4af1-a394-5c390c2db309",
+        "authorId": "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "BradGPT Official",
+        "text": "The 3rd bradlamity might begin",
+        "createdAt": "2026-12-10T15:51:18.216Z"
       }
     ]
   },

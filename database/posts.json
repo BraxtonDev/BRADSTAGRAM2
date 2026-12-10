@@ -31,7 +31,16 @@
     "likes": [
       "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_78bfc5f8-61f6-4bc6-b66d-7d477a8cdbb0",
+        "authorId": "guest_f4ed3a14-66ad-48a3-ab2c-edf4f105dd29",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "period blood",
+        "text": "what show was preforming?",
+        "createdAt": "2026-12-10T18:11:01.931Z"
+      }
+    ]
   },
   {
     "id": "post_244dca16-cc7d-4670-9701-16902f8633c1",

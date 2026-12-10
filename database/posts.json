@@ -15,7 +15,16 @@
     "likes": [
       "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_5b6f0ede-8f1c-41b0-9801-b0c631db2f74",
+        "authorId": "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "VerikirkenuienlyChad",
+        "text": "what is this for",
+        "createdAt": "2026-12-10T15:12:44.567Z"
+      }
+    ]
   },
   {
     "id": "post_468d4ea9-0a12-49f6-806d-0399ae5e4be1",

@@ -25,14 +25,6 @@
         "createdAt": "2026-12-10T04:34:58.900Z"
       },
       {
-        "id": "comment_5a49d1cf-4015-4a76-85b5-71573b8bffc4",
-        "authorId": "guest_f42e5a9e-5eb0-460c-ab68-292242e88d67",
-        "fp": "fp_2212ulay9fz",
-        "authorName": "asian",
-        "text": "am I right guys",
-        "createdAt": "2026-12-10T04:35:05.686Z"
-      },
-      {
         "id": "comment_820aa683-2f29-4dad-864b-d8cf8d407e4b",
         "authorId": "guest_ac204d8c-290d-4a72-a071-9bf1049e63f6",
         "fp": "fp_3yrat6bm45",

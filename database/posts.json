@@ -31,6 +31,14 @@
         "authorName": "ihateoliver",
         "text": "he's a freak rapist too",
         "createdAt": "2026-12-10T20:52:15.072Z"
+      },
+      {
+        "id": "comment_fd00522e-2d0a-4315-9d5c-7bdf953f8c47",
+        "authorId": "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "ihateoliver",
+        "text": "and a racist",
+        "createdAt": "2026-12-10T20:53:18.537Z"
       }
     ]
   },

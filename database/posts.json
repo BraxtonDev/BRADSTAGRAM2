@@ -824,7 +824,16 @@
       "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
       "guest_ac204d8c-290d-4a72-a071-9bf1049e63f6"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_e52ab3aa-4b8d-46cf-9051-ff019a58993f",
+        "authorId": "guest_c954047e-6b39-4ff1-9744-e67d1512c95d",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "otissery chicken",
+        "text": "don't stay awake for too lawg don go to bed I macuh cupa cofe fo yo he",
+        "createdAt": "2026-12-10T15:10:57.610Z"
+      }
+    ]
   },
   {
     "id": "post_c5b55459-3269-43ea-98ec-7b66fe9cb77d",

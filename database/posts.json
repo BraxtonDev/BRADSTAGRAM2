@@ -138,6 +138,14 @@
         "authorName": "ilona",
         "text": "huh",
         "createdAt": "2026-12-10T16:38:16.194Z"
+      },
+      {
+        "id": "comment_e64829b1-13b0-4b94-ad2e-69f19e5154d8",
+        "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
+        "fp": "fp_t4vq690tmp",
+        "authorName": "the green goon",
+        "text": "Ilona you should follow me",
+        "createdAt": "2026-12-10T17:22:14.612Z"
       }
     ]
   },

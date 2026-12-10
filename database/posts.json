@@ -13,7 +13,16 @@
     "createdAt": "2026-12-10T04:40:19.921Z",
     "expiresAt": "2026-12-25T04:40:19.921Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_bd762119-7d63-4633-ac89-e7b14459e90b",
+        "authorId": "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "OfficialEvilLucas",
+        "text": "Tell the big bjtb to make it impossible to follow george",
+        "createdAt": "2026-12-10T04:42:43.288Z"
+      }
+    ]
   },
   {
     "id": "post_eb9e49c8-74b1-41ad-a278-a01874e9bbe3",

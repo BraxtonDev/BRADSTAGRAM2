@@ -813,7 +813,8 @@
   "guest_eb1b8d0a-ca6b-4a46-95fe-cc5cdfdfc1fa": {
     "fp": "fp_2212ulay9fz",
     "following": [
-      "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295"
+      "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295",
+      "guest_81467896-6d71-4d3c-bab2-5cd771e564c8"
     ],
     "name": "Petrichor",
     "bio": ""

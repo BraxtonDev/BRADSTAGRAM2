@@ -76,6 +76,14 @@
         "authorName": "VerikirkenuienlyChad",
         "text": "no",
         "createdAt": "2026-12-10T18:15:32.781Z"
+      },
+      {
+        "id": "comment_d636fad5-303d-4758-b479-4150a84b7264",
+        "authorId": "guest_71f86e26-6637-43c6-9f3d-75c015dff81a",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "King Plug",
+        "text": "wat abt me?",
+        "createdAt": "2026-12-10T18:28:49.849Z"
       }
     ]
   },

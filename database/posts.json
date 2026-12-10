@@ -78,6 +78,14 @@
         "authorName": "VerikirkenuienlyChad",
         "text": "frfr",
         "createdAt": "2026-12-10T19:23:34.323Z"
+      },
+      {
+        "id": "comment_7eaba3ea-e696-4219-92c0-b3d533aa1ead",
+        "authorId": "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "BradGPT Official",
+        "text": "his device is banned and his account is deleted",
+        "createdAt": "2026-12-10T19:24:54.873Z"
       }
     ]
   },

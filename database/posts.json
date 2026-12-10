@@ -13,7 +13,16 @@
     "createdAt": "2026-12-10T17:31:01.998Z",
     "expiresAt": "2026-12-25T17:31:01.998Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_19bbd687-6291-4f75-a8be-324c44f6176c",
+        "authorId": "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "VerikirkenuienlyChad",
+        "text": "HAHAHAH jk rip sad",
+        "createdAt": "2026-12-10T17:37:34.280Z"
+      }
+    ]
   },
   {
     "id": "post_987ab863-f85e-4946-9b06-73664fc83981",

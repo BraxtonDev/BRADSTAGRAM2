@@ -16,7 +16,16 @@
       "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e",
       "guest_ac204d8c-290d-4a72-a071-9bf1049e63f6"
     ],
-    "comments": [],
+    "comments": [
+      {
+        "id": "comment_80daf6f0-b2ef-49a2-91a1-ce65e67425e5",
+        "authorId": "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "enfant français",
+        "text": "2",
+        "createdAt": "2026-12-10T04:58:15.958Z"
+      }
+    ],
     "editedAt": "2026-12-10T04:58:11.587Z"
   },
   {

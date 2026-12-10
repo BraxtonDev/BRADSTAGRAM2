@@ -21,6 +21,14 @@
         "authorName": "Probably not brad",
         "text": "OLIVER",
         "createdAt": "2026-12-10T22:42:18.884Z"
+      },
+      {
+        "id": "comment_c8b30ce8-06d2-4996-8e7e-b7f9034c1181",
+        "authorId": "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "OfficialEvilLucas",
+        "text": "Relax it wasn't Oliver. Bradley just deleted the posts because the servers were lagging.",
+        "createdAt": "2026-12-10T23:16:53.088Z"
       }
     ],
     "editedAt": "2026-12-10T22:40:44.560Z"

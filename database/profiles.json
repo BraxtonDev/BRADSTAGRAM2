@@ -882,7 +882,10 @@
     "name": "youaremine.net",
     "bio": "",
     "fp": "fp_anonymous",
-    "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1796846944378_cdxljy9.jpg"
+    "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1796846944378_cdxljy9.jpg",
+    "following": [
+      "guest_d7153ab8-c7a1-477e-9003-051a9acc8532"
+    ]
   },
   "guest_1bfd0ee6-b11c-4b5d-9e8f-b9287d7635ea": {
     "name": "julien and otis are hot",

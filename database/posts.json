@@ -3089,7 +3089,16 @@
       "guest_b284b8dd-e898-4e12-974e-7a836427f039",
       "guest_9235e78b-54cb-457b-b14c-86b7af8eec4f"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_b89db77a-4776-46b5-bfeb-0e7bc61314cb",
+        "authorId": "guest_f757dd09-0eaf-45c1-8acb-5f2df12c80a0",
+        "fp": "fp_16bujmg2o5p",
+        "authorName": "Ja keel",
+        "text": "Moses is hot",
+        "createdAt": "2026-12-10T21:38:14.666Z"
+      }
+    ]
   },
   {
     "id": "post_9c0abf0c-646a-4501-a44f-dd6f43916813",

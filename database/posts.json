@@ -13,7 +13,16 @@
     "createdAt": "2026-12-10T20:50:42.523Z",
     "expiresAt": "2026-12-25T20:50:42.523Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_22a566a9-35d6-4a88-a11e-42efce8501b6",
+        "authorId": "guest_f4ed3a14-66ad-48a3-ab2c-edf4f105dd29",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "period blood",
+        "text": "god I hate that bithc",
+        "createdAt": "2026-12-10T20:51:46.376Z"
+      }
+    ]
   },
   {
     "id": "post_2a8e82a5-3663-4a92-9c68-d1216142ee2c",

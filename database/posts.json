@@ -31,6 +31,14 @@
         "authorName": "King Plug",
         "text": "no",
         "createdAt": "2026-12-10T16:21:24.336Z"
+      },
+      {
+        "id": "comment_32f0c117-c9df-4b7b-a4d1-8feb66e685ef",
+        "authorId": "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "BradGPT Official",
+        "text": "I'm good",
+        "createdAt": "2026-12-10T16:34:37.846Z"
       }
     ]
   },

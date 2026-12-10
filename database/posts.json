@@ -29,7 +29,16 @@
     "createdAt": "2026-12-10T20:45:18.140Z",
     "expiresAt": "2026-12-25T20:45:18.140Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_966646d1-0adb-4fcd-a3fa-1bf39c25302f",
+        "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
+        "fp": "fp_t4vq690tmp",
+        "authorName": "the green goon",
+        "text": "bro you misspelled it you idiot",
+        "createdAt": "2026-12-10T20:46:18.823Z"
+      }
+    ]
   },
   {
     "id": "post_2529892d-e70c-442b-8f5a-2334c3facab8",

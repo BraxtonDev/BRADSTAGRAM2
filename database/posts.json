@@ -15,7 +15,16 @@
     "likes": [
       "guest_f4ed3a14-66ad-48a3-ab2c-edf4f105dd29"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_abe0ec07-a3f3-439a-a545-9dbc9420b475",
+        "authorId": "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "OfficialEvilLucas",
+        "text": "#ihate7thgraders",
+        "createdAt": "2026-12-10T02:39:20.816Z"
+      }
+    ]
   },
   {
     "id": "post_e0d726b3-3c38-4aa5-97e3-176bceaeac64",

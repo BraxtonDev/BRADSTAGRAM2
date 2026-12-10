@@ -13,7 +13,16 @@
     "createdAt": "2026-12-10T12:59:09.697Z",
     "expiresAt": "2026-12-25T12:59:09.697Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_a88d5f5e-cf18-4eea-82d6-4c8b3129f9a0",
+        "authorId": "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "BradGPT Official",
+        "text": "thats a whole incident now?",
+        "createdAt": "2026-12-10T14:32:08.385Z"
+      }
+    ]
   },
   {
     "id": "post_95e7bedc-fb20-4647-82f9-b2134ecbdfe1",

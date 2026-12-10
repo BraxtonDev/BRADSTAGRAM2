@@ -286,7 +286,16 @@
       "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
       "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e"
     ],
-    "comments": [],
+    "comments": [
+      {
+        "id": "comment_ee0ebcfe-2e35-4fcb-8fce-75942148a852",
+        "authorId": "guest_47fc61f1-0fbf-4b42-8455-2f0f79e518c2",
+        "fp": "fp_hwwajyut6n",
+        "authorName": "Finn's_#1Fan",
+        "text": "FINN NOTICE ME PLEASEEEEEEE",
+        "createdAt": "2026-12-10T14:23:03.306Z"
+      }
+    ],
     "editedAt": "2026-12-10T04:26:15.186Z"
   },
   {

@@ -13,16 +13,7 @@
     "createdAt": "2026-12-10T01:26:35.170Z",
     "expiresAt": "2026-12-25T01:26:35.170Z",
     "likes": [],
-    "comments": [
-      {
-        "id": "comment_324b3529-3be9-4587-8537-de74450c31a2",
-        "authorId": "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e",
-        "fp": "fp_2212ulay9fz",
-        "authorName": "Amelia69",
-        "text": "as an art student, I don't know",
-        "createdAt": "2026-12-10T01:27:46.765Z"
-      }
-    ]
+    "comments": []
   },
   {
     "id": "post_9bd0782b-e73e-4286-8e41-784ea0ec8baf",

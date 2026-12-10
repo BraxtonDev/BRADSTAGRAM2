@@ -13,7 +13,16 @@
     "createdAt": "2026-12-10T04:10:22.541Z",
     "expiresAt": "2026-12-25T04:10:22.541Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_0c866deb-7c17-4a22-950f-d06556f4fcbb",
+        "authorId": "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "OfficialEvilLucas",
+        "text": "WHO even are you bro",
+        "createdAt": "2026-12-10T04:11:35.119Z"
+      }
+    ]
   },
   {
     "id": "post_0495f78b-730b-4e5f-9c93-d2667827bb48",

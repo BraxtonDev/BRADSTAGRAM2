@@ -229,7 +229,10 @@
       "guest_46135b69-f6a9-42e3-b249-303724dadd99",
       "guest_71f86e26-6637-43c6-9f3d-75c015dff81a"
     ],
-    "frames": []
+    "frames": [
+      "emerald"
+    ],
+    "frame": "emerald"
   },
   "guest_de2876ea-9d4a-4493-9e3c-5a61f8104576": {
     "name": "PCdemon_X",

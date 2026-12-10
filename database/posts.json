@@ -33,7 +33,16 @@
     "likes": [
       "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_07e7e1d6-f399-478d-865e-4ab2f49c07bf",
+        "authorId": "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "OfficialEvilLucas",
+        "text": "That's just a sacrifice your gonna have to make if you want to play Minecraft on a Chromebook.",
+        "createdAt": "2026-12-10T02:38:08.799Z"
+      }
+    ]
   },
   {
     "id": "post_fd76908d-b20c-4bc1-9935-bc4893c34324",

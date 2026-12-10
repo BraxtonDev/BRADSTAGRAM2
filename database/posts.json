@@ -13,7 +13,16 @@
     "createdAt": "2026-12-10T15:13:29.860Z",
     "expiresAt": "2026-12-25T15:13:29.860Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_66db607c-b58a-4da6-9e72-31c73593f1a2",
+        "authorId": "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "enfant français",
+        "text": "appelez-les Ohio 67",
+        "createdAt": "2026-12-10T15:14:49.564Z"
+      }
+    ]
   },
   {
     "id": "post_2945a3fd-a473-4aef-b100-0942c96477ab",

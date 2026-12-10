@@ -13,7 +13,16 @@
     "createdAt": "2026-12-10T18:15:14.275Z",
     "expiresAt": "2026-12-25T18:15:14.275Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_9d52f352-24ba-4a8e-b0ff-aadc66d7ba3c",
+        "authorId": "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "VerikirkenuienlyChad",
+        "text": "what bro???",
+        "createdAt": "2026-12-10T18:15:27.292Z"
+      }
+    ]
   },
   {
     "id": "post_96c82844-d592-47b9-8948-22d7c56a594c",

@@ -1,5 +1,22 @@
 [
   {
+    "id": "post_b8ba9440-3af7-4e7f-90f4-ed11395b3c6b",
+    "authorId": "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e",
+    "authorName": "I hate the french",
+    "title": "",
+    "caption": "",
+    "imageUrl": "",
+    "videoUrl": "",
+    "fileUrl": "",
+    "fileName": "",
+    "fileSize": 0,
+    "createdAt": "2026-12-11T14:36:56.460Z",
+    "expiresAt": "2026-12-26T14:36:56.460Z",
+    "likes": [],
+    "comments": [],
+    "html": "<h1>Like my post for a cookie🍪</h1>\n<style>h1{color:blue}</style>\n<script>/* runs in a locked sandbox */</script>"
+  },
+  {
     "id": "post_e67773d7-1a88-43ea-8a4e-89c16df5926b",
     "authorId": "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e",
     "authorName": "I hate the french",

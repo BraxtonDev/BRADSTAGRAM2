@@ -24,15 +24,6 @@
         "text": "comment if you like farts (not including me)",
         "createdAt": "2026-12-11T18:22:09.775Z",
         "likes": []
-      },
-      {
-        "id": "comment_53f148a1-4001-47d9-9fc1-4d577d6049f3",
-        "authorId": "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e",
-        "authorName": "I hate the french",
-        "text": "@FEMSHIDOUGOON ew",
-        "createdAt": "2026-12-11T18:22:32.402Z",
-        "likes": [],
-        "replyTo": "i:comment_94840bdc-e687-421f-bc74-5440de21d7c3"
       }
     ],
     "html": "<h1>give me a dollar</h1>\n<style>h1{color:orange}</style>\n<script>/* runs in a locked sandbox */</script>",

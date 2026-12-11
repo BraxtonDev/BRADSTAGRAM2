@@ -34,7 +34,8 @@
         "likes": []
       }
     ],
-    "html": "<h1>give me a dollar</h1>\n<style>h1{color:orange}</style>\n<script>/* runs in a locked sandbox */</script>"
+    "html": "<h1>give me a dollar</h1>\n<style>h1{color:orange}</style>\n<script>/* runs in a locked sandbox */</script>",
+    "pinnedComment": "i:comment_9f9dd612-0ca8-475d-b06f-641fcceb36c8"
   },
   {
     "id": "post_0cbd4c5f-b785-4710-8dd0-607995727626",

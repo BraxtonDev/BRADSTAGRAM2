@@ -16,22 +16,6 @@
     "comments": []
   },
   {
-    "id": "post_5d473860-4313-42fe-a375-b5e8654c381b",
-    "authorId": "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0",
-    "fp": "fp_2212ulay9fz",
-    "authorName": "alien stage",
-    "caption": "",
-    "imageUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/post_1797005185223_geblh0o.jpg",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-11T16:06:27.006Z",
-    "expiresAt": "2026-12-26T16:06:27.006Z",
-    "likes": [],
-    "comments": []
-  },
-  {
     "id": "post_a02206a1-4186-4f7d-8185-c4c042971572",
     "authorId": "guest_07d74b31-8aa6-4dbb-9bd8-4c03b9aa2a69",
     "authorName": "Chaotic Good",

@@ -21,6 +21,14 @@
         "text": "still first tho :eyes:",
         "createdAt": "2026-12-11T19:58:17.420Z",
         "likes": []
+      },
+      {
+        "id": "comment_b400254b-a6bc-422e-95fd-c61db68ffa10",
+        "authorId": "guest_f4faba65-944e-499c-b700-6b4afc2324ee",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "mmsAI",
+        "text": "this is rigged",
+        "createdAt": "2026-12-11T19:58:41.739Z"
       }
     ]
   },

@@ -1,21 +1,5 @@
 [
   {
-    "id": "post_e4394b08-9713-4b3a-ba67-aecba4302e45",
-    "authorId": "guest_f5347aee-8b3e-443c-9a8d-8692e72793b9",
-    "authorName": "Guest",
-    "title": "",
-    "caption": "SHOUTOUT TO @FINN'S_#1FAN",
-    "imageUrl": "",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-11T15:01:29.533Z",
-    "expiresAt": "2026-12-26T15:01:29.533Z",
-    "likes": [],
-    "comments": []
-  },
-  {
     "id": "post_ec1bc967-7c19-435a-ab30-2e078b42f7a6",
     "authorId": "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
     "authorName": "BradGPT Official",

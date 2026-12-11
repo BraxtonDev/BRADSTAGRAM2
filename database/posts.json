@@ -50,7 +50,16 @@
     "likes": [
       "guest_f4faba65-944e-499c-b700-6b4afc2324ee"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_7a1692f3-c4a9-4fa3-bb1b-141b0c01868d",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "authorName": "OwenAI",
+        "text": "look at my comment below, also owenai itself is actually kind of trash (just wait for owenai boron trust)",
+        "createdAt": "2026-12-11T19:59:18.930Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_bfa1d561-864e-4aeb-8841-4b0014a6a627",

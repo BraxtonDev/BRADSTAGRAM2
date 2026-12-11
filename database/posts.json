@@ -3201,7 +3201,16 @@
       "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
       "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_4c03084b-8fb1-483b-a971-78532d96321f",
+        "authorId": "guest_4837f325-fb1b-44c2-8a35-6f36a94f63a4",
+        "fp": "fp_t4vq690tmp",
+        "authorName": "the_one_who_goons",
+        "text": ";)",
+        "createdAt": "2026-12-11T17:14:52.945Z"
+      }
+    ]
   },
   {
     "id": "post_afc8f584-a44e-4369-97a6-555f2306c9ba",

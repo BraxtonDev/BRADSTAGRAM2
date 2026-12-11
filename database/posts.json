@@ -20,7 +20,9 @@
         "authorName": "ilona",
         "text": "what",
         "createdAt": "2026-12-11T15:22:41.413Z",
-        "likes": []
+        "likes": [
+          "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e"
+        ]
       },
       {
         "id": "comment_e8e82c74-7df5-4cd8-b5f7-e2f68c050830",

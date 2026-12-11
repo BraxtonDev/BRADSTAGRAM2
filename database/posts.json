@@ -15,7 +15,16 @@
     "likes": [
       "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_4a3a45c1-1d34-4b3f-b39c-4eeede5f0e73",
+        "authorId": "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
+        "authorName": "VerikirkenuienlyChad",
+        "text": "no",
+        "createdAt": "2026-12-11T14:07:09.557Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_52f065c0-e310-43b4-9bb8-1dac8fb3946c",

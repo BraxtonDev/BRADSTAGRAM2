@@ -13,7 +13,16 @@
     "createdAt": "2026-12-11T15:11:44.180Z",
     "expiresAt": "2026-12-26T15:11:44.180Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_3ac7ef52-e537-4de6-b199-ab0182ed8d2c",
+        "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
+        "authorName": "the green goon",
+        "text": "also join my team!!",
+        "createdAt": "2026-12-11T15:12:12.682Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_2c9fdd90-59a2-4466-8250-6d59e2f36354",

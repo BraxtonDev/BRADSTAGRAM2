@@ -146,6 +146,14 @@
         "text": "what the crap",
         "createdAt": "2026-12-11T20:56:48.668Z",
         "likes": []
+      },
+      {
+        "id": "comment_f60492b0-05d1-4c45-9348-a8310c8fedfc",
+        "authorId": "guest_dd22649c-ea14-4c05-a466-4c947155252c",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Oliver D",
+        "text": "Photos are resized. Videos are compressed to 480p (up to 60 s). Files up to 10 MB.",
+        "createdAt": "2026-12-11T21:37:38.837Z"
       }
     ],
     "pinnedComment": "i:comment_7889d239-e268-4942-8bfd-a503f1fd7482"

@@ -737,7 +737,8 @@
     "createdAt": "2026-12-11T16:43:09.223Z",
     "expiresAt": "2026-12-26T16:43:09.223Z",
     "likes": [
-      "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b"
+      "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b",
+      "guest_0fa889b1-5b15-4c0f-bde0-5dfdbdf30ac6"
     ],
     "comments": [
       {

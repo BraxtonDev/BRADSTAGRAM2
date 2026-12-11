@@ -117,6 +117,15 @@
         "authorName": "mmsAI",
         "text": "oh yeah (I have an ai in the works *mmsAI)",
         "createdAt": "2026-12-11T20:03:22.151Z"
+      },
+      {
+        "id": "comment_8c0ab46a-5907-49c0-9a33-56da92f03fa4",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "authorName": "OwenAI",
+        "text": "@mmsAI yeah I really need to lock in with the crap store so I can work on owenai boron (it will be an actual llm btw)",
+        "createdAt": "2026-12-11T20:04:28.482Z",
+        "likes": [],
+        "replyTo": "i:comment_bff25787-f832-4995-8244-6318a8951610"
       }
     ]
   },

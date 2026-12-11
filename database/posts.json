@@ -202,6 +202,14 @@
         "text": "yes",
         "createdAt": "2026-12-11T16:52:29.794Z",
         "likes": []
+      },
+      {
+        "id": "comment_915beced-20f5-49f3-abb0-6c0948145ba0",
+        "authorId": "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
+        "authorName": "OfficialEvilLucas",
+        "text": "bro use a microphone",
+        "createdAt": "2026-12-11T17:42:18.844Z",
+        "likes": []
       }
     ]
   },

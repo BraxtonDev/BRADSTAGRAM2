@@ -668,16 +668,7 @@
       "guest_f4ed3a14-66ad-48a3-ab2c-edf4f105dd29",
       "guest_bd596037-c909-44fa-8e86-fafa4b98d712"
     ],
-    "comments": [
-      {
-        "id": "comment_3a9c0ae1-3413-4611-8d3d-90032c4d2295",
-        "authorId": "guest_f4ed3a14-66ad-48a3-ab2c-edf4f105dd29",
-        "authorName": "period blood",
-        "text": "something",
-        "createdAt": "2026-12-11T18:19:40.341Z",
-        "likes": []
-      }
-    ]
+    "comments": []
   },
   {
     "id": "post_6260471b-f9f1-4540-aa0e-f30b8990ba63",

@@ -32,6 +32,14 @@
         "text": "What is that ToT",
         "createdAt": "2026-12-11T15:24:14.848Z",
         "likes": []
+      },
+      {
+        "id": "comment_30a8e7e3-eb7a-4117-a010-78121e5cd84f",
+        "authorId": "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
+        "authorName": "BradGPT Official",
+        "text": "this is pinned until I unpin it so",
+        "createdAt": "2026-12-11T15:27:32.834Z",
+        "likes": []
       }
     ]
   },

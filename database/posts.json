@@ -3953,7 +3953,10 @@
         "fp": "fp_19vrf0wbrjs",
         "authorName": "asian",
         "text": "or like to see when people are active (so I can troll )",
-        "createdAt": "2026-12-11T04:32:22.680Z"
+        "createdAt": "2026-12-11T04:32:22.680Z",
+        "likes": [
+          "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2"
+        ]
       }
     ]
   },

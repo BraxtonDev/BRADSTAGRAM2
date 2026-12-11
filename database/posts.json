@@ -13,7 +13,16 @@
     "createdAt": "2026-12-11T00:53:24.994Z",
     "expiresAt": "2026-12-26T00:53:24.994Z",
     "likes": [],
-    "comments": [],
+    "comments": [
+      {
+        "id": "comment_71d71be1-3558-485d-8a85-d28eb3347e81",
+        "authorId": "guest_916868b2-dce2-4448-9229-ca78c1f63a16",
+        "fp": "fp_f9tb9d4klr",
+        "authorName": "Probably not brad",
+        "text": "pick and choose these are just suggestions.",
+        "createdAt": "2026-12-11T02:26:18.505Z"
+      }
+    ],
     "editedAt": "2026-12-11T02:25:04.880Z"
   },
   {

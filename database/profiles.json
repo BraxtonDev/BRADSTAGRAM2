@@ -759,7 +759,11 @@
       "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4"
     ],
     "nameRev": 1796926571911,
-    "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1796957500648_xb0547s.jpg"
+    "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1796957500648_xb0547s.jpg",
+    "frames": [
+      "elite"
+    ],
+    "frame": "elite"
   },
   "guest_0792dd29-e39c-4898-9c77-7bdf40771c75": {
     "name": "@BradcoinOfficial",

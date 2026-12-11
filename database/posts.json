@@ -90,7 +90,9 @@
     "fileSize": 0,
     "createdAt": "2026-12-11T22:30:34.280Z",
     "expiresAt": "2026-12-26T22:30:34.280Z",
-    "likes": [],
+    "likes": [
+      "guest_a2090939-1e40-40c1-a9e7-5f9860503821"
+    ],
     "comments": [],
     "editedAt": "2026-12-11T22:31:43.415Z"
   },

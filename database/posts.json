@@ -1,21 +1,5 @@
 [
   {
-    "id": "post_23fa82b5-8ffb-4156-aa1c-f5929af57a49",
-    "authorId": "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e",
-    "authorName": "I hate the french",
-    "title": "",
-    "caption": "<h1>give me a dollar</h1>\n<style>h1{color:orange}</style>\n<script>/* runs in a locked sandbox */</script>",
-    "imageUrl": "",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-11T18:20:50.021Z",
-    "expiresAt": "2026-12-26T18:20:50.021Z",
-    "likes": [],
-    "comments": []
-  },
-  {
     "id": "post_0cbd4c5f-b785-4710-8dd0-607995727626",
     "authorId": "guest_bd596037-c909-44fa-8e86-fafa4b98d712",
     "authorName": "FEMSHIDOUGOON",

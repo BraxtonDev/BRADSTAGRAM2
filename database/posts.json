@@ -13,7 +13,16 @@
     "createdAt": "2026-12-11T03:56:48.653Z",
     "expiresAt": "2026-12-26T03:56:48.653Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_1e051577-6584-4618-ab02-c93811db5612",
+        "authorId": "guest_954f9d9e-e048-4466-bde4-96ea59f96e64",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "THE_GAYmer",
+        "text": "im better",
+        "createdAt": "2026-12-11T03:57:10.040Z"
+      }
+    ]
   },
   {
     "id": "post_11e3b8ef-5421-434a-94f4-33fa78ff7acf",

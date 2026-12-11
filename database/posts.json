@@ -96,7 +96,16 @@
     "createdAt": "2026-12-11T16:25:22.124Z",
     "expiresAt": "2026-12-26T16:25:22.124Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_2c43a21f-9f97-4016-899f-ed55dbe0c10f",
+        "authorId": "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b",
+        "authorName": "ihateoliver",
+        "text": "we hate him because he's black",
+        "createdAt": "2026-12-11T16:34:56.669Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_e2e322c6-9504-4256-a362-e107ab276e49",

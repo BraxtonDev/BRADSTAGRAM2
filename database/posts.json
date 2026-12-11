@@ -25,14 +25,6 @@
         "likes": []
       },
       {
-        "id": "comment_b400254b-a6bc-422e-95fd-c61db68ffa10",
-        "authorId": "guest_f4faba65-944e-499c-b700-6b4afc2324ee",
-        "fp": "fp_2212ulay9fz",
-        "authorName": "mmsAI",
-        "text": "this is rigged",
-        "createdAt": "2026-12-11T19:58:41.739Z"
-      },
-      {
         "id": "comment_d1738e9c-0310-4252-a4cf-1cd46cded99b",
         "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
         "authorName": "the green goon",

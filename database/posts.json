@@ -109,6 +109,15 @@
         "text": "no",
         "createdAt": "2026-12-11T18:42:20.894Z",
         "likes": []
+      },
+      {
+        "id": "comment_58e1a5e0-e805-4656-987b-c995b836ff28",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "authorName": "OwenAI",
+        "text": "@BradGPTOfficial why not",
+        "createdAt": "2026-12-11T19:49:59.841Z",
+        "likes": [],
+        "replyTo": "i:comment_e82e718c-dd9a-42be-9e03-b6ad908d438c"
       }
     ]
   },

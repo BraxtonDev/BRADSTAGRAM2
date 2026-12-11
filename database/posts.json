@@ -71,6 +71,15 @@
         "likes": [
           "guest_f4ed3a14-66ad-48a3-ab2c-edf4f105dd29"
         ]
+      },
+      {
+        "id": "comment_3cd30f28-bc66-4e9c-b83e-a6e0734e5c40",
+        "authorId": "guest_f4ed3a14-66ad-48a3-ab2c-edf4f105dd29",
+        "authorName": "period blood",
+        "text": "@Ihatethefrench bet",
+        "createdAt": "2026-12-11T14:14:00.420Z",
+        "likes": [],
+        "replyTo": "i:comment_10607727-2137-4b86-9be1-609a220e6400"
       }
     ]
   },

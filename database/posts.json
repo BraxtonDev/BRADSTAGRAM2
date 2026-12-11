@@ -83,6 +83,14 @@
         "text": "who are you",
         "createdAt": "2026-12-11T20:54:10.147Z",
         "likes": []
+      },
+      {
+        "id": "comment_dddd2fca-7d5b-4998-b3d3-b1b249431d73",
+        "authorId": "guest_abf20ede-97dc-49f0-8363-7afed3ac65ac",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Yoourrrmommm",
+        "text": "boi if you don't getchoooo",
+        "createdAt": "2026-12-11T20:56:06.386Z"
       }
     ],
     "editedAt": "2026-12-11T20:50:35.437Z"

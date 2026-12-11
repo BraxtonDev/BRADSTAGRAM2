@@ -321,7 +321,9 @@
         "authorName": "period blood",
         "text": "@Sillyboyyyyyy legendary comment",
         "createdAt": "2026-12-11T18:03:34.777Z",
-        "likes": [],
+        "likes": [
+          "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e"
+        ],
         "replyTo": "i:comment_3d95f585-ea7b-4682-8245-c8c6ef74753d"
       }
     ],

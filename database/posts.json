@@ -29,7 +29,16 @@
     "createdAt": "2026-12-11T03:19:57.408Z",
     "expiresAt": "2026-12-26T03:19:57.408Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_ba65eb53-27a0-415d-862b-6647dd680ebf",
+        "authorId": "guest_b284b8dd-e898-4e12-974e-7a836427f039",
+        "fp": "fp_ifu13bcxsg",
+        "authorName": "uncle ekber (NICHE)",
+        "text": "bro this is amazing",
+        "createdAt": "2026-12-11T03:23:10.091Z"
+      }
+    ]
   },
   {
     "id": "post_18a709dc-376d-44b9-b58d-0c010b100116",

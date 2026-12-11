@@ -33,7 +33,16 @@
       "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e",
       "guest_f4ed3a14-66ad-48a3-ab2c-edf4f105dd29"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_55c780db-77e6-4dfb-8c58-cecb30bab0d4",
+        "authorId": "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e",
+        "authorName": "I hate the french",
+        "text": "like mine too",
+        "createdAt": "2026-12-11T14:13:58.883Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_7492ba25-b331-429f-bb75-bc89438e14f5",

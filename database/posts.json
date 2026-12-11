@@ -3577,6 +3577,14 @@
         "text": "I agree",
         "createdAt": "2026-12-11T19:54:22.197Z",
         "likes": []
+      },
+      {
+        "id": "comment_574dbeb9-0455-402f-93c1-8707c3af09bf",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "authorName": "OwenAI",
+        "text": "I might add a \"low quality\" tag to the crap store that only I can add (as well as ai slop) just for this",
+        "createdAt": "2026-12-11T19:55:00.124Z",
+        "likes": []
       }
     ]
   },

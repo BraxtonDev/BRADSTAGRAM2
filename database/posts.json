@@ -13,16 +13,7 @@
     "createdAt": "2026-12-11T22:30:34.280Z",
     "expiresAt": "2026-12-26T22:30:34.280Z",
     "likes": [],
-    "comments": [
-      {
-        "id": "comment_18cd5e27-c6f6-45ac-a6a3-2a4c1e0ba8b2",
-        "authorId": "guest_a2090939-1e40-40c1-a9e7-5f9860503821",
-        "fp": "fp_1yblpx1g7mi",
-        "authorName": "The Ragebaiter",
-        "text": "He Freaks You",
-        "createdAt": "2026-12-11T22:30:56.470Z"
-      }
-    ],
+    "comments": [],
     "editedAt": "2026-12-11T22:31:43.415Z"
   },
   {

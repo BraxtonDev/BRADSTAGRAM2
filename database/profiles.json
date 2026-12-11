@@ -765,9 +765,10 @@
     "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1796957500648_xb0547s.jpg",
     "frames": [
       "elite",
-      "christmas"
+      "christmas",
+      "winter"
     ],
-    "frame": "christmas"
+    "frame": "winter"
   },
   "guest_0792dd29-e39c-4898-9c77-7bdf40771c75": {
     "name": "@BradcoinOfficial",

@@ -13,7 +13,16 @@
     "createdAt": "2026-12-11T14:02:32.661Z",
     "expiresAt": "2026-12-26T14:02:32.661Z",
     "likes": [],
-    "comments": [],
+    "comments": [
+      {
+        "id": "comment_167f9236-12e1-45b2-bd7b-df6f5f31b002",
+        "authorId": "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "VerikirkenuienlyChad",
+        "text": "cool",
+        "createdAt": "2026-12-11T14:03:01.143Z"
+      }
+    ],
     "html": "<h1>Hello!</h1>\n<style>h1{color:crimson}</style>\n<script>/* runs in a locked sandbox */</script>"
   },
   {

@@ -212,7 +212,9 @@
         "authorName": "BradGPT Official",
         "text": "yo bro?",
         "createdAt": "2026-12-11T14:46:30.356Z",
-        "likes": []
+        "likes": [
+          "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4"
+        ]
       },
       {
         "id": "comment_03d82a54-b8a9-4298-8fc5-3967183337be",

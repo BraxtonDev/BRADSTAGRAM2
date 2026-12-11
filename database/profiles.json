@@ -628,7 +628,10 @@
   "guest_abf20ede-97dc-49f0-8363-7afed3ac65ac": {
     "name": "Yoourrrmommm",
     "bio": "wow",
-    "fp": "fp_3yrat6bm45"
+    "fp": "fp_3yrat6bm45",
+    "following": [
+      "guest_f4ed3a14-66ad-48a3-ab2c-edf4f105dd29"
+    ]
   },
   "guest_5ad9c9db-c138-4684-bc2c-31b1c23c7c48": {
     "fp": "fp_vr6vxwbtod",

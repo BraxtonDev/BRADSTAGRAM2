@@ -62,6 +62,14 @@
         "text": "lol rip",
         "createdAt": "2026-12-11T17:27:53.045Z",
         "likes": []
+      },
+      {
+        "id": "comment_6a317085-0e3e-409b-b10c-a7f5d3b5b6ba",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "authorName": "OwenAI",
+        "text": "me too why did this happen",
+        "createdAt": "2026-12-11T17:31:58.505Z",
+        "likes": []
       }
     ]
   },

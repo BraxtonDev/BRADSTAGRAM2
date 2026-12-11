@@ -1933,7 +1933,9 @@
         "authorName": "period blood",
         "text": "I was the final liker btw",
         "createdAt": "2026-12-11T16:39:49.656Z",
-        "likes": []
+        "likes": [
+          "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e"
+        ]
       }
     ],
     "pinnedComment": "i:comment_30a8e7e3-eb7a-4117-a010-78121e5cd84f"

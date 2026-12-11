@@ -136,16 +136,7 @@
     "createdAt": "2026-12-11T19:52:48.189Z",
     "expiresAt": "2026-12-26T19:52:48.189Z",
     "likes": [],
-    "comments": [
-      {
-        "id": "comment_9f7be121-4319-4f87-8936-6805d27dd495",
-        "authorId": "guest_f4faba65-944e-499c-b700-6b4afc2324ee",
-        "fp": "fp_2212ulay9fz",
-        "authorName": "mmsAI",
-        "text": "@OwenAI #justiceformms",
-        "createdAt": "2026-12-11T20:00:12.078Z"
-      }
-    ]
+    "comments": []
   },
   {
     "id": "post_85aace26-8bfe-41c2-a8ec-19170409a318",

@@ -81,7 +81,16 @@
     "createdAt": "2026-12-11T14:38:27.846Z",
     "expiresAt": "2026-12-26T14:38:27.846Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_c432c3fa-f263-46b4-b58d-8c748b945f5f",
+        "authorId": "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
+        "authorName": "BradGPT Official",
+        "text": "there might be a couple of technical problems in Bradstagram",
+        "createdAt": "2026-12-11T14:40:08.652Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_62975771-e80b-4194-90c3-b0bc98850a19",

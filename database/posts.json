@@ -70,7 +70,16 @@
     "createdAt": "2026-12-11T03:32:00.821Z",
     "expiresAt": "2026-12-26T03:32:00.821Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_c0fd6945-9581-4779-a6d9-cea350570e1c",
+        "authorId": "guest_46135b69-f6a9-42e3-b249-303724dadd99",
+        "fp": "fp_110xch3qo1y",
+        "authorName": "olivergptsucks",
+        "text": "i think you have the old version",
+        "createdAt": "2026-12-11T03:56:20.847Z"
+      }
+    ]
   },
   {
     "id": "post_ee29a80b-838f-470a-b14c-d00e6a042b7e",

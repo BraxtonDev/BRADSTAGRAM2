@@ -32,6 +32,14 @@
         "text": "comment if you like farts (not including me)",
         "createdAt": "2026-12-11T18:22:09.775Z",
         "likes": []
+      },
+      {
+        "id": "comment_5dc9641a-2be3-4fa8-800c-ccc2e49ae563",
+        "authorId": "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e",
+        "authorName": "Amelia69",
+        "text": "no :p",
+        "createdAt": "2026-12-11T18:22:24.184Z",
+        "likes": []
       }
     ],
     "html": "<h1>give me a dollar</h1>\n<style>h1{color:orange}</style>\n<script>/* runs in a locked sandbox */</script>",

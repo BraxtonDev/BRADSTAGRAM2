@@ -1008,6 +1008,9 @@
   "guest_954f9d9e-e048-4466-bde4-96ea59f96e64": {
     "name": "THE_GAYmer",
     "bio": "I YES I DELETED EVERYTHING",
-    "fp": "fp_3yrat6bm45"
+    "fp": "fp_3yrat6bm45",
+    "following": [
+      "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c"
+    ]
   }
 }

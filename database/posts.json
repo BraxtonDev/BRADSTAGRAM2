@@ -1769,7 +1769,10 @@
         "authorId": "guest_09c9d7ab-ef5f-42d5-a1ce-953e1fc1488e",
         "authorName": "Hamad Al Sandwich",
         "text": "yo",
-        "createdAt": "2026-12-02T16:21:02.583Z"
+        "createdAt": "2026-12-02T16:21:02.583Z",
+        "likes": [
+          "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4"
+        ]
       },
       {
         "id": "comment_f9367d54-26ab-4e53-852a-359e51b0ffd4",

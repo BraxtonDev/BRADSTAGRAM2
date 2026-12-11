@@ -1,23 +1,5 @@
 [
   {
-    "id": "post_48a48a70-5554-4223-85a6-63cb3457ba3e",
-    "authorId": "guest_0f79532b-68f3-425b-9789-973f7ee93a83",
-    "authorName": "ilona",
-    "title": "I just want money can someone like this post",
-    "caption": "",
-    "imageUrl": "",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-11T15:23:50.336Z",
-    "expiresAt": "2026-12-26T15:23:50.336Z",
-    "likes": [
-      "guest_c189644e-8330-494a-8923-c7b1bdd5169a"
-    ],
-    "comments": []
-  },
-  {
     "id": "post_8a8ec2f6-cd00-4642-9c44-950e52e6134a",
     "authorId": "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
     "authorName": "BradGPT Official",

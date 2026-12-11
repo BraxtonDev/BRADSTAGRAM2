@@ -16,7 +16,16 @@
       "guest_c189644e-8330-494a-8923-c7b1bdd5169a",
       "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_b9eec620-08a9-4052-a4d7-ec1198646f5f",
+        "authorId": "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e",
+        "authorName": "Amelia69",
+        "text": "OUUUU 👀",
+        "createdAt": "2026-12-11T15:48:57.519Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_d189fab8-9b3b-41bf-9bf7-79116c510c64",

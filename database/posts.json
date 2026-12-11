@@ -2868,7 +2868,9 @@
         "authorName": "period blood",
         "text": "I miss u too",
         "createdAt": "2026-12-11T14:12:24.034Z",
-        "likes": []
+        "likes": [
+          "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e"
+        ]
       }
     ]
   },

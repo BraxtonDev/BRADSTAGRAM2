@@ -35,7 +35,16 @@
       "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e",
       "guest_f4ed3a14-66ad-48a3-ab2c-edf4f105dd29"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_b314a2c4-5dbd-40df-81ad-9027ded48275",
+        "authorId": "guest_f4ed3a14-66ad-48a3-ab2c-edf4f105dd29",
+        "authorName": "period blood",
+        "text": "I miss u too",
+        "createdAt": "2026-12-11T14:12:24.034Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_dbc542c1-e6f8-4999-9c8d-3aec61f6d5aa",

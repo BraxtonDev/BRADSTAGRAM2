@@ -1064,6 +1064,9 @@
   "guest_0fa889b1-5b15-4c0f-bde0-5dfdbdf30ac6": {
     "name": "DrDoomie",
     "bio": "Pain? That is for lesser men.",
-    "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1797017356332_rtn9dit.jpg"
+    "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1797017356332_rtn9dit.jpg",
+    "following": [
+      "guest_f757dd09-0eaf-45c1-8acb-5f2df12c80a0"
+    ]
   }
 }

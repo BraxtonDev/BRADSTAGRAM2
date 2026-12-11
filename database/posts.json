@@ -3942,7 +3942,10 @@
         "fp": "fp_19vrf0wbrjs",
         "authorName": "asian",
         "text": "brad we need read receipts on the messages",
-        "createdAt": "2026-12-11T04:32:03.491Z"
+        "createdAt": "2026-12-11T04:32:03.491Z",
+        "likes": [
+          "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2"
+        ]
       },
       {
         "id": "comment_6eba23b0-7710-477b-9484-03bb72a2da96",

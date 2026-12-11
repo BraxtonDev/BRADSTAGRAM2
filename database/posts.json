@@ -1984,7 +1984,10 @@
         "fp": "fp_3yrat6bm45",
         "authorName": "Oliver D",
         "text": "my new home",
-        "createdAt": "2026-12-11T04:33:20.558Z"
+        "createdAt": "2026-12-11T04:33:20.558Z",
+        "likes": [
+          "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4"
+        ]
       }
     ],
     "keepUntil": "2027-01-03T22:46:45.817Z"

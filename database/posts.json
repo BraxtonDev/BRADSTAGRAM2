@@ -751,7 +751,16 @@
       "guest_c189644e-8330-494a-8923-c7b1bdd5169a",
       "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_79bef811-01d9-4aa1-a479-032bb29c0427",
+        "authorId": "guest_f42e5a9e-5eb0-460c-ab68-292242e88d67",
+        "fp": "fp_ca2tj9lodd",
+        "authorName": "asian",
+        "text": "straight cap",
+        "createdAt": "2026-12-11T17:46:41.594Z"
+      }
+    ]
   },
   {
     "id": "post_6cabf238-7331-494e-b297-53e57d703558",

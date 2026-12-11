@@ -13,7 +13,16 @@
     "createdAt": "2026-12-11T19:44:47.682Z",
     "expiresAt": "2026-12-26T19:44:47.682Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_767523c5-6f0a-41aa-ba6a-a63866ef7f3b",
+        "authorId": "guest_ede1e65d-a505-4957-8500-3dc5f2a04146",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": ":)",
+        "text": "What are the Amelia files T_T",
+        "createdAt": "2026-12-11T19:50:29.334Z"
+      }
+    ]
   },
   {
     "id": "post_4b1f5f90-ab78-4a63-9c18-1b34f7617762",

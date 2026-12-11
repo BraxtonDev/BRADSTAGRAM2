@@ -15,7 +15,16 @@
     "likes": [
       "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_2abf8064-d71f-4fbc-9e19-8faf8fb65124",
+        "authorId": "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
+        "authorName": "BradGPT Official",
+        "text": "nah",
+        "createdAt": "2026-12-11T17:03:57.288Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_93dacc33-a8db-4535-a505-78c8e1075036",

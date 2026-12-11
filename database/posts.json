@@ -21,6 +21,14 @@
         "text": "yo bro?",
         "createdAt": "2026-12-11T14:46:30.356Z",
         "likes": []
+      },
+      {
+        "id": "comment_03d82a54-b8a9-4298-8fc5-3967183337be",
+        "authorId": "guest_a4cc21b9-e4e0-4559-baa5-b0ebd503fdb2",
+        "authorName": "ihateoliveralt",
+        "text": "you dont have the brothourity #banoliverd",
+        "createdAt": "2026-12-11T14:47:37.789Z",
+        "likes": []
       }
     ]
   },

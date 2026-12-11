@@ -337,7 +337,16 @@
     "likes": [
       "guest_f4faba65-944e-499c-b700-6b4afc2324ee"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_8ce67960-8b74-431d-b035-3ddba8eb2f97",
+        "authorId": "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
+        "authorName": "BradGPT Official",
+        "text": "OH MY GOD IS THAT MMSAI",
+        "createdAt": "2026-12-11T20:55:34.645Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_e24db4e4-2e5d-40e7-9d74-cb05bd58303f",

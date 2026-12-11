@@ -901,7 +901,9 @@
     "bio": "I'm the dude in the photo",
     "fp": "fp_2212ulay9fz",
     "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1797019106308_mv9xju0.jpg",
-    "following": []
+    "following": [
+      "guest_d7153ab8-c7a1-477e-9003-051a9acc8532"
+    ]
   },
   "guest_d1a65b25-c416-4112-bed2-be2109cd0aff": {
     "fp": "fp_2212ulay9fz",

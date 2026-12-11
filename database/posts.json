@@ -15,7 +15,16 @@
     "likes": [
       "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_a5b48d09-3303-43c9-8fc5-08d3fe681652",
+        "authorId": "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "BradGPT Official",
+        "text": "a new game, group chats, and other stuff is coming",
+        "createdAt": "2026-12-11T00:34:20.105Z"
+      }
+    ]
   },
   {
     "id": "post_774c4550-feae-4c05-b30d-c989776b6222",

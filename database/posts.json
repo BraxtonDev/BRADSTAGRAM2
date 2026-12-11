@@ -518,6 +518,14 @@
         "authorName": "asian",
         "text": "brad we need read receipts on the messages",
         "createdAt": "2026-12-11T04:32:03.491Z"
+      },
+      {
+        "id": "comment_6eba23b0-7710-477b-9484-03bb72a2da96",
+        "authorId": "guest_f42e5a9e-5eb0-460c-ab68-292242e88d67",
+        "fp": "fp_19vrf0wbrjs",
+        "authorName": "asian",
+        "text": "or like to see when people are active (so I can troll )",
+        "createdAt": "2026-12-11T04:32:22.680Z"
       }
     ]
   },

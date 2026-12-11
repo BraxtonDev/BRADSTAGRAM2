@@ -39,6 +39,14 @@
         "text": "wait that's tuff",
         "createdAt": "2026-12-11T15:24:09.674Z",
         "likes": []
+      },
+      {
+        "id": "comment_84c76df2-4c1c-42e2-beec-1739b09b5588",
+        "authorId": "guest_c189644e-8330-494a-8923-c7b1bdd5169a",
+        "authorName": "August69",
+        "text": "What is that ToT",
+        "createdAt": "2026-12-11T15:24:14.848Z",
+        "likes": []
       }
     ]
   },

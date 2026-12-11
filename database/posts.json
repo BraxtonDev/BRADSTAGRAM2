@@ -56,7 +56,16 @@
     "likes": [
       "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_8c8c0478-b72c-4cad-b26b-1a0033ed080b",
+        "authorId": "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "I hate the french",
+        "text": "lol",
+        "createdAt": "2026-12-11T06:12:39.345Z"
+      }
+    ]
   },
   {
     "id": "post_2ba921cf-a02c-4e1b-a0e3-39d4e29291f4",

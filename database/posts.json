@@ -776,7 +776,16 @@
       "guest_0f79532b-68f3-425b-9789-973f7ee93a83",
       "guest_c189644e-8330-494a-8923-c7b1bdd5169a"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_803c20a9-e0df-492a-b0ef-cbfb049d384b",
+        "authorId": "guest_4837f325-fb1b-44c2-8a35-6f36a94f63a4",
+        "fp": "fp_t4vq690tmp",
+        "authorName": "the_one_who_goons",
+        "text": "me 2",
+        "createdAt": "2026-12-11T17:13:23.057Z"
+      }
+    ]
   },
   {
     "id": "post_0662cccb-a7fa-4799-bebf-6751ecdc1b06",

@@ -3995,6 +3995,14 @@
         "authorName": "Probably not brad",
         "text": "we cant do calls",
         "createdAt": "2026-12-11T03:49:48.195Z"
+      },
+      {
+        "id": "comment_b995fde7-90e5-4c4a-bf92-3eed519612ed",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "authorName": "OwenAI",
+        "text": "these are W (calls is technically actually doable but it would take up a lot of GitHub token usage)",
+        "createdAt": "2026-12-11T20:21:33.885Z",
+        "likes": []
       }
     ],
     "editedAt": "2026-12-11T02:38:14.721Z"

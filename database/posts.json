@@ -416,6 +416,15 @@
         "likes": [
           "guest_f4ed3a14-66ad-48a3-ab2c-edf4f105dd29"
         ]
+      },
+      {
+        "id": "comment_a0334e47-66c1-4879-abdf-bb80e9cc8e98",
+        "authorId": "guest_f4ed3a14-66ad-48a3-ab2c-edf4f105dd29",
+        "authorName": "period blood",
+        "text": "@BradGPTOfficial oka bradly",
+        "createdAt": "2026-12-11T18:05:00.497Z",
+        "likes": [],
+        "replyTo": "i:comment_ffa86402-219b-4bd9-ae3e-22f9d6945b94"
       }
     ]
   },

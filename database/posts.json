@@ -55,7 +55,16 @@
     "likes": [
       "guest_f4ed3a14-66ad-48a3-ab2c-edf4f105dd29"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_cccec45e-c7cc-4a49-95d9-f9de768b3c91",
+        "authorId": "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
+        "authorName": "VerikirkenuienlyChad",
+        "text": "yo  what????",
+        "createdAt": "2026-12-11T18:15:26.901Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_194f7212-bb22-455c-a263-01d9f1d33eca",

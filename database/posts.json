@@ -157,7 +157,16 @@
     "likes": [
       "guest_c189644e-8330-494a-8923-c7b1bdd5169a"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_40c31ad2-4a08-4c52-883f-07cd7c14265f",
+        "authorId": "guest_7ba8c322-6986-4eef-a1c7-3dfcff5809ee",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "cha0s_",
+        "text": "#1 yaoi fan fr",
+        "createdAt": "2026-12-11T16:26:01.160Z"
+      }
+    ]
   },
   {
     "id": "post_8a551bc4-d490-43c8-b30c-04b44136d929",

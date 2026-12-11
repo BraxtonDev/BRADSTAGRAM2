@@ -1,0 +1,24 @@
+{
+  "announcement": {
+    "text": "",
+    "level": "info",
+    "id": ""
+  },
+  "flags": {
+    "posting": true,
+    "comments": true,
+    "dms": true,
+    "games": true,
+    "chess": true,
+    "readOnly": false
+  },
+  "limits": {
+    "rateCount": 5,
+    "rateWindowMin": 30,
+    "lifetimeDays": 15
+  },
+  "wordFilter": [],
+  "pinnedPostIds": [],
+  "officialName": "Bradstagram",
+  "updatedAt": "2026-12-11T03:39:28.155Z"
+}

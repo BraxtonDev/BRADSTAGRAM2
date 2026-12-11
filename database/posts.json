@@ -43,7 +43,16 @@
       "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e",
       "guest_f4ed3a14-66ad-48a3-ab2c-edf4f105dd29"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_172f2255-de83-411b-8844-e3b6262562fc",
+        "authorId": "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "VerikirkenuienlyChad",
+        "text": "no",
+        "createdAt": "2026-12-11T14:03:06.090Z"
+      }
+    ]
   },
   {
     "id": "post_2c76d51a-32cb-401a-a864-015bacb1e586",

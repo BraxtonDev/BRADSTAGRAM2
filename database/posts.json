@@ -45,7 +45,16 @@
     "createdAt": "2026-12-11T19:54:59.349Z",
     "expiresAt": "2026-12-26T19:54:59.349Z",
     "likes": [],
-    "comments": [],
+    "comments": [
+      {
+        "id": "comment_a5fe18bc-b639-4af8-9de0-b06e30faf64a",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "authorName": "OwenAI",
+        "text": "I feel your pain. however, do not worry. this will all be possible once the crap store is created",
+        "createdAt": "2026-12-11T19:55:48.531Z",
+        "likes": []
+      }
+    ],
     "editedAt": "2026-12-11T19:55:46.649Z"
   },
   {

@@ -40,7 +40,16 @@
     "likes": [
       "guest_6c3cd9a8-a88d-4ba0-bd1d-dc32ae22b665"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_93abaeba-2b6f-4a69-a653-05eae866b1c7",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "authorName": "OwenAI",
+        "text": "hello benjamin",
+        "createdAt": "2026-12-11T20:56:23.203Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_0106e2dd-50c0-4e98-aa58-bbe8d1eccb7e",

@@ -13,7 +13,16 @@
     "createdAt": "2026-12-11T22:43:04.444Z",
     "expiresAt": "2026-12-26T22:43:04.444Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_3f992851-b69c-4b67-bdbb-3c35df9a7b58",
+        "authorId": "guest_4837f325-fb1b-44c2-8a35-6f36a94f63a4",
+        "fp": "fp_t4vq690tmp",
+        "authorName": "the_one_who_goons",
+        "text": ";)",
+        "createdAt": "2026-12-11T22:45:14.568Z"
+      }
+    ]
   },
   {
     "id": "post_2f43d170-9d41-4b7b-ba2d-8580090f4366",

@@ -104,7 +104,16 @@
     "likes": [
       "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_b994575a-1fdf-4ba4-8880-0938c69d5837",
+        "authorId": "guest_c189644e-8330-494a-8923-c7b1bdd5169a",
+        "authorName": "August69",
+        "text": "Genuinley me",
+        "createdAt": "2026-12-11T15:23:50.239Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_6eb31980-3f7d-4b9d-b57e-b63640877be0",

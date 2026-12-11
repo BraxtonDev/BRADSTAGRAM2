@@ -39,6 +39,14 @@
         "likes": [
           "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e"
         ]
+      },
+      {
+        "id": "comment_3faeb912-f507-4ec5-86f0-3e6c4df19ded",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "authorName": "OwenAI",
+        "text": "what the crap",
+        "createdAt": "2026-12-11T20:56:48.668Z",
+        "likes": []
       }
     ],
     "pinnedComment": "i:comment_7889d239-e268-4942-8bfd-a503f1fd7482"

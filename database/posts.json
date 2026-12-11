@@ -13,7 +13,16 @@
     "createdAt": "2026-12-11T19:24:24.457Z",
     "expiresAt": "2026-12-26T19:24:24.457Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_b8020291-0d8c-4dbd-928e-477e0bd50348",
+        "authorId": "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Crincle_Waffle2",
+        "text": "IM NOT A FEMBOY!!",
+        "createdAt": "2026-12-11T19:24:48.208Z"
+      }
+    ]
   },
   {
     "id": "post_db06450e-847e-4fca-aae9-47f052d179e4",

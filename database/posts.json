@@ -306,7 +306,9 @@
         "authorName": "BradGPT Official",
         "text": "no",
         "createdAt": "2026-12-11T18:42:20.894Z",
-        "likes": []
+        "likes": [
+          "guest_f4ed3a14-66ad-48a3-ab2c-edf4f105dd29"
+        ]
       },
       {
         "id": "comment_58e1a5e0-e805-4656-987b-c995b836ff28",

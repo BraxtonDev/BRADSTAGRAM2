@@ -41,7 +41,9 @@
         "authorName": "BradGPT Official",
         "text": "I will",
         "createdAt": "2026-12-11T14:28:35.099Z",
-        "likes": []
+        "likes": [
+          "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4"
+        ]
       }
     ]
   },

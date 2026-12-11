@@ -38,6 +38,15 @@
         "authorName": "Ja keel",
         "text": "Can I sign up? #releasetheameliafiles",
         "createdAt": "2026-12-11T17:32:17.189Z"
+      },
+      {
+        "id": "comment_f73351ac-cbef-411b-8469-3da4d36e035f",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "authorName": "OwenAI",
+        "text": "@Jakeel yeah but only if you want to publish an app, here is the form https://forms.gle/4ouBQ1GWGkREqfNk7",
+        "createdAt": "2026-12-11T17:33:29.113Z",
+        "likes": [],
+        "replyTo": "i:comment_d590b805-4b96-461d-8e4d-cbaf2b9e1ba8"
       }
     ]
   },

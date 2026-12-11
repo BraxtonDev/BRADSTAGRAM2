@@ -13,7 +13,16 @@
     "createdAt": "2026-12-11T15:22:24.566Z",
     "expiresAt": "2026-12-26T15:22:24.566Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_ba18cfa0-8cd9-41a7-8c85-1c925bd89f42",
+        "authorId": "guest_0f79532b-68f3-425b-9789-973f7ee93a83",
+        "authorName": "ilona",
+        "text": "what",
+        "createdAt": "2026-12-11T15:22:41.413Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_c96ac439-7473-4739-bfed-1237b0a0c639",

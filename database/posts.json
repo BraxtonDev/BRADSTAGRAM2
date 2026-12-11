@@ -78,7 +78,9 @@
         "authorName": "BradGPT Official",
         "text": "this is pinned until I unpin it so",
         "createdAt": "2026-12-11T15:27:32.834Z",
-        "likes": []
+        "likes": [
+          "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4"
+        ]
       }
     ]
   },

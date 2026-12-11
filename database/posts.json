@@ -162,6 +162,14 @@
         "authorName": "THE King Plug",
         "text": "i think this is will",
         "createdAt": "2026-12-10T23:38:05.722Z"
+      },
+      {
+        "id": "comment_11e5a598-71f2-41b1-bfea-ff26e0bc14e9",
+        "authorId": "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "BradGPT Official",
+        "text": "i'm not even joking I didn't do that... it was probably the expiration date tho",
+        "createdAt": "2026-12-11T00:25:46.293Z"
       }
     ],
     "editedAt": "2026-12-10T22:40:44.560Z"

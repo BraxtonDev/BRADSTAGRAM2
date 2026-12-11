@@ -162,6 +162,14 @@
         "authorName": "Probably not brad",
         "text": "also make a see more button for comments",
         "createdAt": "2026-12-11T00:47:48.055Z"
+      },
+      {
+        "id": "comment_4c0a85f3-2be5-4bbf-b17a-30a1338721d3",
+        "authorId": "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "Amelia69",
+        "text": "being able to like comments would be cool too",
+        "createdAt": "2026-12-11T01:45:11.455Z"
       }
     ]
   },

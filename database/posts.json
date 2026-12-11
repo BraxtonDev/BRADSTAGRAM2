@@ -36,47 +36,6 @@
     ]
   },
   {
-    "id": "post_3a24300b-9998-471a-a31b-d55c20529f6a",
-    "authorId": "guest_c189644e-8330-494a-8923-c7b1bdd5169a",
-    "authorName": "August69",
-    "title": "REALEASE THE AMELIA FILES",
-    "caption": "#releasetheameliafiles #releasethefiles @Amelia69",
-    "imageUrl": "",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-11T15:22:24.566Z",
-    "expiresAt": "2026-12-26T15:22:24.566Z",
-    "likes": [
-      "guest_c189644e-8330-494a-8923-c7b1bdd5169a",
-      "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
-      "guest_0f79532b-68f3-425b-9789-973f7ee93a83",
-      "guest_fea25cc5-e907-4efb-a1a1-e24c92c107ae"
-    ],
-    "comments": [
-      {
-        "id": "comment_ba18cfa0-8cd9-41a7-8c85-1c925bd89f42",
-        "authorId": "guest_0f79532b-68f3-425b-9789-973f7ee93a83",
-        "authorName": "ilona",
-        "text": "what",
-        "createdAt": "2026-12-11T15:22:41.413Z",
-        "likes": [
-          "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e",
-          "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4"
-        ]
-      },
-      {
-        "id": "comment_e8e82c74-7df5-4cd8-b5f7-e2f68c050830",
-        "authorId": "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e",
-        "authorName": "Amelia69",
-        "text": "damn.....",
-        "createdAt": "2026-12-11T15:23:10.559Z",
-        "likes": []
-      }
-    ]
-  },
-  {
     "id": "post_c96ac439-7473-4739-bfed-1237b0a0c639",
     "authorId": "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e",
     "authorName": "Amelia69",

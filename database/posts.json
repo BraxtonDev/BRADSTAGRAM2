@@ -13,7 +13,16 @@
     "createdAt": "2026-12-11T00:36:39.920Z",
     "expiresAt": "2026-12-26T00:36:39.920Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_2c33f02e-ac80-4079-8da3-abe950f68c4b",
+        "authorId": "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "BradGPT Official",
+        "text": "WHO even are you",
+        "createdAt": "2026-12-11T00:37:23.378Z"
+      }
+    ]
   },
   {
     "id": "post_bb7794fb-1547-480a-8696-7a397b8ad943",

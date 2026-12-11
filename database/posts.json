@@ -24,6 +24,14 @@
         "text": "lalalal",
         "createdAt": "2026-12-11T18:21:49.637Z",
         "likes": []
+      },
+      {
+        "id": "comment_9f9dd612-0ca8-475d-b06f-641fcceb36c8",
+        "authorId": "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e",
+        "authorName": "I hate the french",
+        "text": "comment if you like farts (not including me)",
+        "createdAt": "2026-12-11T18:22:09.775Z",
+        "likes": []
       }
     ],
     "html": "<h1>give me a dollar</h1>\n<style>h1{color:orange}</style>\n<script>/* runs in a locked sandbox */</script>"

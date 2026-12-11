@@ -31,7 +31,16 @@
     "createdAt": "2026-12-11T15:23:43.399Z",
     "expiresAt": "2026-12-26T15:23:43.399Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_4d54ceed-0fa3-4950-9092-cbed57080bc3",
+        "authorId": "guest_0f79532b-68f3-425b-9789-973f7ee93a83",
+        "authorName": "ilona",
+        "text": "wait that's tuff",
+        "createdAt": "2026-12-11T15:24:09.674Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_3a24300b-9998-471a-a31b-d55c20529f6a",

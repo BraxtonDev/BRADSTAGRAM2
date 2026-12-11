@@ -3209,6 +3209,14 @@
         "authorName": "the_one_who_goons",
         "text": ";)",
         "createdAt": "2026-12-11T17:14:52.945Z"
+      },
+      {
+        "id": "comment_25b8ebbb-87f3-4325-a250-49dcffcde9fa",
+        "authorId": "guest_4837f325-fb1b-44c2-8a35-6f36a94f63a4",
+        "fp": "fp_t4vq690tmp",
+        "authorName": "the_one_who_goons",
+        "text": "r u sure",
+        "createdAt": "2026-12-11T17:15:07.152Z"
       }
     ]
   },

@@ -1,5 +1,21 @@
 [
   {
+    "id": "post_8a8ec2f6-cd00-4642-9c44-950e52e6134a",
+    "authorId": "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
+    "authorName": "BradGPT Official",
+    "title": "GIF Support",
+    "caption": "we have GIF support btw",
+    "imageUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/post_1797002621349_xvrk0a0.gif",
+    "videoUrl": "",
+    "fileUrl": "",
+    "fileName": "",
+    "fileSize": 0,
+    "createdAt": "2026-12-11T15:23:43.399Z",
+    "expiresAt": "2026-12-26T15:23:43.399Z",
+    "likes": [],
+    "comments": []
+  },
+  {
     "id": "post_3a24300b-9998-471a-a31b-d55c20529f6a",
     "authorId": "guest_c189644e-8330-494a-8923-c7b1bdd5169a",
     "authorName": "August69",

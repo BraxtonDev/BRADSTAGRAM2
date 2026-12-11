@@ -46,7 +46,9 @@
         "authorName": "I hate the french",
         "text": "This is disgusting",
         "createdAt": "2026-12-11T20:57:13.508Z",
-        "likes": []
+        "likes": [
+          "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2"
+        ]
       },
       {
         "id": "comment_06158f69-210e-4acd-a11b-bfda098ee9c2",

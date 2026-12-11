@@ -40,7 +40,9 @@
         "authorName": "Amelia69",
         "text": "who does it think it is ts is so funny 😭",
         "createdAt": "2026-12-11T23:41:56.868Z",
-        "likes": [],
+        "likes": [
+          "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e"
+        ],
         "editedAt": "2026-12-11T23:42:45.609Z"
       }
     ]

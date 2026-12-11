@@ -68,6 +68,15 @@
         "authorName": "Sillyboyyyyyy",
         "text": "dihhhhhhhhhhhhhhhh",
         "createdAt": "2026-12-11T17:51:09.946Z"
+      },
+      {
+        "id": "comment_069add1e-ab61-47d0-8c8b-231e671c254b",
+        "authorId": "guest_f4ed3a14-66ad-48a3-ab2c-edf4f105dd29",
+        "authorName": "period blood",
+        "text": "@Sillyboyyyyyy legendary comment",
+        "createdAt": "2026-12-11T18:03:34.777Z",
+        "likes": [],
+        "replyTo": "i:comment_3d95f585-ea7b-4682-8245-c8c6ef74753d"
       }
     ],
     "pinnedComment": "i:comment_3d95f585-ea7b-4682-8245-c8c6ef74753d"

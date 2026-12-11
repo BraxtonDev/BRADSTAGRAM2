@@ -16,7 +16,16 @@
       "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
       "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_b5968deb-e3a1-4216-b368-ee1482199417",
+        "authorId": "guest_f757dd09-0eaf-45c1-8acb-5f2df12c80a0",
+        "fp": "fp_16bujmg2o5p",
+        "authorName": "Ja keel",
+        "text": "What is that? #releasetheameliafiles",
+        "createdAt": "2026-12-11T21:37:46.280Z"
+      }
+    ]
   },
   {
     "id": "post_ad4950dc-070a-4bf9-a61c-a406681e7f47",

@@ -13,7 +13,16 @@
     "createdAt": "2026-12-11T00:08:56.601Z",
     "expiresAt": "2026-12-26T00:08:56.601Z",
     "likes": [],
-    "comments": [],
+    "comments": [
+      {
+        "id": "comment_e78cf02c-ad00-46d1-9648-ed0bf25284d2",
+        "authorId": "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "OfficialEvilLucas",
+        "text": "#banbanyon",
+        "createdAt": "2026-12-11T00:14:15.157Z"
+      }
+    ],
     "editedAt": "2026-12-11T00:10:43.342Z"
   },
   {

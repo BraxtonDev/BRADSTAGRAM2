@@ -969,6 +969,14 @@
         "text": "bro use a microphone",
         "createdAt": "2026-12-11T17:42:18.844Z",
         "likes": []
+      },
+      {
+        "id": "comment_bdabddd2-b2cd-427c-97db-cfb84d62c41e",
+        "authorId": "guest_ede1e65d-a505-4957-8500-3dc5f2a04146",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": ":)",
+        "text": "WTH are you doing",
+        "createdAt": "2026-12-11T20:02:53.843Z"
       }
     ]
   },

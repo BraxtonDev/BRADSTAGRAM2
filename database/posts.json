@@ -34,7 +34,16 @@
       "guest_f4ed3a14-66ad-48a3-ab2c-edf4f105dd29",
       "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_10607727-2137-4b86-9be1-609a220e6400",
+        "authorId": "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e",
+        "authorName": "I hate the french",
+        "text": "Only if you like mine too",
+        "createdAt": "2026-12-11T14:13:44.953Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_3073d006-c4b2-451b-94e3-3c025512332b",

@@ -30,16 +30,7 @@
     "createdAt": "2026-12-11T17:31:08.917Z",
     "expiresAt": "2026-12-26T17:31:08.917Z",
     "likes": [],
-    "comments": [
-      {
-        "id": "comment_aa923574-23c4-4a08-8a6a-366ceda24df3",
-        "authorId": "guest_f757dd09-0eaf-45c1-8acb-5f2df12c80a0",
-        "fp": "fp_16bujmg2o5p",
-        "authorName": "Ja keel",
-        "text": "Can I sign up?",
-        "createdAt": "2026-12-11T17:31:52.135Z"
-      }
-    ]
+    "comments": []
   },
   {
     "id": "post_b8ac54b9-a629-4ef2-94fa-b2c438685bc2",

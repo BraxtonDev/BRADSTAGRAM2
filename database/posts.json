@@ -43,7 +43,16 @@
       "guest_a4cc21b9-e4e0-4559-baa5-b0ebd503fdb2",
       "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_9441662b-6515-44bb-b92d-7901578f1d00",
+        "authorId": "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
+        "authorName": "BradGPT Official",
+        "text": "nah bro",
+        "createdAt": "2026-12-11T15:01:41.184Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_20978665-dad6-4053-adf3-4fa31da8acf0",

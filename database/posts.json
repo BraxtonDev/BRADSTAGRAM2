@@ -68,7 +68,9 @@
         "authorName": "I hate the french",
         "text": "Only if you like mine too",
         "createdAt": "2026-12-11T14:13:44.953Z",
-        "likes": []
+        "likes": [
+          "guest_f4ed3a14-66ad-48a3-ab2c-edf4f105dd29"
+        ]
       }
     ]
   },

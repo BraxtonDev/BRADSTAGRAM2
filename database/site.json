@@ -18,7 +18,9 @@
     "lifetimeDays": 15
   },
   "wordFilter": [],
-  "pinnedPostIds": [],
+  "pinnedPostIds": [
+    "post_8a8ec2f6-cd00-4642-9c44-950e52e6134a"
+  ],
   "officialName": "Bradstagram",
-  "updatedAt": "2026-12-11T03:39:28.155Z"
+  "updatedAt": "2026-12-11T15:24:57.232Z"
 }

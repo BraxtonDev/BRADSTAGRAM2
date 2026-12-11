@@ -745,8 +745,8 @@
     "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1796684740757_pm8zfie.jpg"
   },
   "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e": {
-    "name": "I don't like the french",
-    "bio": "I hate french people",
+    "name": "I hate the french",
+    "bio": "I hate the french",
     "fp": "fp_2212ulay9fz",
     "following": [
       "guest_6c3cd9a8-a88d-4ba0-bd1d-dc32ae22b665",
@@ -754,7 +754,8 @@
       "guest_9235e78b-54cb-457b-b14c-86b7af8eec4f",
       "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4"
     ],
-    "nameRev": 1796926571911
+    "nameRev": 1796926571911,
+    "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1796957387528_2zlxspu.jpg"
   },
   "guest_0792dd29-e39c-4898-9c77-7bdf40771c75": {
     "name": "@BradcoinOfficial",

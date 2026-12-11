@@ -13,7 +13,16 @@
     "createdAt": "2026-12-11T04:40:55.585Z",
     "expiresAt": "2026-12-26T04:40:55.585Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_37652801-4565-4fd7-bc6e-556fab084304",
+        "authorId": "guest_46135b69-f6a9-42e3-b249-303724dadd99",
+        "fp": "fp_110xch3qo1y",
+        "authorName": "olivergptsucks",
+        "text": "fuh no #banoliverd",
+        "createdAt": "2026-12-11T04:42:00.266Z"
+      }
+    ]
   },
   {
     "id": "post_5a1e3ed8-18a3-4e48-87f5-2e4977047463",

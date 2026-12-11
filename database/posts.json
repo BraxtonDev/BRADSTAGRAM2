@@ -13,7 +13,16 @@
     "createdAt": "2026-12-11T23:24:05.699Z",
     "expiresAt": "2026-12-26T23:24:05.699Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_d654170c-6eb6-434b-9ebc-8a54bf1121c5",
+        "authorId": "guest_a2090939-1e40-40c1-a9e7-5f9860503821",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "The Ragebaiter",
+        "text": "So True",
+        "createdAt": "2026-12-11T23:24:22.574Z"
+      }
+    ]
   },
   {
     "id": "post_99e1e2dc-e9bd-4218-af57-647fe8887966",

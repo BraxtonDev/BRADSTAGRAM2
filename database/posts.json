@@ -16,7 +16,16 @@
       "guest_f4ed3a14-66ad-48a3-ab2c-edf4f105dd29",
       "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_2ca95240-7143-466a-8ef3-237a965aecea",
+        "authorId": "guest_f4ed3a14-66ad-48a3-ab2c-edf4f105dd29",
+        "authorName": "period blood",
+        "text": "o fucking k",
+        "createdAt": "2026-12-11T18:34:14.815Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_381c1038-6a7f-4003-a8a7-0971c95c37ee",

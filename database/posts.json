@@ -409,6 +409,14 @@
           "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4"
         ],
         "editedAt": "2026-12-11T15:48:44.974Z"
+      },
+      {
+        "id": "comment_93dd4088-1e60-43b8-a9e2-f0d89b31d2b0",
+        "authorId": "guest_f4ed3a14-66ad-48a3-ab2c-edf4f105dd29",
+        "authorName": "period blood",
+        "text": "I was the final liker btw",
+        "createdAt": "2026-12-11T16:39:49.656Z",
+        "likes": []
       }
     ],
     "pinnedComment": "i:comment_30a8e7e3-eb7a-4117-a010-78121e5cd84f"

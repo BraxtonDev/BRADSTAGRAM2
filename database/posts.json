@@ -13,7 +13,16 @@
     "createdAt": "2026-12-11T20:22:19.731Z",
     "expiresAt": "2026-12-26T20:22:19.731Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_48fb295d-fb04-49ee-9607-5aae076cdba2",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "authorName": "OwenAI",
+        "text": "#Lmao",
+        "createdAt": "2026-12-11T20:24:04.617Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_7d867c4b-62f1-4b1f-8221-58d990098fdd",

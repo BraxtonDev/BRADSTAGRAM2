@@ -45,7 +45,16 @@
     "createdAt": "2026-12-11T03:33:21.150Z",
     "expiresAt": "2026-12-26T03:33:21.150Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_6bb37df9-d5bf-43fc-b045-6a99b87cac25",
+        "authorId": "guest_46135b69-f6a9-42e3-b249-303724dadd99",
+        "fp": "fp_110xch3qo1y",
+        "authorName": "olivergptsucks",
+        "text": "again?",
+        "createdAt": "2026-12-11T03:55:52.155Z"
+      }
+    ]
   },
   {
     "id": "post_d48ae4da-887c-4e3d-b871-3bc3cab2a2ab",

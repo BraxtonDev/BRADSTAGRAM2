@@ -180,9 +180,7 @@
     "fileSize": 0,
     "createdAt": "2026-12-11T14:20:42.171Z",
     "expiresAt": "2026-12-26T14:20:42.171Z",
-    "likes": [
-      "guest_f5c7acfc-2ab7-44c8-9236-9239365c1cf9"
-    ],
+    "likes": [],
     "comments": [],
     "html": "<h1>Like my post for a cookie!</h1>\n<style>h1{color:blue}</style>\n<script>/* runs in a locked sandbox */</script>"
   },

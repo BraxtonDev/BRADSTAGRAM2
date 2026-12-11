@@ -20,7 +20,9 @@
         "authorName": "I hate the french",
         "text": "Add a comment...",
         "createdAt": "2026-12-11T20:56:16.262Z",
-        "likes": []
+        "likes": [
+          "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e"
+        ]
       }
     ],
     "pinnedComment": "i:comment_7889d239-e268-4942-8bfd-a503f1fd7482"

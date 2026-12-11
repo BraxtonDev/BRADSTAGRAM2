@@ -147,11 +147,12 @@
         "id": "comment_30a8e7e3-eb7a-4117-a010-78121e5cd84f",
         "authorId": "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
         "authorName": "BradGPT Official",
-        "text": "this is pinned until I unpin it so",
+        "text": "THIS IS PINNED UNTIL IT GETS 5 LIKES",
         "createdAt": "2026-12-11T15:27:32.834Z",
         "likes": [
           "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4"
-        ]
+        ],
+        "editedAt": "2026-12-11T15:48:44.974Z"
       }
     ],
     "pinnedComment": "i:comment_30a8e7e3-eb7a-4117-a010-78121e5cd84f"

@@ -13,7 +13,16 @@
     "createdAt": "2026-12-11T17:24:15.739Z",
     "expiresAt": "2026-12-26T17:24:15.739Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_126c9e87-f5f5-4d93-bdce-b155b14dd9a0",
+        "authorId": "guest_f757dd09-0eaf-45c1-8acb-5f2df12c80a0",
+        "fp": "fp_16bujmg2o5p",
+        "authorName": "Ja keel",
+        "text": "That is sad",
+        "createdAt": "2026-12-11T17:25:51.273Z"
+      }
+    ]
   },
   {
     "id": "post_f6f8283e-3f64-4423-bab5-9f574b21320d",

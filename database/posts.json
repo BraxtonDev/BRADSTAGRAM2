@@ -30,7 +30,16 @@
     "createdAt": "2026-12-12T04:38:29.605Z",
     "expiresAt": "2026-12-27T04:38:29.605Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_e6f33945-eb49-4ff9-ac2f-e68bede758d2",
+        "authorId": "guest_dd22649c-ea14-4c05-a466-4c947155252c",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Oliver D",
+        "text": "bro stop trying to be funny its sad",
+        "createdAt": "2026-12-12T04:44:19.572Z"
+      }
+    ]
   },
   {
     "id": "post_562de6aa-60f5-457a-b74d-17a941377d8c",

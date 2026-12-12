@@ -75,6 +75,14 @@
         "text": "tell ur freind i find dihh",
         "createdAt": "2026-12-12T05:02:32.886Z",
         "likes": []
+      },
+      {
+        "id": "comment_83761c70-624b-403a-9486-bed8822278bc",
+        "authorId": "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Crincle_Waffle2",
+        "text": "ok",
+        "createdAt": "2026-12-12T05:45:51.321Z"
       }
     ]
   },

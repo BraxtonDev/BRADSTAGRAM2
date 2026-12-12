@@ -49,7 +49,16 @@
     "likes": [
       "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_958d0348-625d-4b01-8f9e-a885aa07f3aa",
+        "authorId": "guest_dd22649c-ea14-4c05-a466-4c947155252c",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Oliver D",
+        "text": "yay",
+        "createdAt": "2026-12-12T03:46:52.354Z"
+      }
+    ]
   },
   {
     "id": "post_6cb94134-03a1-4eb1-91bd-8e6d0f176a8c",

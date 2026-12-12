@@ -64,6 +64,14 @@
         "text": "is the one who goons oliver d",
         "createdAt": "2026-12-12T06:12:09.581Z",
         "likes": []
+      },
+      {
+        "id": "comment_ab463667-d385-409a-9e69-1ac2a8d52982",
+        "authorId": "guest_4837f325-fb1b-44c2-8a35-6f36a94f63a4",
+        "fp": "fp_t4vq690tmp",
+        "authorName": "the_one_who_goons",
+        "text": "no",
+        "createdAt": "2026-12-12T14:11:45.404Z"
       }
     ]
   },

@@ -21,6 +21,14 @@
         "authorName": "The Ragebaiter",
         "text": "you little piece of shit",
         "createdAt": "2026-12-12T20:39:57.236Z"
+      },
+      {
+        "id": "comment_3f3ef25f-2147-4c2a-86fb-324794adb03e",
+        "authorId": "guest_916868b2-dce2-4448-9229-ca78c1f63a16",
+        "fp": "fp_f9tb9d4klr",
+        "authorName": "Probably not brad",
+        "text": "done",
+        "createdAt": "2026-12-12T20:46:03.825Z"
       }
     ]
   },

@@ -1155,7 +1155,16 @@
     "createdAt": "2026-12-12T04:00:06.022Z",
     "expiresAt": "2026-12-27T04:00:06.022Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_5f878c70-6d95-4537-9af1-80a3aadcfba5",
+        "authorId": "guest_f5830ccf-178d-4065-b479-259792951f1d",
+        "fp": "fp_1qst83q4vcl",
+        "authorName": "banyan jones is a furry",
+        "text": "alien stage mentioned",
+        "createdAt": "2026-12-12T23:28:27.410Z"
+      }
+    ]
   },
   {
     "id": "post_87926ea5-3d17-42cb-8399-d7adf1b13943",

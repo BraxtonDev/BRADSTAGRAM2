@@ -15,7 +15,16 @@
     "likes": [
       "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_e8a6c4fd-9a38-4259-9a5a-e7db36a1c0fe",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "authorName": "OwenAI",
+        "text": "that gives me an idea",
+        "createdAt": "2026-12-12T14:04:04.010Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_311594a0-904a-4066-a721-6efbc2320a1d",

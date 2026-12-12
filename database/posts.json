@@ -45,6 +45,14 @@
         "text": "look doug baldwin up",
         "createdAt": "2026-12-12T04:31:30.031Z",
         "likes": []
+      },
+      {
+        "id": "comment_51c38a33-8391-4b0b-be17-c8bc65c8ffef",
+        "authorId": "guest_dd22649c-ea14-4c05-a466-4c947155252c",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Oliver D",
+        "text": "Thanks i guess???",
+        "createdAt": "2026-12-12T04:37:06.601Z"
       }
     ]
   },

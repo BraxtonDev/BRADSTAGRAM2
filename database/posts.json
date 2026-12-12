@@ -46,6 +46,14 @@
         "authorName": "Probably not brad",
         "text": "damn",
         "createdAt": "2026-12-12T04:45:46.933Z"
+      },
+      {
+        "id": "comment_9c803dd6-81bb-4cd8-ba34-4430cc4c04fc",
+        "authorId": "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Crincle_Waffle2",
+        "text": "Bro I didn't draw this. My friend did.",
+        "createdAt": "2026-12-12T04:47:18.924Z"
       }
     ]
   },

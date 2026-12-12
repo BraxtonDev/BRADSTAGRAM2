@@ -95,7 +95,16 @@
     "createdAt": "2026-12-12T19:28:25.893Z",
     "expiresAt": "2026-12-27T19:28:25.893Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_3a976cf8-361b-4741-9e84-5f5d4df1d511",
+        "authorId": "guest_a2090939-1e40-40c1-a9e7-5f9860503821",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "The Ragebaiter",
+        "text": "Yeah Right",
+        "createdAt": "2026-12-12T20:02:05.611Z"
+      }
+    ]
   },
   {
     "id": "post_16ce4046-1c54-4e93-81ae-0f515627bd9c",

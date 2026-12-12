@@ -13,7 +13,16 @@
     "createdAt": "2026-12-12T06:08:35.536Z",
     "expiresAt": "2026-12-27T06:08:35.536Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_525aef54-1e97-4a02-88ed-b5e809af9f46",
+        "authorId": "guest_46135b69-f6a9-42e3-b249-303724dadd99",
+        "authorName": "olivergptthabest",
+        "text": "is the one who goons oliver d",
+        "createdAt": "2026-12-12T06:12:09.581Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_447f98ef-75ff-40e4-be1e-c2bcf7039e09",

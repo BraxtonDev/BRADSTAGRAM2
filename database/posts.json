@@ -31,7 +31,16 @@
     "likes": [
       "guest_46135b69-f6a9-42e3-b249-303724dadd99"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_dc26f6ea-e821-4eb9-a0e7-feaac5e9f6d9",
+        "authorId": "guest_dd22649c-ea14-4c05-a466-4c947155252c",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Oliver D",
+        "text": "no waiting lets get crackin",
+        "createdAt": "2026-12-12T03:50:05.939Z"
+      }
+    ]
   },
   {
     "id": "post_ffa9908d-f7d7-42ff-98e4-e61de9971b7b",

@@ -479,7 +479,16 @@
     "likes": [
       "guest_dd22649c-ea14-4c05-a466-4c947155252c"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_672e2a08-54fa-4b37-a91f-7da2be98f331",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "authorName": "OwenAI",
+        "text": "oh yeah I already figured that out",
+        "createdAt": "2026-12-12T14:00:08.150Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_bbbca940-e82b-4caf-9ff0-a0855778aaeb",

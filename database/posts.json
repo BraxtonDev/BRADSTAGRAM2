@@ -13,7 +13,16 @@
     "createdAt": "2026-12-12T02:36:47.889Z",
     "expiresAt": "2026-12-27T02:36:47.889Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_e803afee-7f1c-40d0-ae03-1770e40d51c6",
+        "authorId": "guest_46135b69-f6a9-42e3-b249-303724dadd99",
+        "authorName": "olivergptthabest",
+        "text": "hold on why is it 3500 now",
+        "createdAt": "2026-12-12T02:37:09.011Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_9e63a176-9e74-47c2-898b-ac1183f47856",

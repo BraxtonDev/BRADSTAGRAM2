@@ -37,6 +37,14 @@
         "authorName": "Probably not brad",
         "text": "what",
         "createdAt": "2026-12-12T22:42:17.767Z"
+      },
+      {
+        "id": "comment_704f7085-c333-4001-9be0-62f7445f3ef7",
+        "authorId": "guest_f5830ccf-178d-4065-b479-259792951f1d",
+        "fp": "fp_1qst83q4vcl",
+        "authorName": "banyan jones is a furry",
+        "text": "we know",
+        "createdAt": "2026-12-12T22:48:07.719Z"
       }
     ]
   },

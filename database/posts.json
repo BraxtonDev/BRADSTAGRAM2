@@ -414,7 +414,16 @@
     "createdAt": "2026-12-12T20:19:29.127Z",
     "expiresAt": "2026-12-27T20:19:29.127Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_0860ea33-e053-422c-8622-b4feeb358e9c",
+        "authorId": "guest_71f86e26-6637-43c6-9f3d-75c015dff81a",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "THE King Plug",
+        "text": "this was way toondificult to reed",
+        "createdAt": "2026-12-12T23:19:10.553Z"
+      }
+    ]
   },
   {
     "id": "post_02d75233-05cd-4022-8715-03a8b60a7f84",

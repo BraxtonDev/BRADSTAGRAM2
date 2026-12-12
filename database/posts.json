@@ -372,6 +372,14 @@
         "text": "hold on why is it 3500 now",
         "createdAt": "2026-12-12T02:37:09.011Z",
         "likes": []
+      },
+      {
+        "id": "comment_87cfed24-b6b0-4a44-a79d-3db2163743e5",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "authorName": "OwenAI",
+        "text": "just hack your bradstagram client to give you 50x more coins",
+        "createdAt": "2026-12-12T13:59:21.179Z",
+        "likes": []
       }
     ]
   },

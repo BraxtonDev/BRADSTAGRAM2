@@ -57,6 +57,14 @@
         "authorName": "Oliver D",
         "text": "yay",
         "createdAt": "2026-12-12T03:46:52.354Z"
+      },
+      {
+        "id": "comment_a9ed699a-e9ec-47e6-bf12-ab9af76732b2",
+        "authorId": "guest_46135b69-f6a9-42e3-b249-303724dadd99",
+        "authorName": "olivergptthabest",
+        "text": "it the burger dude from undertale i think",
+        "createdAt": "2026-12-12T03:46:54.695Z",
+        "likes": []
       }
     ]
   },

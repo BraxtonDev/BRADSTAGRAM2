@@ -45,6 +45,14 @@
         "authorName": "Probably not brad",
         "text": "boo",
         "createdAt": "2026-12-12T20:19:51.119Z"
+      },
+      {
+        "id": "comment_258f96ec-833e-4104-8b4a-216d31c2ac70",
+        "authorId": "guest_916868b2-dce2-4448-9229-ca78c1f63a16",
+        "fp": "fp_f9tb9d4klr",
+        "authorName": "Probably not brad",
+        "text": "ha i beat you",
+        "createdAt": "2026-12-12T20:26:11.922Z"
       }
     ]
   },

@@ -70,7 +70,16 @@
     "createdAt": "2026-12-12T20:38:22.520Z",
     "expiresAt": "2026-12-27T20:38:22.520Z",
     "likes": [],
-    "comments": [],
+    "comments": [
+      {
+        "id": "comment_b4315791-b39d-46a7-a5c2-434aa892155a",
+        "authorId": "guest_4cb6c6f8-6187-460c-a039-8caeafe14f07",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "probs alt",
+        "text": "so did we all lmao",
+        "createdAt": "2026-12-12T20:50:25.758Z"
+      }
+    ],
     "editedAt": "2026-12-12T20:39:29.196Z"
   },
   {

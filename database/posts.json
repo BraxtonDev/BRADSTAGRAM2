@@ -605,7 +605,16 @@
     "createdAt": "2026-12-12T01:02:36.282Z",
     "expiresAt": "2026-12-27T01:02:36.282Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_403e0ec6-d682-443b-ab99-9da634c32c8c",
+        "authorId": "guest_eb1b8d0a-ca6b-4a46-95fe-cc5cdfdfc1fa",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "Petrichor",
+        "text": "I don't know u tf you mean??? I dunno what your on rn the door is right there",
+        "createdAt": "2026-12-12T18:10:25.342Z"
+      }
+    ]
   },
   {
     "id": "post_2b161f9e-d23a-4ab5-b92a-183fb89e0d78",

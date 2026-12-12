@@ -13,7 +13,16 @@
     "createdAt": "2026-12-12T23:22:25.974Z",
     "expiresAt": "2026-12-27T23:22:25.974Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_965751b1-25b5-485e-b882-7c730e839d71",
+        "authorId": "guest_dd22649c-ea14-4c05-a466-4c947155252c",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Oliver D",
+        "text": "also do you even go to lamar",
+        "createdAt": "2026-12-12T23:23:54.920Z"
+      }
+    ]
   },
   {
     "id": "post_20d6e83d-c673-4d9e-b4a1-f1d5eab75ae6",

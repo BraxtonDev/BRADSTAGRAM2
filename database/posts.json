@@ -21,6 +21,14 @@
         "authorName": "Oliver D",
         "text": "also do you even go to lamar",
         "createdAt": "2026-12-12T23:23:54.920Z"
+      },
+      {
+        "id": "comment_a3da27c8-2383-47bd-9e21-7482e545a436",
+        "authorId": "guest_f5830ccf-178d-4065-b479-259792951f1d",
+        "fp": "fp_1qst83q4vcl",
+        "authorName": "banyan jones is a furry",
+        "text": "im a highschooler",
+        "createdAt": "2026-12-12T23:26:05.005Z"
       }
     ]
   },

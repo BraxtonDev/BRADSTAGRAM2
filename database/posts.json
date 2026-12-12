@@ -78,6 +78,14 @@
         "authorName": "Probably not brad",
         "text": "no",
         "createdAt": "2026-12-12T22:42:02.566Z"
+      },
+      {
+        "id": "comment_2c8734de-9fcb-405c-aed0-2124a944d787",
+        "authorId": "guest_916868b2-dce2-4448-9229-ca78c1f63a16",
+        "fp": "fp_f9tb9d4klr",
+        "authorName": "Probably not brad",
+        "text": "hypocrite",
+        "createdAt": "2026-12-12T22:49:59.724Z"
       }
     ]
   },

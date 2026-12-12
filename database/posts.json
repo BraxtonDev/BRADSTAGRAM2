@@ -77,6 +77,14 @@
         "authorName": "Oliver D",
         "text": "how???",
         "createdAt": "2026-12-12T20:00:07.583Z"
+      },
+      {
+        "id": "comment_9b5f8fad-ed67-4c48-a731-03972af2bc11",
+        "authorId": "guest_a2090939-1e40-40c1-a9e7-5f9860503821",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "The Ragebaiter",
+        "text": "By ur mom",
+        "createdAt": "2026-12-12T20:08:35.056Z"
       }
     ]
   },

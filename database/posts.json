@@ -1689,7 +1689,16 @@
     "likes": [
       "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_921e8ea2-e6fd-480b-9585-84853c5771a3",
+        "authorId": "guest_a2090939-1e40-40c1-a9e7-5f9860503821",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "The Ragebaiter",
+        "text": "Shut the fuck up",
+        "createdAt": "2026-12-12T23:57:07.784Z"
+      }
+    ]
   },
   {
     "id": "post_09ecba6e-24ba-49a0-ac40-e975e0677a00",

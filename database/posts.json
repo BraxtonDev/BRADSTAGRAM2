@@ -12,7 +12,9 @@
     "fileSize": 0,
     "createdAt": "2026-12-12T13:58:21.484Z",
     "expiresAt": "2026-12-27T13:58:21.484Z",
-    "likes": [],
+    "likes": [
+      "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2"
+    ],
     "comments": []
   },
   {

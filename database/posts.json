@@ -29,7 +29,16 @@
     "createdAt": "2026-12-12T23:21:50.562Z",
     "expiresAt": "2026-12-27T23:21:50.562Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_2a7abe74-0c32-499a-a010-4d2e783571aa",
+        "authorId": "guest_dd22649c-ea14-4c05-a466-4c947155252c",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Oliver D",
+        "text": "yes",
+        "createdAt": "2026-12-12T23:22:44.497Z"
+      }
+    ]
   },
   {
     "id": "post_43d2b1ef-780b-4f54-9251-445b87438ad9",

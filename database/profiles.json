@@ -1136,7 +1136,9 @@
     "bio": "",
     "fp": "fp_3yrat6bm45",
     "bypass": true,
-    "following": []
+    "following": [
+      "guest_f5830ccf-178d-4065-b479-259792951f1d"
+    ]
   },
   "guest_f5830ccf-178d-4065-b479-259792951f1d": {
     "name": "banyan jones is a furry",

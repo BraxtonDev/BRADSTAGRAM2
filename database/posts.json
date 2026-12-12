@@ -2348,6 +2348,14 @@
         "text": "cha0s_ who are you...",
         "createdAt": "2026-12-11T16:28:32.606Z",
         "likes": []
+      },
+      {
+        "id": "comment_68aa52ab-d467-402b-8d33-6a8bdefd8f4a",
+        "authorId": "guest_dd22649c-ea14-4c05-a466-4c947155252c",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Oliver D",
+        "text": "i c u",
+        "createdAt": "2026-12-12T03:44:54.290Z"
       }
     ]
   },

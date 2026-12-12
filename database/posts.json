@@ -41,6 +41,14 @@
         "text": "that gives me an idea",
         "createdAt": "2026-12-12T14:04:04.010Z",
         "likes": []
+      },
+      {
+        "id": "comment_efacf5a3-839f-470e-a829-2c1e4ff29c68",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "authorName": "OwenAI",
+        "text": "nvm why is it so hard to hack the leaderboards",
+        "createdAt": "2026-12-12T14:14:01.044Z",
+        "likes": []
       }
     ]
   },

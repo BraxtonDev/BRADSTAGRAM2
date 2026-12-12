@@ -13,7 +13,16 @@
     "createdAt": "2026-12-12T04:12:03.262Z",
     "expiresAt": "2026-12-27T04:12:03.262Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_c2a951a1-03ef-4198-845b-768a6cc6020f",
+        "authorId": "guest_916868b2-dce2-4448-9229-ca78c1f63a16",
+        "fp": "fp_f9tb9d4klr",
+        "authorName": "Probably not brad",
+        "text": "what is bro on about",
+        "createdAt": "2026-12-12T04:26:06.529Z"
+      }
+    ]
   },
   {
     "id": "post_c42d1053-fec6-467f-b2f0-560053654461",

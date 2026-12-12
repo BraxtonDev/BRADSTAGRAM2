@@ -62,6 +62,14 @@
         "authorName": "ODs 14th alt",
         "text": "because you post cat pics",
         "createdAt": "2026-12-12T23:24:51.407Z"
+      },
+      {
+        "id": "comment_23da4a92-a528-428a-94db-05e9cb0c83a5",
+        "authorId": "guest_f5830ccf-178d-4065-b479-259792951f1d",
+        "fp": "fp_1qst83q4vcl",
+        "authorName": "banyan jones is a furry",
+        "text": "i love my cat his name is albert",
+        "createdAt": "2026-12-12T23:26:36.802Z"
       }
     ]
   },

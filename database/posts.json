@@ -13,7 +13,16 @@
     "createdAt": "2026-12-12T20:39:02.982Z",
     "expiresAt": "2026-12-27T20:39:02.982Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_47a12646-cd09-4cef-a9da-1d69fda88936",
+        "authorId": "guest_a2090939-1e40-40c1-a9e7-5f9860503821",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "The Ragebaiter",
+        "text": "you little piece of shit",
+        "createdAt": "2026-12-12T20:39:57.236Z"
+      }
+    ]
   },
   {
     "id": "post_3f32f14f-694a-4a67-a6d3-98d0022da040",

@@ -2080,6 +2080,14 @@
           "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e"
         ],
         "replyTo": "i:comment_c2ba1841-cd93-48e0-939c-bf75602c2182"
+      },
+      {
+        "id": "comment_e896b5da-c131-4065-a1a3-a76e565718cc",
+        "authorId": "guest_f5830ccf-178d-4065-b479-259792951f1d",
+        "fp": "fp_1qst83q4vcl",
+        "authorName": "banyan jones is a furry",
+        "text": "me too omg",
+        "createdAt": "2026-12-12T22:59:09.425Z"
       }
     ]
   },

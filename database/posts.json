@@ -13,7 +13,16 @@
     "createdAt": "2026-12-12T17:57:23.441Z",
     "expiresAt": "2026-12-27T17:57:23.441Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_3402c195-a1d6-4a24-9aeb-c4ca7553a766",
+        "authorId": "guest_a2090939-1e40-40c1-a9e7-5f9860503821",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "The Ragebaiter",
+        "text": "I had to cook for an entire day!",
+        "createdAt": "2026-12-12T18:06:44.420Z"
+      }
+    ]
   },
   {
     "id": "post_04520e1a-63ce-4892-a4c1-6191184c1c69",

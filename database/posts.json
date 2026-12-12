@@ -29,6 +29,14 @@
         "authorName": "The Ragebaiter",
         "text": "Shut up",
         "createdAt": "2026-12-12T23:55:36.201Z"
+      },
+      {
+        "id": "comment_d1d8edf9-036e-4f5e-9fdf-a90e123bb302",
+        "authorId": "guest_dd22649c-ea14-4c05-a466-4c947155252c",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Oliver D",
+        "text": "don't be salty just because you aren't unique",
+        "createdAt": "2026-12-12T23:58:23.110Z"
       }
     ],
     "editedAt": "2026-12-12T23:54:03.220Z"

@@ -90,6 +90,14 @@
         "likes": [
           "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e"
         ]
+      },
+      {
+        "id": "comment_d6adc7c6-35b3-4a0d-8408-6f7d356a2430",
+        "authorId": "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Crincle_Waffle2",
+        "text": "I know who he is, and I'm probably gonna take advantage of that.",
+        "createdAt": "2026-12-12T01:59:09.405Z"
       }
     ]
   },

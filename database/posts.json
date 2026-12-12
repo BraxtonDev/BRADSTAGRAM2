@@ -54,7 +54,16 @@
     "createdAt": "2026-12-12T03:54:48.000Z",
     "expiresAt": "2026-12-27T03:54:48.000Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_68006a5a-e29d-47b5-b02c-fb0d2c5997d9",
+        "authorId": "guest_916868b2-dce2-4448-9229-ca78c1f63a16",
+        "fp": "fp_f9tb9d4klr",
+        "authorName": "Probably not brad",
+        "text": "me",
+        "createdAt": "2026-12-12T04:26:20.368Z"
+      }
+    ]
   },
   {
     "id": "post_6023fc7b-08d2-4d87-9298-d9286882d092",

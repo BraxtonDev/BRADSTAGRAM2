@@ -65,6 +65,15 @@
         "text": "it the burger dude from undertale i think",
         "createdAt": "2026-12-12T03:46:54.695Z",
         "likes": []
+      },
+      {
+        "id": "comment_4fbcf4b5-e10f-4809-9d8d-73cacab7da60",
+        "authorId": "guest_46135b69-f6a9-42e3-b249-303724dadd99",
+        "authorName": "olivergptthabest",
+        "text": "@OliverD someone ban this kid omfg",
+        "createdAt": "2026-12-12T03:47:07.712Z",
+        "likes": [],
+        "replyTo": "i:comment_958d0348-625d-4b01-8f9e-a885aa07f3aa"
       }
     ]
   },

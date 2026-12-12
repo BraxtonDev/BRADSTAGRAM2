@@ -6485,7 +6485,9 @@
     "fileSize": 0,
     "createdAt": "2026-12-10T23:41:29.120Z",
     "expiresAt": "2026-12-25T23:41:29.120Z",
-    "likes": [],
+    "likes": [
+      "guest_f5830ccf-178d-4065-b479-259792951f1d"
+    ],
     "comments": []
   },
   {

@@ -54,6 +54,14 @@
         "authorName": "THE King Plug",
         "text": "pls  no",
         "createdAt": "2026-12-12T22:59:21.375Z"
+      },
+      {
+        "id": "comment_2351e75c-bfcd-49bb-92f5-5a9e20a42f01",
+        "authorId": "guest_dd22649c-ea14-4c05-a466-4c947155252c",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Oliver D",
+        "text": "yes",
+        "createdAt": "2026-12-12T23:17:22.296Z"
       }
     ]
   },

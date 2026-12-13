@@ -13,7 +13,16 @@
     "createdAt": "2026-12-13T04:54:57.987Z",
     "expiresAt": "2026-12-28T04:54:57.987Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_c43a366a-8f44-4bf4-9f44-46d2edc72c88",
+        "authorId": "guest_4cb6c6f8-6187-460c-a039-8caeafe14f07",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "probs alt",
+        "text": "bro who are you",
+        "createdAt": "2026-12-13T04:55:38.342Z"
+      }
+    ]
   },
   {
     "id": "post_771157a4-4e80-4137-a438-a26882417745",

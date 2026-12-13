@@ -13,7 +13,16 @@
     "createdAt": "2026-12-13T04:19:11.369Z",
     "expiresAt": "2026-12-28T04:19:11.369Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_907ebe97-f81c-489f-b07c-65316cd46e94",
+        "authorId": "guest_dd22649c-ea14-4c05-a466-4c947155252c",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Oliver D",
+        "text": "ik",
+        "createdAt": "2026-12-13T04:26:14.974Z"
+      }
+    ]
   },
   {
     "id": "post_ac77d9de-99b3-40a8-819d-bc4a92c63bac",

@@ -971,6 +971,14 @@
         "authorName": "The Ragebaiter",
         "text": "Yeah Right",
         "createdAt": "2026-12-12T20:02:05.611Z"
+      },
+      {
+        "id": "comment_04b5c7b5-dfb8-4479-a59d-c08caf3cbd5b",
+        "authorId": "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Crincle_Waffle2",
+        "text": "*Very manly screams*",
+        "createdAt": "2026-12-13T01:10:54.052Z"
       }
     ]
   },

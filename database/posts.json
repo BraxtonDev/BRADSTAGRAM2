@@ -31,6 +31,14 @@
         "text": "i have been working hard on something",
         "createdAt": "2026-12-13T15:19:21.046Z",
         "likes": []
+      },
+      {
+        "id": "comment_bab2ccbe-4ba6-4335-b117-4d405e3636cd",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "fp": "fp_qv6i257mus",
+        "authorName": "OwenAI",
+        "text": "first Bradley \"proof of life\" in a day",
+        "createdAt": "2026-12-13T15:19:25.451Z"
       }
     ]
   },

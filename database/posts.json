@@ -13,7 +13,16 @@
     "createdAt": "2026-12-13T19:25:57.523Z",
     "expiresAt": "2026-12-28T19:25:57.523Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_15843b40-7f27-4d69-acb1-c5977d5a05b6",
+        "authorId": "guest_37007d3d-58dd-4d82-a98d-665d09ef5ac8",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "ODs 14th alt",
+        "text": "1",
+        "createdAt": "2026-12-13T19:28:36.021Z"
+      }
+    ]
   },
   {
     "id": "post_8adf1df3-1049-467b-ae9b-0d03442875d7",

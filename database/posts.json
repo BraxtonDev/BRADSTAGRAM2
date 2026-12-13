@@ -54,7 +54,16 @@
     "createdAt": "2026-12-13T21:09:15.286Z",
     "expiresAt": "2026-12-28T21:09:15.286Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_5024100d-0b0d-4685-a8a2-279dd2233383",
+        "authorId": "guest_dd22649c-ea14-4c05-a466-4c947155252c",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Oliver D",
+        "text": "@thekingplug",
+        "createdAt": "2026-12-13T23:04:33.191Z"
+      }
+    ]
   },
   {
     "id": "post_8e9bc5bb-26ce-4196-8c5c-c1ebef9228fa",

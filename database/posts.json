@@ -183,7 +183,16 @@
     "createdAt": "2026-12-13T13:36:08.926Z",
     "expiresAt": "2026-12-28T13:36:08.926Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_251098a1-9f08-4fe1-b341-2646fa42460a",
+        "authorId": "guest_dd22649c-ea14-4c05-a466-4c947155252c",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Oliver D",
+        "text": "bro add it to your bio",
+        "createdAt": "2026-12-13T19:05:03.181Z"
+      }
+    ]
   },
   {
     "id": "post_b94afa4a-4c7d-42ae-99d2-720c174c13e9",

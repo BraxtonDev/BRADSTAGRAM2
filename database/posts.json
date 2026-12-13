@@ -23,6 +23,14 @@
         "authorName": "OwenAI",
         "text": "Why are you not responding to my texts",
         "createdAt": "2026-12-13T15:16:48.062Z"
+      },
+      {
+        "id": "comment_6c311125-1c94-4ac2-bf67-a1bd722f8a13",
+        "authorId": "guest_b284b8dd-e898-4e12-974e-7a836427f039",
+        "authorName": "uncle ekber (NICHE)",
+        "text": "i have been working hard on something",
+        "createdAt": "2026-12-13T15:19:21.046Z",
+        "likes": []
       }
     ]
   },

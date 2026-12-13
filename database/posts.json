@@ -31,7 +31,16 @@
     "createdAt": "2026-12-13T15:21:42.831Z",
     "expiresAt": "2026-12-28T15:21:42.831Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_1ec0075e-7eab-4ea2-9184-77bbbc0da020",
+        "authorId": "guest_b284b8dd-e898-4e12-974e-7a836427f039",
+        "fp": "fp_ifu13bcxsg",
+        "authorName": "uncle ekber (NICHE)",
+        "text": "how good is OwenAI Boron",
+        "createdAt": "2026-12-13T15:28:27.856Z"
+      }
+    ]
   },
   {
     "id": "post_27d4e11b-9b50-4d76-bef0-65ec5a0ee1a8",

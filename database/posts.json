@@ -29,6 +29,14 @@
         "authorName": "Probably not brad",
         "text": "2",
         "createdAt": "2026-12-13T19:28:42.551Z"
+      },
+      {
+        "id": "comment_f0a2f112-c51d-4ada-a64f-674d93b0f9a0",
+        "authorId": "guest_954f9d9e-e048-4466-bde4-96ea59f96e64",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "THE_GAYmer",
+        "text": "3",
+        "createdAt": "2026-12-13T19:28:56.027Z"
       }
     ]
   },

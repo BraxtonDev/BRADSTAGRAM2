@@ -13,7 +13,16 @@
     "createdAt": "2026-12-13T15:48:19.099Z",
     "expiresAt": "2026-12-28T15:48:19.099Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_fdfb7b8a-5777-4c5c-85d1-deb2f5f00050",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "fp": "fp_qv6i257mus",
+        "authorName": "OwenAI",
+        "text": "Couldn't load the feed GitHub API 401: Bad credentials",
+        "createdAt": "2026-12-13T15:52:08.997Z"
+      }
+    ]
   },
   {
     "id": "post_3b6f7e67-b7d4-459b-82e7-9f21c407d95a",

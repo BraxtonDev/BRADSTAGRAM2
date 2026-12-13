@@ -13,7 +13,16 @@
     "createdAt": "2026-12-13T22:40:15.236Z",
     "expiresAt": "2026-12-28T22:40:15.236Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_f0f6a887-9245-471c-a30f-15dc97a0f07d",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "fp": "fp_qv6i257mus",
+        "authorName": "OwenAI",
+        "text": "Note: There is a bug where big files are not loading. I am looking into fixing this.",
+        "createdAt": "2026-12-13T22:45:30.257Z"
+      }
+    ]
   },
   {
     "id": "post_914b8452-a3a2-41f9-b368-2238f5ff53e8",

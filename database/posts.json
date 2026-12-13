@@ -21,6 +21,14 @@
         "authorName": "OwenAI",
         "text": "Note: There is a bug where big files are not loading. I am looking into fixing this.",
         "createdAt": "2026-12-13T22:45:30.257Z"
+      },
+      {
+        "id": "comment_ce637480-44f3-4a0a-b274-8a1e53248b19",
+        "authorId": "guest_dd22649c-ea14-4c05-a466-4c947155252c",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Oliver D",
+        "text": "BUG REPORT 0001: Editor access code does not work",
+        "createdAt": "2026-12-13T23:09:17.465Z"
       }
     ]
   },

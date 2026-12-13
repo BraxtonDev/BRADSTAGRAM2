@@ -122,7 +122,16 @@
     "createdAt": "2026-12-13T04:38:20.714Z",
     "expiresAt": "2026-12-28T04:38:20.714Z",
     "likes": [],
-    "comments": [],
+    "comments": [
+      {
+        "id": "comment_31b48a81-bfe8-4cb9-8af2-40e41eb38ef4",
+        "authorId": "guest_a2090939-1e40-40c1-a9e7-5f9860503821",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "The Ragebaiter",
+        "text": "Sure why not",
+        "createdAt": "2026-12-13T13:34:42.762Z"
+      }
+    ],
     "editedAt": "2026-12-13T04:41:03.297Z"
   },
   {

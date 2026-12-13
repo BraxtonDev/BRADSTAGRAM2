@@ -13,7 +13,16 @@
     "createdAt": "2026-12-13T01:25:06.097Z",
     "expiresAt": "2026-12-28T01:25:06.097Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_87e2577b-eb98-445d-994b-eb38bbd98729",
+        "authorId": "guest_6c7b087b-9446-4cd2-900e-1f672618bc1e",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "W bradley",
+        "text": "bradstagramv7 says I have bad credentialssss",
+        "createdAt": "2026-12-13T01:25:35.569Z"
+      }
+    ]
   },
   {
     "id": "post_0c119d62-9cda-4b76-99c2-56b2d278e095",

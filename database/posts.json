@@ -160,7 +160,16 @@
     "createdAt": "2026-12-12T23:53:13.901Z",
     "expiresAt": "2026-12-27T23:53:13.901Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_9c19ba87-5054-4ee1-af1a-210080a70430",
+        "authorId": "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Crincle_Waffle2",
+        "text": "Ok, catboy",
+        "createdAt": "2026-12-13T01:07:45.909Z"
+      }
+    ]
   },
   {
     "id": "post_bbe85a26-486d-44c4-aa84-5a989fa51fb9",

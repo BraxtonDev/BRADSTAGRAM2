@@ -13,7 +13,16 @@
     "createdAt": "2026-12-13T17:05:20.897Z",
     "expiresAt": "2026-12-28T17:05:20.897Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_9bfb711b-1c08-4754-a775-7cfe1b825584",
+        "authorId": "guest_dd22649c-ea14-4c05-a466-4c947155252c",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Oliver D",
+        "text": "wait v7 is out?",
+        "createdAt": "2026-12-13T19:06:11.630Z"
+      }
+    ]
   },
   {
     "id": "post_32e7432a-1920-4649-9036-13778f0ecb63",

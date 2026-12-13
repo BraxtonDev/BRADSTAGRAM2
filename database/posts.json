@@ -204,32 +204,6 @@
     ]
   },
   {
-    "id": "post_b94afa4a-4c7d-42ae-99d2-720c174c13e9",
-    "authorId": "guest_4cb6c6f8-6187-460c-a039-8caeafe14f07",
-    "fp": "fp_3yrat6bm45",
-    "authorName": "probs alt",
-    "caption": "hmmm #limitless",
-    "imageUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/post_1797141057846_6ogpink.jpg",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-13T05:50:59.557Z",
-    "expiresAt": "2026-12-28T05:50:59.557Z",
-    "likes": [],
-    "comments": [
-      {
-        "id": "comment_27f347dd-002d-413b-b911-7bc4301b1f43",
-        "authorId": "guest_a2090939-1e40-40c1-a9e7-5f9860503821",
-        "fp": "fp_1yblpx1g7mi",
-        "authorName": "The Ragebaiter",
-        "text": "Go fuck yourself",
-        "createdAt": "2026-12-13T13:31:23.093Z"
-      }
-    ],
-    "editedAt": "2026-12-13T19:03:22.867Z"
-  },
-  {
     "id": "post_a4eef86d-139f-474b-b663-366a917c6861",
     "authorId": "guest_a2090939-1e40-40c1-a9e7-5f9860503821",
     "fp": "fp_1yblpx1g7mi",

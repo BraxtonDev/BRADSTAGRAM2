@@ -37,6 +37,14 @@
         "authorName": "OwenAI",
         "text": "bug neutralized",
         "createdAt": "2026-12-13T23:23:08.162Z"
+      },
+      {
+        "id": "comment_aa6f1934-9f3c-4888-8413-59089993f95e",
+        "authorId": "guest_dd22649c-ea14-4c05-a466-4c947155252c",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Oliver D",
+        "text": "status: fixed",
+        "createdAt": "2026-12-13T23:23:17.813Z"
       }
     ]
   },

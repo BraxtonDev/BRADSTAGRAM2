@@ -15,7 +15,16 @@
     "likes": [
       "guest_b284b8dd-e898-4e12-974e-7a836427f039"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_0db397e2-2eac-487c-9087-cea0923b9da3",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "fp": "fp_qv6i257mus",
+        "authorName": "OwenAI",
+        "text": "Why are you not responding to my texts",
+        "createdAt": "2026-12-13T15:16:48.062Z"
+      }
+    ]
   },
   {
     "id": "post_807169db-29d2-4f26-9274-af74813602b1",

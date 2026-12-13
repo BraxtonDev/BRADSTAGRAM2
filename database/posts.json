@@ -53,6 +53,14 @@
         "authorName": "probs alt",
         "text": "4 of us now",
         "createdAt": "2026-12-13T00:00:32.161Z"
+      },
+      {
+        "id": "comment_40e8572d-e1b8-48eb-8a4e-4835c3323b41",
+        "authorId": "guest_4cb6c6f8-6187-460c-a039-8caeafe14f07",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "probs alt",
+        "text": "soon to be 5",
+        "createdAt": "2026-12-13T00:01:02.944Z"
       }
     ],
     "editedAt": "2026-12-12T23:54:03.220Z"

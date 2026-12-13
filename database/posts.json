@@ -37,6 +37,14 @@
         "authorName": "THE_GAYmer",
         "text": "3",
         "createdAt": "2026-12-13T19:28:56.027Z"
+      },
+      {
+        "id": "comment_0506cad3-ffd4-4f98-9ee6-9e9447379982",
+        "authorId": "guest_4cb6c6f8-6187-460c-a039-8caeafe14f07",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "probs alt",
+        "text": "2",
+        "createdAt": "2026-12-13T19:29:16.580Z"
       }
     ]
   },

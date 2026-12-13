@@ -45,6 +45,14 @@
         "authorName": "probs alt",
         "text": "yup",
         "createdAt": "2026-12-13T00:00:06.528Z"
+      },
+      {
+        "id": "comment_70e66b42-285f-4488-a972-eb8e5d74a8ea",
+        "authorId": "guest_4cb6c6f8-6187-460c-a039-8caeafe14f07",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "probs alt",
+        "text": "4 of us now",
+        "createdAt": "2026-12-13T00:00:32.161Z"
       }
     ],
     "editedAt": "2026-12-12T23:54:03.220Z"

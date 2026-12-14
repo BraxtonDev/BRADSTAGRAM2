@@ -31,7 +31,16 @@
     "likes": [
       "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_ba97015e-b14c-44db-a0ea-8c2c76f76524",
+        "authorId": "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
+        "authorName": "VerikirkenuienlyChad",
+        "text": "lol is this real bradley",
+        "createdAt": "2026-12-14T18:20:26.427Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_dec0431e-38de-46e4-9e29-90b0078607b4",

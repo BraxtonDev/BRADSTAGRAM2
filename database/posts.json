@@ -82,6 +82,14 @@
         "authorName": "the_one_who_goons",
         "text": "can u send me that",
         "createdAt": "2026-12-14T18:15:53.979Z"
+      },
+      {
+        "id": "comment_777e3f79-d751-458e-af9e-7751d0627ba2",
+        "authorId": "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b",
+        "authorName": "ihateoliver",
+        "text": "you need a 3ds though",
+        "createdAt": "2026-12-14T18:21:14.480Z",
+        "likes": []
       }
     ]
   },

@@ -13,7 +13,16 @@
     "createdAt": "2026-12-14T16:16:19.941Z",
     "expiresAt": "2026-12-29T16:16:19.941Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_bbd28d16-8815-4f64-a09e-c290103d828d",
+        "authorId": "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "alien stage",
+        "text": "?",
+        "createdAt": "2026-12-14T16:17:42.509Z"
+      }
+    ]
   },
   {
     "id": "post_49ada5e3-9a16-414f-b3c5-b509ef0e60bb",

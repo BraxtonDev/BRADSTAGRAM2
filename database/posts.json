@@ -29,7 +29,16 @@
     "createdAt": "2026-12-14T19:12:24.789Z",
     "expiresAt": "2026-12-29T19:12:24.789Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_ee556528-cbf8-47ba-a75f-6cedfb3babc9",
+        "authorId": "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "alien stage",
+        "text": "why not",
+        "createdAt": "2026-12-14T19:15:46.315Z"
+      }
+    ]
   },
   {
     "id": "post_4e0002d1-9c06-4d72-a578-b6a787e60cd9",

@@ -56,7 +56,16 @@
     "createdAt": "2026-12-14T04:07:50.295Z",
     "expiresAt": "2026-12-29T04:07:50.295Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_a43ee359-71bb-4f16-9ba2-41c3aaf06a9f",
+        "authorId": "guest_dd22649c-ea14-4c05-a466-4c947155252c",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Oliver D",
+        "text": "lmao",
+        "createdAt": "2026-12-14T04:35:25.057Z"
+      }
+    ]
   },
   {
     "id": "post_b4fdbc0c-84e4-4805-a082-824768dda6fb",

@@ -106,7 +106,16 @@
     "createdAt": "2026-12-14T19:29:36.042Z",
     "expiresAt": "2026-12-29T19:29:36.042Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_e6128404-a17d-4f3d-a624-5fa20337f2b8",
+        "authorId": "guest_b62c9b9b-126b-40ca-bdba-8166046a9f37",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Sillyz_Clown",
+        "text": "oop",
+        "createdAt": "2026-12-14T20:35:43.228Z"
+      }
+    ]
   },
   {
     "id": "post_1d195a52-e947-4dde-8b8d-40a95b8dc658",

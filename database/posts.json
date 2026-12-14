@@ -15,14 +15,6 @@
     "likes": [],
     "comments": [
       {
-        "id": "comment_442480c2-4e2b-429c-bdd2-4d55962ef113",
-        "authorId": "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b",
-        "authorName": "ihateoliver",
-        "text": "this is why olivecord is better",
-        "createdAt": "2026-12-14T17:55:07.914Z",
-        "likes": []
-      },
-      {
         "id": "comment_5feb0e7d-f6ef-4a91-80bd-a26446164edd",
         "authorId": "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
         "authorName": "VerikirkenuienlyChad",

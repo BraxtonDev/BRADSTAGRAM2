@@ -13,7 +13,16 @@
     "createdAt": "2026-12-14T16:46:31.667Z",
     "expiresAt": "2026-12-29T16:46:31.667Z",
     "likes": [],
-    "comments": [],
+    "comments": [
+      {
+        "id": "comment_97de12c9-9f1c-449d-815c-dbf0076c7f4c",
+        "authorId": "guest_f757dd09-0eaf-45c1-8acb-5f2df12c80a0",
+        "fp": "fp_16bujmg2o5p",
+        "authorName": "Ja keel",
+        "text": "You are a loser https://canva.link/brad-be-sigma",
+        "createdAt": "2026-12-14T16:50:05.198Z"
+      }
+    ],
     "editedAt": "2026-12-14T16:46:46.353Z"
   },
   {

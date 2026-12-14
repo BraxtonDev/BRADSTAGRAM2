@@ -54,7 +54,16 @@
     "createdAt": "2026-12-14T22:27:24.087Z",
     "expiresAt": "2026-12-29T22:27:24.087Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_4caccd32-27ba-4e2d-bdbf-ac37ace6fdd5",
+        "authorId": "guest_560a8dcd-1ed4-4abe-bd8a-a9f6af01fb79",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Guest",
+        "text": "oh my god sid meier's civ6!!!!!!!!",
+        "createdAt": "2026-12-14T23:04:15.089Z"
+      }
+    ]
   },
   {
     "id": "post_910fadaf-135f-493f-84de-3daededd49bf",

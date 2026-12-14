@@ -13,7 +13,16 @@
     "createdAt": "2026-12-14T16:29:20.390Z",
     "expiresAt": "2026-12-29T16:29:20.390Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_e1164b5d-2235-4c0b-8bcf-329665cbbbc9",
+        "authorId": "guest_f757dd09-0eaf-45c1-8acb-5f2df12c80a0",
+        "fp": "fp_16bujmg2o5p",
+        "authorName": "Ja keel",
+        "text": "Do your work",
+        "createdAt": "2026-12-14T16:41:52.272Z"
+      }
+    ]
   },
   {
     "id": "post_f7daee8e-8430-4370-a449-95ca80b730d0",

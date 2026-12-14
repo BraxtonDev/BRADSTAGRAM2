@@ -13,7 +13,16 @@
     "createdAt": "2026-12-14T17:54:04.544Z",
     "expiresAt": "2026-12-29T17:54:04.544Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_442480c2-4e2b-429c-bdd2-4d55962ef113",
+        "authorId": "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b",
+        "authorName": "ihateoliver",
+        "text": "this is why olivecord is better",
+        "createdAt": "2026-12-14T17:55:07.914Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_f41ba72e-6410-479c-ad9f-06bbea768d59",

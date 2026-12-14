@@ -73,6 +73,14 @@
         "likes": [
           "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2"
         ]
+      },
+      {
+        "id": "comment_73a2ebe8-ed73-4f68-98bd-d62956d1fded",
+        "authorId": "guest_2aa61795-a206-44b9-a96d-65c1a3df3c4d",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "PrinceofGlobia",
+        "text": "#suckstosuck",
+        "createdAt": "2026-12-14T16:47:28.126Z"
       }
     ]
   },

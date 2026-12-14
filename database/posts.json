@@ -1371,7 +1371,16 @@
     "likes": [
       "guest_9235e78b-54cb-457b-b14c-86b7af8eec4f"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_13bce78a-cde3-48ea-abf6-25ff96265711",
+        "authorId": "guest_9235e78b-54cb-457b-b14c-86b7af8eec4f",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "JJJ_Sahur",
+        "text": "Ill help you if you want what book did you read",
+        "createdAt": "2026-12-14T17:44:05.129Z"
+      }
+    ]
   },
   {
     "id": "post_e0cbc3c1-e826-4e14-8037-aac6dc0d5928",

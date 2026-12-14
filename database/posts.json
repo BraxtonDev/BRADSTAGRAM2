@@ -15,7 +15,16 @@
     "likes": [
       "guest_ac204d8c-290d-4a72-a071-9bf1049e63f6"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_aab0cb1d-bbe1-40af-b854-c7adcaf41645",
+        "authorId": "guest_ac204d8c-290d-4a72-a071-9bf1049e63f6",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "ipokeholesinc0ndoms",
+        "text": "#wifedat post more",
+        "createdAt": "2026-12-14T04:16:48.829Z"
+      }
+    ]
   },
   {
     "id": "post_0cbab1fc-1b91-4200-8fd7-5db88e6d6216",

@@ -22,6 +22,14 @@
         "createdAt": "2026-12-14T17:56:19.757Z",
         "likes": [],
         "replyTo": "i:comment_442480c2-4e2b-429c-bdd2-4d55962ef113"
+      },
+      {
+        "id": "comment_01cda8d7-dd53-4482-8d78-9f4c8cce73f5",
+        "authorId": "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b",
+        "authorName": "ihateoliver",
+        "text": "who deleted me comment",
+        "createdAt": "2026-12-14T18:04:01.747Z",
+        "likes": []
       }
     ]
   },

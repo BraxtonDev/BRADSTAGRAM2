@@ -29,7 +29,16 @@
     "createdAt": "2026-12-14T17:19:43.538Z",
     "expiresAt": "2026-12-29T17:19:43.538Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_3502e18e-b257-4a9a-b276-ca7e84e41ab6",
+        "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
+        "authorName": "the green goon",
+        "text": "that's the beta, the newest version is way better",
+        "createdAt": "2026-12-14T17:33:53.373Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_f50f16ae-21a6-4372-aa3b-67775dffdaa1",

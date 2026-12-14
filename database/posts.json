@@ -515,6 +515,14 @@
         "text": "owen email me my creator code my dms were cleared",
         "createdAt": "2026-12-14T16:42:57.530Z",
         "likes": []
+      },
+      {
+        "id": "comment_81a6eef2-f386-4567-aedd-b0755155cca0",
+        "authorId": "guest_f4faba65-944e-499c-b700-6b4afc2324ee",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "mmsAI",
+        "text": "@owenAI we still don't have the file at murchison",
+        "createdAt": "2026-12-14T18:43:34.322Z"
       }
     ],
     "editedAt": "2026-12-14T16:05:06.202Z"

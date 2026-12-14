@@ -13,7 +13,16 @@
     "createdAt": "2026-12-14T19:58:44.347Z",
     "expiresAt": "2026-12-29T19:58:44.347Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_4765f007-b0f8-4661-9b41-5f22e5696450",
+        "authorId": "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
+        "authorName": "VerikirkenuienlyChad",
+        "text": "I do",
+        "createdAt": "2026-12-14T20:16:51.429Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_f019a72b-e051-49df-a6be-073df3862f99",

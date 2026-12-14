@@ -15,7 +15,16 @@
     "likes": [
       "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_8aca0196-c0b5-4964-84ff-009ef8c2ad78",
+        "authorId": "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
+        "authorName": "VerikirkenuienlyChad",
+        "text": "w bradley baker",
+        "createdAt": "2026-12-14T15:09:45.606Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_11154527-79fe-421c-8b8c-62720b52d36b",

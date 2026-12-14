@@ -53,6 +53,15 @@
         "text": "that's the beta, the newest version is way better",
         "createdAt": "2026-12-14T17:33:53.373Z",
         "likes": []
+      },
+      {
+        "id": "comment_a2d55817-6875-4329-8074-510f97eeff61",
+        "authorId": "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
+        "authorName": "VerikirkenuienlyChad",
+        "text": "@thegreengoon yo when is green song coming out",
+        "createdAt": "2026-12-14T17:44:02.333Z",
+        "likes": [],
+        "replyTo": "i:comment_3502e18e-b257-4a9a-b276-ca7e84e41ab6"
       }
     ]
   },

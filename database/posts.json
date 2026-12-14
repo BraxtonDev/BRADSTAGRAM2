@@ -292,7 +292,16 @@
     "createdAt": "2026-12-14T18:28:05.672Z",
     "expiresAt": "2026-12-29T18:28:05.672Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_6e0d9939-f8ca-4c0b-9b41-d1aa5b89b4e4",
+        "authorId": "guest_ce028055-3f30-4fff-b890-26af1c24ddfe",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Tacomuncher_56",
+        "text": "You can tell from the quality of the games that there was no ai used, unlike bradgpt games",
+        "createdAt": "2026-12-14T21:42:52.420Z"
+      }
+    ]
   },
   {
     "id": "post_afddbced-5c3b-444f-85b5-e6fa99172cb3",

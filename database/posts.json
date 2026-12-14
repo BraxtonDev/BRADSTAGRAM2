@@ -153,6 +153,14 @@
         "text": "you gotta post this on the crap store",
         "createdAt": "2026-12-14T16:16:38.214Z",
         "likes": []
+      },
+      {
+        "id": "comment_9d382dc2-1c22-4be0-8aab-2f895338dbea",
+        "authorId": "guest_dd22649c-ea14-4c05-a466-4c947155252c",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Oliver D",
+        "text": "do you have an html?",
+        "createdAt": "2026-12-14T17:01:18.062Z"
       }
     ]
   },

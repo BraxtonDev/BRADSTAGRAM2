@@ -46,7 +46,16 @@
     "createdAt": "2026-12-14T15:48:25.546Z",
     "expiresAt": "2026-12-29T15:48:25.546Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_23187fa1-0556-4936-9de4-f0d5ac4e1405",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "authorName": "OwenAI",
+        "text": "you gotta post this on the crap store",
+        "createdAt": "2026-12-14T16:16:38.214Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_588aa4a6-6a9e-4f6e-91f9-d9359d050d74",

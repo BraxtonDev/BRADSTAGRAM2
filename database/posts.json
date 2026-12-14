@@ -13,7 +13,16 @@
     "createdAt": "2026-12-14T18:36:14.772Z",
     "expiresAt": "2026-12-29T18:36:14.772Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_6517c7c1-fb2e-4760-b039-5b8637ae6071",
+        "authorId": "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "alien stage",
+        "text": "what game is this",
+        "createdAt": "2026-12-14T19:04:53.361Z"
+      }
+    ]
   },
   {
     "id": "post_05e12409-bd4b-440a-b768-19f35aeceacd",

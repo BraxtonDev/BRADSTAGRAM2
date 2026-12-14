@@ -13,7 +13,16 @@
     "createdAt": "2026-12-14T18:13:35.201Z",
     "expiresAt": "2026-12-29T18:13:35.201Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_aebea09a-29ed-43fd-8a19-bde3968ca658",
+        "authorId": "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b",
+        "authorName": "ihateoliver",
+        "text": "I have it on my 3ds",
+        "createdAt": "2026-12-14T18:14:53.431Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_d1506c94-3708-4fe0-bf63-f9811f324f47",

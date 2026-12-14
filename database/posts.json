@@ -21,6 +21,14 @@
         "authorName": "Oliver D",
         "text": "you know what i am gonna do it myself",
         "createdAt": "2026-12-14T04:48:37.120Z"
+      },
+      {
+        "id": "comment_5d6ac992-6ba4-488e-9d03-274155d12291",
+        "authorId": "guest_dd22649c-ea14-4c05-a466-4c947155252c",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Oliver D",
+        "text": "never mind he fixed that security gap",
+        "createdAt": "2026-12-14T05:05:58.486Z"
       }
     ]
   },

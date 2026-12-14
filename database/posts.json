@@ -2184,6 +2184,14 @@
         "authorName": "OwenAI",
         "text": "@Lesluk shut",
         "createdAt": "2026-12-12T16:25:17.129Z"
+      },
+      {
+        "id": "comment_91dd8078-391e-4e59-ac0e-ce1d9881f951",
+        "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
+        "authorName": "the green goon",
+        "text": "why does it say I'm verified",
+        "createdAt": "2026-12-14T15:25:45.476Z",
+        "likes": []
       }
     ]
   },

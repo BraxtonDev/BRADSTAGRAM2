@@ -23,6 +23,14 @@
         "text": "w bradley baker",
         "createdAt": "2026-12-14T15:09:45.606Z",
         "likes": []
+      },
+      {
+        "id": "comment_c1bd501b-37c3-49dc-badf-1458ed887ecd",
+        "authorId": "guest_f757dd09-0eaf-45c1-8acb-5f2df12c80a0",
+        "fp": "fp_16bujmg2o5p",
+        "authorName": "Ja keel",
+        "text": "W speed ❤‍🩹",
+        "createdAt": "2026-12-14T15:15:13.409Z"
       }
     ]
   },

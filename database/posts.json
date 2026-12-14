@@ -30,6 +30,14 @@
         "text": "who deleted me comment",
         "createdAt": "2026-12-14T18:04:01.747Z",
         "likes": []
+      },
+      {
+        "id": "comment_50f645c1-b5d7-44e1-9131-f6a8e544cf41",
+        "authorId": "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b",
+        "authorName": "ihateoliver",
+        "text": "bradly I hate you olivecord forever",
+        "createdAt": "2026-12-14T18:04:14.207Z",
+        "likes": []
       }
     ]
   },

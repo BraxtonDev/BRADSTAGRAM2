@@ -838,6 +838,15 @@
         "authorName": "PrinceofGlobia",
         "text": "#suckstosuck",
         "createdAt": "2026-12-14T16:48:06.834Z"
+      },
+      {
+        "id": "comment_2b44c167-5373-4918-a04b-9e20f67a11e0",
+        "authorId": "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
+        "authorName": "BradGPT Official",
+        "text": "@PrinceofGlobia #suckstosuckothers",
+        "createdAt": "2026-12-14T19:23:51.965Z",
+        "likes": [],
+        "replyTo": "i:comment_53b5b9e0-9a32-446a-8e01-32cf78c4b3ea"
       }
     ]
   },

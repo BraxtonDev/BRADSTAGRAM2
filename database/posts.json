@@ -915,6 +915,14 @@
         "authorName": "Oliver D",
         "text": "lmao",
         "createdAt": "2026-12-14T04:35:25.057Z"
+      },
+      {
+        "id": "comment_06f9a33b-a0b5-4e09-bd9c-ee5db505d7bc",
+        "authorId": "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
+        "authorName": "VerikirkenuienlyChad",
+        "text": "lol",
+        "createdAt": "2026-12-14T18:21:37.480Z",
+        "likes": []
       }
     ]
   },

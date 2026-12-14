@@ -21,7 +21,7 @@
     "id": "post_e4256e13-e416-41c6-a282-0c43630a65b4",
     "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
     "authorName": "the green goon",
-    "title": "sneak peak for GreenGPT's breakout game",
+    "title": "sneak peak for GreenHoodieGames breakout game",
     "caption": "",
     "imageUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/post_1797261616490_p87xr6e.jpg",
     "videoUrl": "",
@@ -31,7 +31,8 @@
     "createdAt": "2026-12-14T15:20:18.181Z",
     "expiresAt": "2026-12-29T15:20:18.181Z",
     "likes": [],
-    "comments": []
+    "comments": [],
+    "editedAt": "2026-12-14T15:24:39.145Z"
   },
   {
     "id": "post_569dcacd-447e-4dab-a9f9-72602157819c",

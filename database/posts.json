@@ -91,6 +91,14 @@
         "text": "you need a 3ds though",
         "createdAt": "2026-12-14T18:21:14.480Z",
         "likes": []
+      },
+      {
+        "id": "comment_07f4163d-5334-448c-974b-a2e5f222dda8",
+        "authorId": "guest_4837f325-fb1b-44c2-8a35-6f36a94f63a4",
+        "fp": "fp_t4vq690tmp",
+        "authorName": "the_one_who_goons",
+        "text": "what is that",
+        "createdAt": "2026-12-14T18:22:42.547Z"
       }
     ]
   },

@@ -1,5 +1,21 @@
 [
   {
+    "id": "post_afddbced-5c3b-444f-85b5-e6fa99172cb3",
+    "authorId": "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b",
+    "authorName": "ihateoliver",
+    "title": "What's ur favorite color out of these",
+    "caption": "1. Green\n2. Army green\n3. Georges hoodie green\n4. Olive green\n5. Monster green\n6. Xbox green\n7. Light green\n8. Purple",
+    "imageUrl": "",
+    "videoUrl": "",
+    "fileUrl": "",
+    "fileName": "",
+    "fileSize": 0,
+    "createdAt": "2026-12-14T18:23:04.284Z",
+    "expiresAt": "2026-12-29T18:23:04.284Z",
+    "likes": [],
+    "comments": []
+  },
+  {
     "id": "post_9ef1bc14-183b-4ea0-9b60-f269f33de37c",
     "authorId": "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
     "authorName": "VerikirkenuienlyChad",

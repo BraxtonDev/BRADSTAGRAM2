@@ -21,6 +21,14 @@
         "text": "I have it on my 3ds",
         "createdAt": "2026-12-14T18:14:53.431Z",
         "likes": []
+      },
+      {
+        "id": "comment_e166ea6a-cbc1-4df7-9789-9bf2f61d214e",
+        "authorId": "guest_4837f325-fb1b-44c2-8a35-6f36a94f63a4",
+        "fp": "fp_t4vq690tmp",
+        "authorName": "the_one_who_goons",
+        "text": "can u send me that",
+        "createdAt": "2026-12-14T18:15:53.979Z"
       }
     ]
   },

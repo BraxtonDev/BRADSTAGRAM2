@@ -106,7 +106,16 @@
     "createdAt": "2026-12-14T19:12:33.933Z",
     "expiresAt": "2026-12-29T19:12:33.933Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_d6c75d86-1e14-41b2-a7d3-29108168c045",
+        "authorId": "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
+        "authorName": "VerikirkenuienlyChad",
+        "text": "omg it's lesluk!",
+        "createdAt": "2026-12-14T20:17:10.631Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_d458aac8-8fdb-4fc7-b75a-303062fa777d",

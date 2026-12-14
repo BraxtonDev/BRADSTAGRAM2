@@ -5978,7 +5978,16 @@
       "guest_979f8c8c-f080-4530-8d37-bf6cc50e7947",
       "guest_d7153ab8-c7a1-477e-9003-051a9acc8532"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_1ee507d1-e3cc-4c17-af39-ce924c74f582",
+        "authorId": "guest_dd22649c-ea14-4c05-a466-4c947155252c",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Oliver D",
+        "text": "why",
+        "createdAt": "2026-12-14T05:32:05.504Z"
+      }
+    ]
   },
   {
     "id": "post_69decdea-65ab-421f-abca-00270752360d",

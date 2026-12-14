@@ -13,7 +13,16 @@
     "createdAt": "2026-12-14T04:47:39.571Z",
     "expiresAt": "2026-12-29T04:47:39.571Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_77beca76-5fa8-48a2-b1bc-88c1efe8be19",
+        "authorId": "guest_dd22649c-ea14-4c05-a466-4c947155252c",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Oliver D",
+        "text": "you know what i am gonna do it myself",
+        "createdAt": "2026-12-14T04:48:37.120Z"
+      }
+    ]
   },
   {
     "id": "post_b203310b-1391-4af2-a405-8cb36ee3227b",

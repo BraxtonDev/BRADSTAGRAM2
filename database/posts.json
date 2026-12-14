@@ -126,6 +126,14 @@
         "authorName": "alien stage",
         "text": "what game is this",
         "createdAt": "2026-12-14T19:04:53.361Z"
+      },
+      {
+        "id": "comment_305ae59d-0c56-4a54-a097-1b047fd164c5",
+        "authorId": "guest_4837f325-fb1b-44c2-8a35-6f36a94f63a4",
+        "fp": "fp_t4vq690tmp",
+        "authorName": "the_one_who_goons",
+        "text": "can we get the file",
+        "createdAt": "2026-12-14T19:33:44.835Z"
       }
     ]
   },

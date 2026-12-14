@@ -86,6 +86,15 @@
         "authorName": "Oliver D",
         "text": "same lol",
         "createdAt": "2026-12-14T16:59:50.670Z"
+      },
+      {
+        "id": "comment_f0d2d478-4b5a-468e-bdd0-b1a20e92b5b4",
+        "authorId": "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b",
+        "authorName": "ihateoliver",
+        "text": "@OliverD bro bradly ban this kid",
+        "createdAt": "2026-12-14T17:33:44.170Z",
+        "likes": [],
+        "replyTo": "i:comment_4ffc066b-236b-4caf-99f2-14caa1e87632"
       }
     ],
     "editedAt": "2026-12-14T16:46:46.353Z"

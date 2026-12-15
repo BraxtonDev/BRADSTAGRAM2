@@ -13,7 +13,16 @@
     "createdAt": "2026-12-15T19:02:38.626Z",
     "expiresAt": "2026-12-30T19:02:38.626Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_79b197bf-e827-43cc-afbc-cb2606e75b77",
+        "authorId": "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b",
+        "authorName": "ihateoliver",
+        "text": "who",
+        "createdAt": "2026-12-15T19:08:00.490Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_831c88ac-1a13-441e-a08e-a37becb2e7cd",

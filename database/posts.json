@@ -13,7 +13,16 @@
     "createdAt": "2026-12-15T03:15:31.065Z",
     "expiresAt": "2026-12-30T03:15:31.065Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_ea4ccb29-e26f-40b5-9f9b-535bdff7a17e",
+        "authorId": "guest_560a8dcd-1ed4-4abe-bd8a-a9f6af01fb79",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "odd",
+        "text": "scary 😱",
+        "createdAt": "2026-12-15T03:26:14.975Z"
+      }
+    ]
   },
   {
     "id": "post_054a911f-3292-4752-82c5-ab5b12aa0657",

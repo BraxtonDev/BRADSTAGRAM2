@@ -1,5 +1,21 @@
 [
   {
+    "id": "post_99695cb4-c89e-455e-b9e8-015bd05acc4f",
+    "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+    "authorName": "OwenAI",
+    "title": "Ideas for after OwenAI Boron",
+    "caption": "After I make V2 of the Crap Store (which should fix all previous problems and make it \"perfect\") I will finish #OwenAI Boron, which is an ACTUAL LLM. Yes it is very good. Yes it runs locally. But after this, what should I do? Here are three ideas:\n1. Owen Music - Upload your own music, people can play it\n2. OwenTube - Bradstagram but more oriented toward videos, might have an editor\n3. OwenAI Photon (working title) - OwenAI Boron but for image generation",
+    "imageUrl": "",
+    "videoUrl": "",
+    "fileUrl": "",
+    "fileName": "",
+    "fileSize": 0,
+    "createdAt": "2026-12-15T19:56:10.286Z",
+    "expiresAt": "2026-12-30T19:56:10.286Z",
+    "likes": [],
+    "comments": []
+  },
+  {
     "id": "post_ff787bc3-5076-40bb-a9c4-06646c1a86aa",
     "authorId": "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0",
     "fp": "fp_2212ulay9fz",

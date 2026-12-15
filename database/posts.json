@@ -86,7 +86,10 @@
         "fp": "fp_2212ulay9fz",
         "authorName": "shrimp_wizard11",
         "text": "cat",
-        "createdAt": "2026-12-15T21:42:27.330Z"
+        "createdAt": "2026-12-15T21:42:27.330Z",
+        "likes": [
+          "guest_44a1dfd6-d36a-4c71-960c-ac3218fe7bdc"
+        ]
       }
     ]
   },

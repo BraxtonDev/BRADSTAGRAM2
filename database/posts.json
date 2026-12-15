@@ -68,7 +68,10 @@
         "fp": "fp_3yrat6bm45",
         "authorName": "odd",
         "text": "yay #owenai",
-        "createdAt": "2026-12-15T14:35:47.212Z"
+        "createdAt": "2026-12-15T14:35:47.212Z",
+        "likes": [
+          "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2"
+        ]
       },
       {
         "id": "comment_3f8e63a3-0e75-4467-8ede-3426724f8a9e",

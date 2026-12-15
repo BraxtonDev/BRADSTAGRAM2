@@ -87,7 +87,9 @@
         "authorName": "shrimp_wizard11",
         "text": "cat",
         "createdAt": "2026-12-15T21:42:27.330Z",
-        "likes": []
+        "likes": [
+          "guest_44a1dfd6-d36a-4c71-960c-ac3218fe7bdc"
+        ]
       }
     ]
   },

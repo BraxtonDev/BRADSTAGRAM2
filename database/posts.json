@@ -118,7 +118,16 @@
       "guest_560a8dcd-1ed4-4abe-bd8a-a9f6af01fb79",
       "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_c99a6be8-8da1-46ee-92e4-4585606f46e3",
+        "authorId": "guest_06b98e07-376a-4ae5-94c2-775cce82cb32",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Lesluk",
+        "text": "city boy #owenaiusesai",
+        "createdAt": "2026-12-15T15:00:09.305Z"
+      }
+    ]
   },
   {
     "id": "post_7efc5572-4857-453c-95c5-b5b1fb787e3d",

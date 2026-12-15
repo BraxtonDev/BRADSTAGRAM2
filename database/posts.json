@@ -4922,7 +4922,9 @@
         "authorName": "odd",
         "text": "4",
         "createdAt": "2026-12-15T21:58:14.286Z",
-        "likes": []
+        "likes": [
+          "guest_44a1dfd6-d36a-4c71-960c-ac3218fe7bdc"
+        ]
       },
       {
         "id": "comment_c4915660-ebae-40d5-a0f9-25db23fbbc82",

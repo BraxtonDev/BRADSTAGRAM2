@@ -9,7 +9,16 @@
     "createdAt": "2026-12-15T00:32:19.621Z",
     "expiresAt": "2026-12-30T00:32:19.621Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_53e42909-054d-4618-beda-702b34574f65",
+        "authorId": "guest_560a8dcd-1ed4-4abe-bd8a-a9f6af01fb79",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "odd",
+        "text": "lol",
+        "createdAt": "2026-12-15T00:39:33.475Z"
+      }
+    ]
   },
   {
     "id": "post_55c3b43b-06d5-43b7-a66a-6a218fb955b3",

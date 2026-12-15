@@ -35,6 +35,15 @@
         "authorName": "Ja keel",
         "text": "Beautiful writing",
         "createdAt": "2026-12-15T14:49:34.647Z"
+      },
+      {
+        "id": "comment_e3fcbcfe-fcf8-4451-9262-f632e2f90a3c",
+        "authorId": "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
+        "authorName": "Green Knight Speedrunner",
+        "text": "@Jakeel whoo is 5euwwhh",
+        "createdAt": "2026-12-15T14:53:49.686Z",
+        "likes": [],
+        "replyTo": "i:comment_ddd129ee-c747-4e14-beca-22b90213de06"
       }
     ],
     "editedAt": "2026-12-15T14:51:39.534Z"

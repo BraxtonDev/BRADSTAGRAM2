@@ -97,7 +97,16 @@
     "createdAt": "2026-12-15T18:39:16.251Z",
     "expiresAt": "2026-12-30T18:39:16.251Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_23e8ba03-8eaf-41e7-ab86-182948a54185",
+        "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
+        "authorName": "the green goon",
+        "text": "DAMMIT",
+        "createdAt": "2026-12-15T19:46:21.832Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_a20aa6c3-8e6f-4624-baf6-d6c34a6829b5",

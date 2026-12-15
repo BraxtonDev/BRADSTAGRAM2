@@ -13,7 +13,16 @@
     "createdAt": "2026-12-15T14:32:55.085Z",
     "expiresAt": "2026-12-30T14:32:55.085Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_ac8a6e5e-f87d-4350-a98c-0acd2cb3d916",
+        "authorId": "guest_560a8dcd-1ed4-4abe-bd8a-a9f6af01fb79",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "odd",
+        "text": "yay #owenai",
+        "createdAt": "2026-12-15T14:35:47.212Z"
+      }
+    ]
   },
   {
     "id": "post_b92f3c14-ada0-4cb9-98b8-2ce46636afdd",

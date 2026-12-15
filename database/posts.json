@@ -21,6 +21,14 @@
         "text": "who",
         "createdAt": "2026-12-15T19:08:00.490Z",
         "likes": []
+      },
+      {
+        "id": "comment_263ff1a6-df89-454a-9685-21bdefbaaecf",
+        "authorId": "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "shrimp_wizard11",
+        "text": "who",
+        "createdAt": "2026-12-15T19:09:19.830Z"
       }
     ]
   },

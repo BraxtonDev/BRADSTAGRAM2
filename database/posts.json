@@ -13,7 +13,16 @@
     "createdAt": "2026-12-15T16:36:59.522Z",
     "expiresAt": "2026-12-30T16:36:59.522Z",
     "likes": [],
-    "comments": [],
+    "comments": [
+      {
+        "id": "comment_5a108660-2ae6-4d30-8d64-9e7e1adbfc38",
+        "authorId": "guest_f757dd09-0eaf-45c1-8acb-5f2df12c80a0",
+        "fp": "fp_16bujmg2o5p",
+        "authorName": "Ja keel",
+        "text": "You Used AI,",
+        "createdAt": "2026-12-15T16:39:51.067Z"
+      }
+    ],
     "editedAt": "2026-12-15T16:37:29.128Z"
   },
   {

@@ -48,6 +48,14 @@
         "text": "I need to figure out how to fix Unicode in the crap store because that dot thing keeps getting replaced with an A with an accent dot above it",
         "createdAt": "2026-12-15T14:56:38.263Z",
         "likes": []
+      },
+      {
+        "id": "comment_aca280f4-7f2c-4fec-9f16-2693b0282ea1",
+        "authorId": "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
+        "authorName": "Green Knight Speedrunner",
+        "text": "i can beat it just watch bro",
+        "createdAt": "2026-12-15T15:06:41.016Z",
+        "likes": []
       }
     ]
   },

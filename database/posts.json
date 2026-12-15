@@ -27,6 +27,14 @@
         "likes": [
           "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2"
         ]
+      },
+      {
+        "id": "comment_ddd129ee-c747-4e14-beca-22b90213de06",
+        "authorId": "guest_f757dd09-0eaf-45c1-8acb-5f2df12c80a0",
+        "fp": "fp_16bujmg2o5p",
+        "authorName": "Ja keel",
+        "text": "Beautiful writing",
+        "createdAt": "2026-12-15T14:49:34.647Z"
       }
     ],
     "editedAt": "2026-12-15T14:44:39.669Z"

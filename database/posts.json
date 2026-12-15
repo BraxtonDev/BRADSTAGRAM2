@@ -56,6 +56,15 @@
         "authorName": "green",
         "text": "if you make Owen music you should add like categories for people to put their music in while posting music so it's easier to search for genres of music (also an ai/non ai category so people can tell the difference between ai and non-ai music)",
         "createdAt": "2026-12-15T20:03:00.312Z"
+      },
+      {
+        "id": "comment_4931226a-4b3f-4929-9d38-11333af59117",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "authorName": "OwenAI",
+        "text": "@green good idea",
+        "createdAt": "2026-12-15T20:03:41.316Z",
+        "likes": [],
+        "replyTo": "i:comment_449a5a50-fa95-40e4-bb60-885476a390fa"
       }
     ]
   },

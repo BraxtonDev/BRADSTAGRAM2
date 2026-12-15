@@ -29,7 +29,16 @@
     "createdAt": "2026-12-15T19:56:10.286Z",
     "expiresAt": "2026-12-30T19:56:10.286Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_56fa6c85-8be4-485c-affd-47d35bf39e99",
+        "authorId": "guest_4837f325-fb1b-44c2-8a35-6f36a94f63a4",
+        "fp": "fp_t4vq690tmp",
+        "authorName": "the_one_who_goons",
+        "text": "can you send me that Crap Store",
+        "createdAt": "2026-12-15T19:56:57.059Z"
+      }
+    ]
   },
   {
     "id": "post_ff787bc3-5076-40bb-a9c4-06646c1a86aa",

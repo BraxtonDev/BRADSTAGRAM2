@@ -13,7 +13,16 @@
     "createdAt": "2026-12-15T23:23:10.283Z",
     "expiresAt": "2026-12-30T23:23:10.283Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_c0e250fe-242a-4bee-9afc-2b7d91d04d06",
+        "authorId": "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Crinkle_Waffle2",
+        "text": "type shit",
+        "createdAt": "2026-12-15T23:37:26.082Z"
+      }
+    ]
   },
   {
     "id": "post_dd288445-fa54-4ce7-8fe2-d2bf0f7a9cfb",

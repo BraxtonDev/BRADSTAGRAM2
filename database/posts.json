@@ -201,7 +201,16 @@
     "createdAt": "2026-12-15T18:50:33.705Z",
     "expiresAt": "2026-12-30T18:50:33.705Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_bd0da2f9-8409-42fe-a6fe-f200d551d4b0",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "authorName": "OwenAI",
+        "text": "all stuff works (except geometry dash v1), deleting and editing will be added in v2 tonight",
+        "createdAt": "2026-12-15T20:39:10.856Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_b525ac43-044e-41bd-b485-b9dcae06e0ff",

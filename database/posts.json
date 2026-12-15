@@ -20,7 +20,10 @@
         "fp": "fp_3yrat6bm45",
         "authorName": "odd",
         "text": "damn",
-        "createdAt": "2026-12-15T14:25:55.943Z"
+        "createdAt": "2026-12-15T14:25:55.943Z",
+        "likes": [
+          "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab"
+        ]
       }
     ]
   },

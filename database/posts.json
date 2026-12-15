@@ -29,7 +29,16 @@
     "createdAt": "2026-12-15T14:54:03.636Z",
     "expiresAt": "2026-12-30T14:54:03.636Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_b758b48e-793a-456b-8cc9-ecfa96ed098d",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "authorName": "OwenAI",
+        "text": "I need to figure out how to fix Unicode in the crap store because that dot thing keeps getting replaced with an A with an accent dot above it",
+        "createdAt": "2026-12-15T14:56:38.263Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_14e0e172-e38d-42a9-9c9a-60d98fde07b5",

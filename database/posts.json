@@ -4898,7 +4898,9 @@
         "authorName": "odd",
         "text": "1",
         "createdAt": "2026-12-15T21:58:03.069Z",
-        "likes": []
+        "likes": [
+          "guest_44a1dfd6-d36a-4c71-960c-ac3218fe7bdc"
+        ]
       },
       {
         "id": "comment_78cd251f-9c14-4d65-86ed-265e19af5cd4",

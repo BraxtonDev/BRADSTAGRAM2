@@ -21,6 +21,15 @@
         "text": "Hop off 🥀",
         "createdAt": "2026-12-15T20:22:53.730Z",
         "likes": []
+      },
+      {
+        "id": "comment_343bc9fd-531c-4092-97ff-264e44add711",
+        "authorId": "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
+        "authorName": "Green Knight Speedrunner",
+        "text": "@OwenAI Fuck off no one sets my limits but me",
+        "createdAt": "2026-12-15T20:25:41.661Z",
+        "likes": [],
+        "replyTo": "i:comment_3ec09ee0-ac83-4ae1-9b01-59a93cdd2638"
       }
     ]
   },

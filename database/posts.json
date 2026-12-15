@@ -21,6 +21,14 @@
         "authorName": "odd",
         "text": "yay #owenai",
         "createdAt": "2026-12-15T14:35:47.212Z"
+      },
+      {
+        "id": "comment_3f8e63a3-0e75-4467-8ede-3426724f8a9e",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "authorName": "OwenAI",
+        "text": "I did it using my owenstagram account switcher from like a month ago that somehow still works",
+        "createdAt": "2026-12-15T14:36:31.198Z",
+        "likes": []
       }
     ]
   },

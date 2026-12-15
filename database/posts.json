@@ -4930,7 +4930,9 @@
         "authorName": "odd",
         "text": "56",
         "createdAt": "2026-12-15T21:58:18.362Z",
-        "likes": []
+        "likes": [
+          "guest_44a1dfd6-d36a-4c71-960c-ac3218fe7bdc"
+        ]
       }
     ],
     "keepUntil": "2027-01-03T22:46:45.817Z"

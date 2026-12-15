@@ -21,6 +21,14 @@
         "authorName": "Ja keel",
         "text": "You Used AI,",
         "createdAt": "2026-12-15T16:39:51.067Z"
+      },
+      {
+        "id": "comment_89d8f7c7-8f2a-4fcc-8ff8-ad9a67541ff8",
+        "authorId": "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "shrimp_wizard11",
+        "text": "no I did not",
+        "createdAt": "2026-12-15T17:16:41.579Z"
       }
     ],
     "editedAt": "2026-12-15T16:37:29.128Z"

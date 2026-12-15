@@ -737,41 +737,6 @@
     "editedAt": "2026-12-15T03:51:54.943Z"
   },
   {
-    "id": "post_85afee57-72d6-473f-9f84-9147286dc730",
-    "authorId": "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0",
-    "fp": "fp_2212ulay9fz",
-    "authorName": "shrimp_wizard11",
-    "caption": "who messags me",
-    "imageUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/post_1797284809964_r46x59p.jpg",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-14T21:46:51.254Z",
-    "expiresAt": "2026-12-29T21:46:51.254Z",
-    "likes": [
-      "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e"
-    ],
-    "comments": [
-      {
-        "id": "comment_7d9f568f-8c38-411b-8c2d-04a5fa32ef65",
-        "authorId": "guest_2aa61795-a206-44b9-a96d-65c1a3df3c4d",
-        "fp": "fp_2212ulay9fz",
-        "authorName": "PrinceofGlobia",
-        "text": "whaaaa?!?!?!",
-        "createdAt": "2026-12-14T22:24:37.085Z"
-      },
-      {
-        "id": "comment_5ca69650-d559-46a3-9902-0e9969479b36",
-        "authorId": "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
-        "authorName": "Green Knight Speedrunner",
-        "text": "wtf bro",
-        "createdAt": "2026-12-15T14:02:46.811Z",
-        "likes": []
-      }
-    ]
-  },
-  {
     "id": "post_fedef872-fdac-41b8-96b8-74584383782b",
     "authorId": "guest_f757dd09-0eaf-45c1-8acb-5f2df12c80a0",
     "fp": "fp_16bujmg2o5p",

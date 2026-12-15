@@ -15,7 +15,16 @@
     "likes": [
       "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_9ff6746f-a9c7-432b-bfd2-b5f472c6e6eb",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "authorName": "OwenAI",
+        "text": "btw I am gonna post a sneak peak of owenai boron on bradstagram",
+        "createdAt": "2026-12-15T15:00:07.413Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_f3fce7a3-196e-4dd2-9ba5-8d15eb08d1ad",

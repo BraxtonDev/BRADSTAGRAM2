@@ -65,7 +65,16 @@
     "likes": [
       "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_6ad64122-fa07-4f2c-a643-612b587beb10",
+        "authorId": "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Crinkle_Waffle2",
+        "text": "What's their name?",
+        "createdAt": "2026-12-15T17:28:18.587Z"
+      }
+    ]
   },
   {
     "id": "post_b50ede56-6906-4164-bb3e-5e9c5e83b605",

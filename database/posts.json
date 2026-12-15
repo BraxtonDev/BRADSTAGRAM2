@@ -15,7 +15,16 @@
     "likes": [
       "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_7248a28e-2edd-46e3-8181-c699d38f65f0",
+        "authorId": "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
+        "authorName": "Green Knight Speedrunner",
+        "text": "instantly liking",
+        "createdAt": "2026-12-15T14:42:42.001Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_eed7373f-20b0-45ee-b8af-1898fb2d606b",

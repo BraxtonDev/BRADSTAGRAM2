@@ -47,7 +47,16 @@
     "likes": [
       "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_8f2db9e8-652e-4cdb-9a27-25fa12fecafe",
+        "authorId": "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "shrimp_wizard11",
+        "text": "cat",
+        "createdAt": "2026-12-15T21:42:27.330Z"
+      }
+    ]
   },
   {
     "id": "post_350bc6ad-9a01-4c6e-9790-70ad8fb32702",

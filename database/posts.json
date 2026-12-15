@@ -4907,6 +4907,14 @@
         "text": "2",
         "createdAt": "2026-12-15T21:58:08.977Z",
         "likes": []
+      },
+      {
+        "id": "comment_22db3150-311c-4ff7-b7c4-dc4bf3c0444f",
+        "authorId": "guest_44a1dfd6-d36a-4c71-960c-ac3218fe7bdc",
+        "authorName": "odd",
+        "text": "3",
+        "createdAt": "2026-12-15T21:58:12.236Z",
+        "likes": []
       }
     ],
     "keepUntil": "2027-01-03T22:46:45.817Z"

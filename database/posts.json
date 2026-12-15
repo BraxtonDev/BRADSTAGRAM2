@@ -68,6 +68,14 @@
         "authorName": "odd",
         "text": "owen help me i did bad",
         "createdAt": "2026-12-15T02:00:59.371Z"
+      },
+      {
+        "id": "comment_9a8c3bf5-0007-41ce-a167-e3d515b4531a",
+        "authorId": "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b",
+        "authorName": "ihateoliver",
+        "text": "owen you should add top games, like the most played",
+        "createdAt": "2026-12-15T03:27:44.770Z",
+        "likes": []
       }
     ]
   },

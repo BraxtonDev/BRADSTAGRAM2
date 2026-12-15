@@ -358,6 +358,14 @@
         "authorName": "PrinceofGlobia",
         "text": "whaaaa?!?!?!",
         "createdAt": "2026-12-14T22:24:37.085Z"
+      },
+      {
+        "id": "comment_5ca69650-d559-46a3-9902-0e9969479b36",
+        "authorId": "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
+        "authorName": "VerikirkenuienlyChad",
+        "text": "wtf bro",
+        "createdAt": "2026-12-15T14:02:46.811Z",
+        "likes": []
       }
     ]
   },

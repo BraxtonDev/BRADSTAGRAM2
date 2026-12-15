@@ -42,7 +42,9 @@
         "authorName": "OwenAI",
         "text": "@GreenKnightSpeedrunner #TuffAlert",
         "createdAt": "2026-12-15T20:38:24.581Z",
-        "likes": [],
+        "likes": [
+          "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e"
+        ],
         "replyTo": "i:comment_343bc9fd-531c-4092-97ff-264e44add711"
       }
     ]

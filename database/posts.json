@@ -24,6 +24,15 @@
         "likes": [
           "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab"
         ]
+      },
+      {
+        "id": "comment_35bc1a86-6c38-4df9-a15f-8f9edd842bd5",
+        "authorId": "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
+        "authorName": "VerikirkenuienlyChad",
+        "text": "@odd ikr bro I'm the fastest speedrunner",
+        "createdAt": "2026-12-15T14:29:12.525Z",
+        "likes": [],
+        "replyTo": "i:comment_c348d40c-1664-413a-91c8-300d33a0adbb"
       }
     ]
   },

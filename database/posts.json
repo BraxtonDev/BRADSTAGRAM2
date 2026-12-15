@@ -13,7 +13,16 @@
     "createdAt": "2026-12-15T00:00:17.806Z",
     "expiresAt": "2026-12-30T00:00:17.806Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_a375f4b0-595a-48b8-a6bb-b0da0e5d48d6",
+        "authorId": "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e",
+        "authorName": "Amelia69",
+        "text": "#please ?",
+        "createdAt": "2026-12-15T00:00:36.839Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_5809d013-1978-4457-a1de-425c16eba084",

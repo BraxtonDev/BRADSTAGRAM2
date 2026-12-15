@@ -49,6 +49,14 @@
         "createdAt": "2026-12-15T14:29:12.525Z",
         "likes": [],
         "replyTo": "i:comment_c348d40c-1664-413a-91c8-300d33a0adbb"
+      },
+      {
+        "id": "comment_b90f435c-573a-482f-9960-6d5ca43e7ebd",
+        "authorId": "guest_979f8c8c-f080-4530-8d37-bf6cc50e7947",
+        "fp": "fp_ygdemf3r26",
+        "authorName": "samual griffin",
+        "text": "this is literally like 1% of the final game, that was literally the first version. cant wait for yall to speedrun it",
+        "createdAt": "2026-12-15T14:35:17.355Z"
       }
     ]
   },

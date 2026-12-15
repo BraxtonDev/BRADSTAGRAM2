@@ -100,7 +100,8 @@
         "likes": [],
         "replyTo": "i:comment_b90f435c-573a-482f-9960-6d5ca43e7ebd"
       }
-    ]
+    ],
+    "pinnedComment": "i:comment_b90f435c-573a-482f-9960-6d5ca43e7ebd"
   },
   {
     "id": "post_d52eaa30-cfa3-4d2e-8737-596b2b4cc1d9",

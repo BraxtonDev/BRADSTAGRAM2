@@ -120,6 +120,15 @@
         "authorName": "Crinkle_Waffle2",
         "text": "Bro, message me if you want.",
         "createdAt": "2026-12-16T06:06:23.051Z"
+      },
+      {
+        "id": "comment_b2aa7cae-ced2-4986-83ad-3bfee20ab5bf",
+        "authorId": "guest_44a1dfd6-d36a-4c71-960c-ac3218fe7bdc",
+        "authorName": "odd",
+        "text": "@Crinkle_Waffle2 I thought messages were still down sorry",
+        "createdAt": "2026-12-16T06:09:26.624Z",
+        "likes": [],
+        "replyTo": "i:comment_d3fbb11d-6b88-41e4-90e6-0c7a663e77b6"
       }
     ]
   },

@@ -39,6 +39,14 @@
         "likes": [
           "guest_44a1dfd6-d36a-4c71-960c-ac3218fe7bdc"
         ]
+      },
+      {
+        "id": "comment_1a8dc9a4-8fa3-4c31-88e0-295f87e5c3ea",
+        "authorId": "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Crinkle_Waffle2",
+        "text": "Yes, because this is not me. It is just my profile photo.",
+        "createdAt": "2026-12-16T03:41:03.169Z"
       }
     ]
   },

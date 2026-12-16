@@ -57,6 +57,14 @@
         "authorName": "Crinkle_Waffle2",
         "text": "just message me, bro",
         "createdAt": "2026-12-16T19:37:36.898Z"
+      },
+      {
+        "id": "comment_605b7af4-5307-4109-8f05-4b22c5665380",
+        "authorId": "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "shrimp_wizard11",
+        "text": "I like that animal",
+        "createdAt": "2026-12-16T20:14:42.351Z"
       }
     ]
   },

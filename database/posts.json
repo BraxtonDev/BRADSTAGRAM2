@@ -572,6 +572,14 @@
         "text": "yup",
         "createdAt": "2026-12-16T06:15:29.309Z",
         "likes": []
+      },
+      {
+        "id": "comment_4aa6cf55-1868-4217-a436-57dde792bfd5",
+        "authorId": "guest_81467896-6d71-4d3c-bab2-5cd771e564c8",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Ihave13inches",
+        "text": "ah yes, trans mask",
+        "createdAt": "2026-12-16T18:42:27.314Z"
       }
     ]
   },

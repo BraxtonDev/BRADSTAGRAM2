@@ -13,7 +13,16 @@
     "createdAt": "2026-12-16T05:01:43.682Z",
     "expiresAt": "2026-12-31T05:01:43.682Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_46ff85c5-cd89-4c25-aac7-3ace9e56d093",
+        "authorId": "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Crinkle_Waffle2",
+        "text": "Hell ya!",
+        "createdAt": "2026-12-16T05:24:22.880Z"
+      }
+    ]
   },
   {
     "id": "post_a8b077a5-06ac-4fda-851f-a7d08e051809",

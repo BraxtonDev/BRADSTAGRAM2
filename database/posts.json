@@ -101,43 +101,6 @@
     "comments": []
   },
   {
-    "id": "post_ab9f53ff-2414-410d-bec0-bbd6d2605772",
-    "authorId": "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0",
-    "fp": "fp_2212ulay9fz",
-    "authorName": "shrimp_wizard11",
-    "caption": "till",
-    "imageUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/post_1797447430502_ngyvr2x.jpg",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-16T18:57:11.773Z",
-    "expiresAt": "2026-12-31T18:57:11.773Z",
-    "likes": [],
-    "comments": [
-      {
-        "id": "comment_39bdbc1f-06c5-4d24-bea1-165d0b57a287",
-        "authorId": "guest_f757dd09-0eaf-45c1-8acb-5f2df12c80a0",
-        "fp": "fp_16bujmg2o5p",
-        "authorName": "Ja keel",
-        "text": "gay",
-        "createdAt": "2026-12-16T19:03:29.276Z",
-        "likes": [
-          "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2"
-        ]
-      },
-      {
-        "id": "comment_4b768cf3-18ed-4f77-b30d-0cb72cbf394b",
-        "authorId": "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0",
-        "fp": "fp_2212ulay9fz",
-        "authorName": "shrimp_wizard11",
-        "text": "who ask",
-        "createdAt": "2026-12-16T19:10:15.022Z"
-      }
-    ],
-    "editedAt": "2026-12-16T18:57:38.870Z"
-  },
-  {
     "id": "post_34645c35-aa52-482b-8c71-5fc724be7efb",
     "authorId": "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b",
     "authorName": "ihateoliver",

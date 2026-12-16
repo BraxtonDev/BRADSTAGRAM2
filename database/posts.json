@@ -32,6 +32,14 @@
         "authorName": "Crinkle_Waffle2",
         "text": "Possibly",
         "createdAt": "2026-12-16T16:58:04.187Z"
+      },
+      {
+        "id": "comment_3ab53d67-16bb-4a12-a82a-e1c62a368356",
+        "authorId": "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
+        "authorName": "Green Knight Speedrunner",
+        "text": "this could be true",
+        "createdAt": "2026-12-16T17:42:40.510Z",
+        "likes": []
       }
     ]
   },

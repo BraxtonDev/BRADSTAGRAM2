@@ -1049,7 +1049,16 @@
     "createdAt": "2026-12-15T18:02:08.077Z",
     "expiresAt": "2026-12-30T18:02:08.077Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_18964623-336a-42a1-aa66-647f17d81e03",
+        "authorId": "guest_44a1dfd6-d36a-4c71-960c-ac3218fe7bdc",
+        "authorName": "odd",
+        "text": "#crinkle_not_femboy #stop_bullying_crinkle #crinkle_support #justice_for_crinkle",
+        "createdAt": "2026-12-16T05:32:37.299Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_bc8c4c99-c3a0-4346-a579-2299c3c5b9b6",

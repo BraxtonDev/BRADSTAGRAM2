@@ -42,9 +42,10 @@
         "id": "comment_79ae7132-f142-4bf2-a2f6-cf4fc59c6dae",
         "authorId": "guest_44a1dfd6-d36a-4c71-960c-ac3218fe7bdc",
         "authorName": "odd",
-        "text": "I took me a solid 3 minutes to find",
+        "text": "It took me a solid 3 minutes to find",
         "createdAt": "2026-12-16T06:05:28.966Z",
-        "likes": []
+        "likes": [],
+        "editedAt": "2026-12-16T06:05:50.405Z"
       }
     ],
     "editedAt": "2026-12-16T06:04:17.456Z"

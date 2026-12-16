@@ -17,6 +17,14 @@
         "text": "lock in",
         "createdAt": "2026-12-16T20:43:37.918Z",
         "likes": []
+      },
+      {
+        "id": "comment_42536ae7-79fe-4ac5-badc-d2403616c73b",
+        "authorId": "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "shrimp_wizard11",
+        "text": "I did not say that",
+        "createdAt": "2026-12-16T20:44:01.875Z"
       }
     ]
   },

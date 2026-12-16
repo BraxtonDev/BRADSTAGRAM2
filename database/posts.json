@@ -13,7 +13,16 @@
     "createdAt": "2026-12-16T04:29:00.412Z",
     "expiresAt": "2026-12-31T04:29:00.412Z",
     "likes": [],
-    "comments": [],
+    "comments": [
+      {
+        "id": "comment_bd102724-02b8-4232-9474-41e1a0ec3092",
+        "authorId": "guest_44a1dfd6-d36a-4c71-960c-ac3218fe7bdc",
+        "authorName": "odd",
+        "text": "I hope you figure this out sorry for calling you a femboy but I will say you have potential if you ever change your mind",
+        "createdAt": "2026-12-16T04:58:23.320Z",
+        "likes": []
+      }
+    ],
     "editedAt": "2026-12-16T04:29:50.695Z"
   },
   {

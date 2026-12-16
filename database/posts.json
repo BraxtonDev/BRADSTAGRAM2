@@ -428,6 +428,14 @@
         "authorName": "Crinkle_Waffle2",
         "text": "That's true.",
         "createdAt": "2026-12-16T05:03:32.611Z"
+      },
+      {
+        "id": "comment_afebf3a0-81a8-4907-b49f-91f9b13de250",
+        "authorId": "guest_90acde32-97e7-40ea-adc9-e3848e13a4d1",
+        "authorName": "Oliver Durfees 15th alt",
+        "text": "yup",
+        "createdAt": "2026-12-16T06:14:37.812Z",
+        "likes": []
       }
     ],
     "editedAt": "2026-12-16T04:49:24.495Z"

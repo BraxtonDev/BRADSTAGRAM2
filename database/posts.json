@@ -21,6 +21,14 @@
         "authorName": "shrimp_wizard11",
         "text": "no one cares",
         "createdAt": "2026-12-16T15:22:57.917Z"
+      },
+      {
+        "id": "comment_fe8f7846-9701-48ce-ab4e-e1eac22855e9",
+        "authorId": "guest_f757dd09-0eaf-45c1-8acb-5f2df12c80a0",
+        "fp": "fp_16bujmg2o5p",
+        "authorName": "Ja keel",
+        "text": "67",
+        "createdAt": "2026-12-16T15:31:18.804Z"
       }
     ]
   },

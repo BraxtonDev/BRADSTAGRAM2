@@ -100,7 +100,10 @@
         "fp": "fp_3yrat6bm45",
         "authorName": "odd",
         "text": "still a .txt file",
-        "createdAt": "2026-12-16T00:27:24.522Z"
+        "createdAt": "2026-12-16T00:27:24.522Z",
+        "likes": [
+          "guest_44a1dfd6-d36a-4c71-960c-ac3218fe7bdc"
+        ]
       },
       {
         "id": "comment_3c562c06-9e4d-42b9-9b28-51709f2173be",

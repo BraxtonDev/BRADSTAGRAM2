@@ -13,7 +13,16 @@
     "createdAt": "2026-12-16T16:21:37.513Z",
     "expiresAt": "2026-12-31T16:21:37.513Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_6ca94fd3-de86-45ab-bf95-960930229c2f",
+        "authorId": "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b",
+        "authorName": "ihateoliver",
+        "text": "fuck I added spaces",
+        "createdAt": "2026-12-16T16:21:47.547Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_ca265554-026a-4108-82bf-3ea566caf5cc",

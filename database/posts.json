@@ -29,7 +29,16 @@
     "createdAt": "2026-12-16T16:25:46.939Z",
     "expiresAt": "2026-12-31T16:25:46.939Z",
     "likes": [],
-    "comments": [],
+    "comments": [
+      {
+        "id": "comment_ff4ab043-85f4-4d2e-b96e-8d00fb0d5aac",
+        "authorId": "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b",
+        "authorName": "ihateoliver",
+        "text": "owen u literally did that",
+        "createdAt": "2026-12-16T16:34:21.245Z",
+        "likes": []
+      }
+    ],
     "editedAt": "2026-12-16T16:32:12.803Z"
   },
   {

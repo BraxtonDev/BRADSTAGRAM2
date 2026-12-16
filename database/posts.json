@@ -4,7 +4,7 @@
     "authorId": "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295",
     "fp": "fp_3yrat6bm45",
     "authorName": "Crinkle_Waffle2",
-    "caption": "Who knows Tofu my goat.",
+    "caption": "Who knows Tofu my goat?",
     "imageUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/post_1797464194236_uy8vmb9.jpg",
     "videoUrl": "",
     "fileUrl": "",
@@ -13,7 +13,8 @@
     "createdAt": "2026-12-16T23:36:35.411Z",
     "expiresAt": "2026-12-31T23:36:35.411Z",
     "likes": [],
-    "comments": []
+    "comments": [],
+    "editedAt": "2026-12-16T23:36:45.668Z"
   },
   {
     "id": "post_68ea22a5-9a01-4bab-9af6-fbb4ee4f516a",

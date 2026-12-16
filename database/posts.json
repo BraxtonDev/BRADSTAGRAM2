@@ -49,6 +49,15 @@
         "text": "olivecord did not work in the crap store so I deleted it",
         "createdAt": "2026-12-16T20:48:06.568Z",
         "likes": []
+      },
+      {
+        "id": "comment_fa925db2-5482-4515-b88b-be3b4d9a2a1b",
+        "authorId": "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
+        "authorName": "Green Knight Speedrunner",
+        "text": "@OwenAI i didn't notice lol",
+        "createdAt": "2026-12-16T20:56:20.421Z",
+        "likes": [],
+        "replyTo": "i:comment_4d153f4a-5036-4da0-9478-e6389e18edb7"
       }
     ],
     "pinnedComment": "i:comment_4d153f4a-5036-4da0-9478-e6389e18edb7"

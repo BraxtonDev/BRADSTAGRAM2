@@ -13,7 +13,16 @@
     "createdAt": "2026-12-16T03:14:40.372Z",
     "expiresAt": "2026-12-31T03:14:40.372Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_b64a7e9d-6682-4b0d-bb96-838c1ab3400c",
+        "authorId": "guest_44a1dfd6-d36a-4c71-960c-ac3218fe7bdc",
+        "authorName": "odd",
+        "text": "you say that then post this",
+        "createdAt": "2026-12-16T03:38:50.905Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_e0c84c6c-dd70-4d82-a814-082e4e3aee55",

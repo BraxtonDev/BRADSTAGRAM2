@@ -251,14 +251,6 @@
     "likes": [],
     "comments": [
       {
-        "id": "comment_ff4ab043-85f4-4d2e-b96e-8d00fb0d5aac",
-        "authorId": "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b",
-        "authorName": "ihateoliver",
-        "text": "owen u literally did that",
-        "createdAt": "2026-12-16T16:34:21.245Z",
-        "likes": []
-      },
-      {
         "id": "comment_2e9d9a66-9a30-4285-8f17-7fe9901b0458",
         "authorId": "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b",
         "authorName": "ihateoliver",

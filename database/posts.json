@@ -13,7 +13,16 @@
     "createdAt": "2026-12-16T05:28:19.406Z",
     "expiresAt": "2026-12-31T05:28:19.406Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_753f9154-e4da-495f-91da-d25294710232",
+        "authorId": "guest_44a1dfd6-d36a-4c71-960c-ac3218fe7bdc",
+        "authorName": "odd",
+        "text": "can you just make it a link",
+        "createdAt": "2026-12-16T05:30:44.146Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_6da3e112-6aae-44ef-b1e2-0cf55473e047",

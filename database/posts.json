@@ -21,6 +21,14 @@
         "text": "and I'm not either",
         "createdAt": "2026-12-16T06:16:27.249Z",
         "likes": []
+      },
+      {
+        "id": "comment_154384f8-c469-46b8-aae5-3692fabe33ae",
+        "authorId": "guest_90acde32-97e7-40ea-adc9-e3848e13a4d1",
+        "authorName": "Oliver Durfees 15th alt",
+        "text": "nor a furry. I'm looking at you Elliot",
+        "createdAt": "2026-12-16T06:19:38.767Z",
+        "likes": []
       }
     ]
   },

@@ -29,7 +29,16 @@
     "createdAt": "2026-12-16T20:56:23.708Z",
     "expiresAt": "2026-12-31T20:56:23.708Z",
     "likes": [],
-    "comments": [],
+    "comments": [
+      {
+        "id": "comment_6cb1ca22-69d9-43f5-9428-7a4a53cc40db",
+        "authorId": "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
+        "authorName": "Green Knight Speedrunner",
+        "text": "wwww",
+        "createdAt": "2026-12-16T21:17:14.173Z",
+        "likes": []
+      }
+    ],
     "html": "<h1>Follow me!!!</h1>\n<i>We must beat Crinkle</i>"
   },
   {

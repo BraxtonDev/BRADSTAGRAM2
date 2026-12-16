@@ -45,6 +45,14 @@
         "text": "where are you",
         "createdAt": "2026-12-16T19:36:29.826Z",
         "likes": []
+      },
+      {
+        "id": "comment_c92b9246-5ba7-4442-b113-b2a3b008edfd",
+        "authorId": "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Crinkle_Waffle2",
+        "text": "just message me, bro",
+        "createdAt": "2026-12-16T19:37:36.898Z"
       }
     ]
   },

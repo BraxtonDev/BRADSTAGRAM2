@@ -38,7 +38,16 @@
     "createdAt": "2026-12-16T20:46:01.388Z",
     "expiresAt": "2026-12-31T20:46:01.388Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_4d153f4a-5036-4da0-9478-e6389e18edb7",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "authorName": "OwenAI",
+        "text": "olivecord did not work in the crap store so I deleted it",
+        "createdAt": "2026-12-16T20:48:06.568Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_f0927120-e35a-4f2a-8e48-ec58f30d49c5",

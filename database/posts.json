@@ -66,6 +66,14 @@
         "authorName": "Ihave13inches",
         "text": "why ru like this",
         "createdAt": "2026-12-16T18:39:48.553Z"
+      },
+      {
+        "id": "comment_979b2f6d-6c13-452d-973e-ad71274c6b24",
+        "authorId": "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "shrimp_wizard11",
+        "text": "this is a good poll",
+        "createdAt": "2026-12-16T18:49:04.102Z"
       }
     ]
   },

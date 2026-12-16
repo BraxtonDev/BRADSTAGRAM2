@@ -41,7 +41,16 @@
     "likes": [
       "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_294e1c8c-5017-4d9f-9e25-32761e19d801",
+        "authorId": "guest_44a1dfd6-d36a-4c71-960c-ac3218fe7bdc",
+        "authorName": "odd",
+        "text": "yeah",
+        "createdAt": "2026-12-16T23:48:32.632Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_d9ac9079-57da-47cc-b2f5-f58ebd5c0c4d",

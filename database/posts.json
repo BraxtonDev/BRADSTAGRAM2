@@ -29,6 +29,14 @@
         "text": "What file",
         "createdAt": "2026-12-16T20:32:46.481Z",
         "likes": []
+      },
+      {
+        "id": "comment_9e76617b-6954-4fdf-b61a-9b07b301d4cc",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "authorName": "OwenAI",
+        "text": "Nvm I just realized you meant Bradstagram",
+        "createdAt": "2026-12-16T20:33:05.715Z",
+        "likes": []
       }
     ]
   },

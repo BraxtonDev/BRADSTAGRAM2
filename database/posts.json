@@ -64,6 +64,14 @@
         "authorName": "shrimp_wizard11",
         "text": "what is this poll about",
         "createdAt": "2026-12-16T21:18:46.409Z"
+      },
+      {
+        "id": "comment_57a2a248-fe28-4d98-8791-e8d4bba0e2a3",
+        "authorId": "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Crinkle_Waffle2",
+        "text": "read the title",
+        "createdAt": "2026-12-16T21:23:04.652Z"
       }
     ]
   },

@@ -29,7 +29,16 @@
     "createdAt": "2026-12-16T05:44:21.018Z",
     "expiresAt": "2026-12-31T05:44:21.018Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_3db32aa3-9374-4dc5-a9f5-25a811360404",
+        "authorId": "guest_90acde32-97e7-40ea-adc9-e3848e13a4d1",
+        "authorName": "Oliver Durfees 15th alt",
+        "text": "I'm voting trans mask and I think people misinterpret that as you being a femboy",
+        "createdAt": "2026-12-16T05:46:39.147Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_28cefadf-b0d6-45bb-9a09-2f280077c7ab",

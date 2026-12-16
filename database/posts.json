@@ -57,6 +57,14 @@
         "authorName": "Crinkle_Waffle2",
         "text": "I know. Thank you...?",
         "createdAt": "2026-12-16T05:02:14.975Z"
+      },
+      {
+        "id": "comment_d85b21f6-a5cc-4dc6-98ec-0971f9573abf",
+        "authorId": "guest_44a1dfd6-d36a-4c71-960c-ac3218fe7bdc",
+        "authorName": "odd",
+        "text": "also that person is a bigot, be who you are",
+        "createdAt": "2026-12-16T05:24:51.285Z",
+        "likes": []
       }
     ],
     "editedAt": "2026-12-16T04:29:50.695Z"

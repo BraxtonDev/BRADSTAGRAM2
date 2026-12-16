@@ -68,6 +68,14 @@
         "createdAt": "2026-12-16T00:22:40.412Z",
         "likes": [],
         "replyTo": "i:comment_61ab6d44-a003-4cfd-9d4f-b883a74c1c91"
+      },
+      {
+        "id": "comment_3bc6482d-f96e-4fe5-9293-e6fe0acee6c8",
+        "authorId": "guest_44a1dfd6-d36a-4c71-960c-ac3218fe7bdc",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "odd",
+        "text": "when I open it it is a .txt file",
+        "createdAt": "2026-12-16T00:25:50.296Z"
       }
     ]
   },

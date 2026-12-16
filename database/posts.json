@@ -13,7 +13,16 @@
     "createdAt": "2026-12-16T06:16:03.883Z",
     "expiresAt": "2026-12-31T06:16:03.883Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_13fe2e78-904d-473c-bf04-e84a607dca71",
+        "authorId": "guest_90acde32-97e7-40ea-adc9-e3848e13a4d1",
+        "authorName": "Oliver Durfees 15th alt",
+        "text": "and I'm not either",
+        "createdAt": "2026-12-16T06:16:27.249Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_7e188cd6-3f69-438e-809c-6fb965ca39b2",

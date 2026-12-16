@@ -658,7 +658,16 @@
     "likes": [
       "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_869d47c5-c309-410d-b3b0-fd89789599fd",
+        "authorId": "guest_567e04ae-f8d1-434c-8a3c-8bd8fde242fc",
+        "authorName": "Mainly_zahii<3",
+        "text": "hmmm I wonder who this issssss",
+        "createdAt": "2026-12-16T16:12:01.230Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_ba49d3ae-7c90-4e2b-8638-f60fd2274363",

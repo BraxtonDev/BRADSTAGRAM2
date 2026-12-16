@@ -21,6 +21,14 @@
         "authorName": "The Ragebaiter",
         "text": "Yep",
         "createdAt": "2026-12-16T20:32:45.703Z"
+      },
+      {
+        "id": "comment_2f8991f6-fe66-430d-a2c5-163d2297e9e6",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "authorName": "OwenAI",
+        "text": "What file",
+        "createdAt": "2026-12-16T20:32:46.481Z",
+        "likes": []
       }
     ]
   },

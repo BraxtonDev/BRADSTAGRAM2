@@ -1267,6 +1267,9 @@
     "name": "PFRDragon >:D",
     "bio": "I like snakes",
     "fp": "fp_3yrat6bm45",
-    "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1797456345415_kyraz2v.jpg"
+    "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1797456345415_kyraz2v.jpg",
+    "following": [
+      "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295"
+    ]
   }
 }

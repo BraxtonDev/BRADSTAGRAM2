@@ -655,6 +655,14 @@
         "likes": [
           "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2"
         ]
+      },
+      {
+        "id": "comment_94cf773f-2409-4756-a85d-22791caf417c",
+        "authorId": "guest_44a1dfd6-d36a-4c71-960c-ac3218fe7bdc",
+        "authorName": "odd",
+        "text": "yay",
+        "createdAt": "2026-12-16T23:49:20.925Z",
+        "likes": []
       }
     ],
     "editedAt": "2026-12-16T16:32:12.803Z"

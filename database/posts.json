@@ -9,7 +9,16 @@
     "createdAt": "2026-12-16T20:43:21.734Z",
     "expiresAt": "2026-12-31T20:43:21.734Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_5defd8c6-dfd3-4519-8bc8-1e416f933a11",
+        "authorId": "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
+        "authorName": "Green Knight Speedrunner",
+        "text": "lock in",
+        "createdAt": "2026-12-16T20:43:37.918Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_f0927120-e35a-4f2a-8e48-ec58f30d49c5",

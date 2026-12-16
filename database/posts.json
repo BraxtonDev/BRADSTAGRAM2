@@ -20,7 +20,7 @@
     "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
     "authorName": "OwenAI",
     "title": "Crap Store policy change",
-    "caption": "Apps that don't work will now be deleted. #CrapStore",
+    "caption": "Apps that don't work will now be deleted. Also you cannot post cuss words in the game title, description, etc. #CrapStore",
     "imageUrl": "",
     "videoUrl": "",
     "fileUrl": "",
@@ -29,7 +29,8 @@
     "createdAt": "2026-12-16T16:25:46.939Z",
     "expiresAt": "2026-12-31T16:25:46.939Z",
     "likes": [],
-    "comments": []
+    "comments": [],
+    "editedAt": "2026-12-16T16:32:12.803Z"
   },
   {
     "id": "post_8aef2c36-e93c-44e8-91d4-1892529922b4",

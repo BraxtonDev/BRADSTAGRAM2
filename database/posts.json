@@ -29,7 +29,16 @@
     "createdAt": "2026-12-16T19:28:28.063Z",
     "expiresAt": "2026-12-31T19:28:28.063Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_450d1cfd-ac63-418c-a450-368082459b12",
+        "authorId": "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
+        "authorName": "Green Knight Speedrunner",
+        "text": "who is twuh",
+        "createdAt": "2026-12-16T19:32:50.305Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_c11a4683-b1bb-41b1-b56e-84e410367e54",

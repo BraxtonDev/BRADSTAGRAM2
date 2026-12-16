@@ -76,6 +76,15 @@
         "authorName": "odd",
         "text": "when I open it it is a .txt file",
         "createdAt": "2026-12-16T00:25:50.296Z"
+      },
+      {
+        "id": "comment_0f2b1113-107b-43aa-987d-db53b6350f1f",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "authorName": "OwenAI",
+        "text": "@odd you have to right click and save as html",
+        "createdAt": "2026-12-16T00:26:16.380Z",
+        "likes": [],
+        "replyTo": "i:comment_3bc6482d-f96e-4fe5-9293-e6fe0acee6c8"
       }
     ]
   },

@@ -13,7 +13,16 @@
     "createdAt": "2026-12-16T14:12:38.869Z",
     "expiresAt": "2026-12-31T14:12:38.869Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_393678fc-d6bd-4a3c-9189-35ad03ca9e6b",
+        "authorId": "guest_f757dd09-0eaf-45c1-8acb-5f2df12c80a0",
+        "fp": "fp_16bujmg2o5p",
+        "authorName": "Ja keel",
+        "text": "You are fat",
+        "createdAt": "2026-12-16T14:13:21.544Z"
+      }
+    ]
   },
   {
     "id": "post_c44f785c-e65a-464e-96d1-3258efe16f86",

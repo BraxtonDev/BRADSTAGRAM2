@@ -1706,22 +1706,6 @@
     ]
   },
   {
-    "id": "post_350bc6ad-9a01-4c6e-9790-70ad8fb32702",
-    "authorId": "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0",
-    "fp": "fp_2212ulay9fz",
-    "authorName": "shrimp_wizard11",
-    "caption": "i made this",
-    "imageUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/post_1797368600158_vx4cuaa.jpg",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-15T21:03:21.758Z",
-    "expiresAt": "2026-12-30T21:03:21.758Z",
-    "likes": [],
-    "comments": []
-  },
-  {
     "id": "post_86f860b8-4ff9-4589-895a-69e65f559ecd",
     "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
     "authorName": "OwenAI",

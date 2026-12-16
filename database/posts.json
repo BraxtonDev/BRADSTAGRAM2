@@ -101,6 +101,15 @@
         "authorName": "odd",
         "text": "still a .txt file",
         "createdAt": "2026-12-16T00:27:24.522Z"
+      },
+      {
+        "id": "comment_3c562c06-9e4d-42b9-9b28-51709f2173be",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "authorName": "OwenAI",
+        "text": "@odd then rename to HTML and open (are you on Chromebook btw) (also you had the launcher before you don't need the new one)",
+        "createdAt": "2026-12-16T00:29:54.111Z",
+        "likes": [],
+        "replyTo": "i:comment_9b3eb3a0-fc43-4d4a-a503-11d2d9509634"
       }
     ]
   },

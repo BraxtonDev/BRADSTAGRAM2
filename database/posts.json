@@ -29,7 +29,16 @@
     "createdAt": "2026-12-16T18:41:41.070Z",
     "expiresAt": "2026-12-31T18:41:41.070Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_3d2f29aa-2905-4a46-8a52-412af8dddc8c",
+        "authorId": "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "shrimp_wizard11",
+        "text": "that look so good",
+        "createdAt": "2026-12-16T18:48:19.653Z"
+      }
+    ]
   },
   {
     "id": "post_04c7debd-b48d-4bb6-9af6-6830b245353c",

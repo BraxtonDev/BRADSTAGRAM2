@@ -15,7 +15,16 @@
     "likes": [
       "guest_94c5594e-ceb7-44c5-b191-f2407dbcc7fe"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_5373c9fe-4f2c-4c9f-b48e-dda63978d0b7",
+        "authorId": "guest_81467896-6d71-4d3c-bab2-5cd771e564c8",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Ihave13inches",
+        "text": "why ru like this",
+        "createdAt": "2026-12-16T18:39:48.553Z"
+      }
+    ]
   },
   {
     "id": "post_5d918f73-24a1-435c-83c0-510e6d5fbf40",

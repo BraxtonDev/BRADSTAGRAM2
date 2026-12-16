@@ -178,6 +178,14 @@
         "text": "yup",
         "createdAt": "2026-12-16T06:15:29.309Z",
         "likes": []
+      },
+      {
+        "id": "comment_f9c45a0f-7c2a-476e-a04c-95862d4c1df7",
+        "authorId": "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "shrimp_wizard11",
+        "text": "what is the rhte answer on the poll",
+        "createdAt": "2026-12-16T13:29:22.933Z"
       }
     ]
   },

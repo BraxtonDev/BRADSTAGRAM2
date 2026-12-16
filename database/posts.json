@@ -13,7 +13,16 @@
     "createdAt": "2026-12-15T23:58:19.733Z",
     "expiresAt": "2026-12-30T23:58:19.733Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_17351df9-364a-4e42-a57c-e91309e7d1cd",
+        "authorId": "guest_f757dd09-0eaf-45c1-8acb-5f2df12c80a0",
+        "fp": "fp_16bujmg2o5p",
+        "authorName": "Ja keel",
+        "text": "Thank you",
+        "createdAt": "2026-12-16T00:01:08.507Z"
+      }
+    ]
   },
   {
     "id": "post_e12ebd18-6d7a-4c00-abac-09fc0f169aff",

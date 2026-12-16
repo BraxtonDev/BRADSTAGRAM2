@@ -15,14 +15,6 @@
     "likes": [],
     "comments": [
       {
-        "id": "comment_5df8477a-6b58-4116-aa3d-a33a397514a7",
-        "authorId": "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0",
-        "fp": "fp_2212ulay9fz",
-        "authorName": "shrimp_wizard11",
-        "text": "ok how",
-        "createdAt": "2026-12-16T21:39:40.626Z"
-      },
-      {
         "id": "comment_2c574bf3-36c9-406d-b969-0ce70c87bb30",
         "authorId": "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295",
         "fp": "fp_3yrat6bm45",

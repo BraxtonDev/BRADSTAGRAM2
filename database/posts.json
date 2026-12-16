@@ -264,7 +264,9 @@
         "authorName": "ihateoliver",
         "text": "where did olivecord go",
         "createdAt": "2026-12-16T16:35:00.233Z",
-        "likes": []
+        "likes": [
+          "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2"
+        ]
       }
     ],
     "editedAt": "2026-12-16T16:32:12.803Z"

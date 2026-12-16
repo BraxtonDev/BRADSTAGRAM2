@@ -72,6 +72,14 @@
         "text": "this could be true",
         "createdAt": "2026-12-16T17:42:40.510Z",
         "likes": []
+      },
+      {
+        "id": "comment_ce7a1c1b-6b93-4ff9-a6e9-00146503e2c0",
+        "authorId": "guest_155e4863-1117-4c09-a5a3-ce12f0daf21a",
+        "fp": "fp_13p7jc8ngij",
+        "authorName": "green",
+        "text": "agreed",
+        "createdAt": "2026-12-16T18:35:14.512Z"
       }
     ]
   },

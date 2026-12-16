@@ -20,7 +20,9 @@
         "authorName": "odd",
         "text": "you say that then post this",
         "createdAt": "2026-12-16T03:38:50.905Z",
-        "likes": []
+        "likes": [
+          "guest_44a1dfd6-d36a-4c71-960c-ac3218fe7bdc"
+        ]
       }
     ]
   },

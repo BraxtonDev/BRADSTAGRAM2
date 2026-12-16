@@ -73,6 +73,14 @@
         "authorName": "shrimp_wizard11",
         "text": "that look so good",
         "createdAt": "2026-12-16T18:48:19.653Z"
+      },
+      {
+        "id": "comment_cc9249e2-5ded-4cbe-98ab-efe7e1b841d3",
+        "authorId": "guest_06b98e07-376a-4ae5-94c2-775cce82cb32",
+        "authorName": "Lesluk",
+        "text": "SHEEESH peak",
+        "createdAt": "2026-12-16T19:12:42.369Z",
+        "likes": []
       }
     ]
   },

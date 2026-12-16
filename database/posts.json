@@ -13,7 +13,16 @@
     "createdAt": "2026-12-16T14:16:36.109Z",
     "expiresAt": "2026-12-31T14:16:36.109Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_fead320a-ed82-4b62-8ca1-70bf1d094e04",
+        "authorId": "guest_979f8c8c-f080-4530-8d37-bf6cc50e7947",
+        "fp": "fp_ygdemf3r26",
+        "authorName": "REAL tung tung",
+        "text": "nahh bro this has to be fake you had to use the debug mode",
+        "createdAt": "2026-12-16T14:38:48.258Z"
+      }
+    ]
   },
   {
     "id": "post_e5e767ce-3155-4174-8145-c6a16cc40906",

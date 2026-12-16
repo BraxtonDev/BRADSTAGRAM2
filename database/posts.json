@@ -21,6 +21,14 @@
         "authorName": "REAL tung tung",
         "text": "nahh bro this has to be fake you had to use the debug mode",
         "createdAt": "2026-12-16T14:38:48.258Z"
+      },
+      {
+        "id": "comment_3d5b22c2-bd87-447c-ba54-2408b684c0ac",
+        "authorId": "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
+        "authorName": "Green Knight Speedrunner",
+        "text": "debug mode????",
+        "createdAt": "2026-12-16T14:49:28.319Z",
+        "likes": []
       }
     ]
   },

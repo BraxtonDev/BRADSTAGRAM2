@@ -192,6 +192,14 @@
         "authorName": "DanTheEel",
         "text": "smtn abt the API key is not working",
         "createdAt": "2026-12-17T16:49:35.561Z"
+      },
+      {
+        "id": "comment_48df8ea5-50b2-4520-b41e-c2bcdbbc21ea",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "authorName": "Karl Marx",
+        "text": "No",
+        "createdAt": "2026-12-17T17:46:30.126Z",
+        "likes": []
       }
     ]
   },

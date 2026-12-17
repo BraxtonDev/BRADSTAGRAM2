@@ -579,6 +579,14 @@
         "authorName": "SlatOut",
         "text": "wtf",
         "createdAt": "2026-12-17T19:00:26.539Z"
+      },
+      {
+        "id": "comment_98dd8f39-556b-4cf1-b5aa-5ba13e8e4c2b",
+        "authorId": "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295",
+        "authorName": "Crinkle_Waffle2",
+        "text": "I'm getting low on battery do you wanna plug me in?",
+        "createdAt": "2026-12-17T23:44:55.166Z",
+        "likes": []
       }
     ]
   },

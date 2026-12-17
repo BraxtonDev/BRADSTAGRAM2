@@ -622,7 +622,9 @@
     "bio": ""
   },
   "guest_155e4863-1117-4c09-a5a3-ce12f0daf21a": {
-    "following": [],
+    "following": [
+      "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c"
+    ],
     "name": "the EVIL green goon",
     "bio": "I'm just EVIL green",
     "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1797532775043_mric935.jpg"

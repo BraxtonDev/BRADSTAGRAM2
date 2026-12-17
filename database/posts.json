@@ -13,7 +13,16 @@
     "createdAt": "2026-12-17T16:47:53.919Z",
     "expiresAt": "2027-01-01T16:47:53.919Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_1e4e8b66-7e48-405b-b141-bebb2e50ba73",
+        "authorId": "guest_0d4b5f3a-bfdf-4e3b-a99a-229e480c6f95",
+        "fp": "fp_qv6i257mus",
+        "authorName": "DanTheEel",
+        "text": "smtn abt the API key is not working",
+        "createdAt": "2026-12-17T16:49:35.561Z"
+      }
+    ]
   },
   {
     "id": "post_9f858a4d-c6aa-4a2a-9ed1-228d2ee96fac",

@@ -21,6 +21,14 @@
         "text": "idk bro",
         "createdAt": "2026-12-17T16:24:21.779Z",
         "likes": []
+      },
+      {
+        "id": "comment_bb3f6618-4ec1-4c1b-806d-f91120b31c3d",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "authorName": "OwenAI",
+        "text": "CRINKLE IS A TRAITOR WHO HAS NOT BEEN IN MY ELA CLASS FOR 2 DAYS.",
+        "createdAt": "2026-12-17T16:27:01.601Z",
+        "likes": []
       }
     ]
   },

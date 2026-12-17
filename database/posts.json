@@ -74,6 +74,15 @@
         "likes": [
           "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2"
         ]
+      },
+      {
+        "id": "comment_d9833910-7782-4e52-b53b-c46b18478307",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "authorName": "OwenAI",
+        "text": "@GreenKnightSpeedrunner hes not dead tho",
+        "createdAt": "2026-12-17T16:44:10.424Z",
+        "likes": [],
+        "replyTo": "i:comment_34dc9a27-7617-4b43-824a-d80a71cc6019"
       }
     ]
   },

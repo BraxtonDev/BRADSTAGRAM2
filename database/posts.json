@@ -13,7 +13,16 @@
     "createdAt": "2026-12-17T16:27:47.276Z",
     "expiresAt": "2027-01-01T16:27:47.276Z",
     "likes": [],
-    "comments": [],
+    "comments": [
+      {
+        "id": "comment_702d87d2-bd50-48bd-a216-1806b33fd51e",
+        "authorId": "guest_68d4e0ca-2265-46c1-af65-cf33c7f2aed0",
+        "authorName": "TuffEpicVerity67911",
+        "text": "why is there not a \"none\" option",
+        "createdAt": "2026-12-17T16:31:24.485Z",
+        "likes": []
+      }
+    ],
     "editedAt": "2026-12-17T16:29:24.544Z"
   },
   {

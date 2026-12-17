@@ -4085,24 +4085,6 @@
     ]
   },
   {
-    "id": "post_1d195a52-e947-4dde-8b8d-40a95b8dc658",
-    "authorId": "guest_155e4863-1117-4c09-a5a3-ce12f0daf21a",
-    "fp": "fp_13p7jc8ngij",
-    "authorName": "green",
-    "caption": "hhhhhhhhhhhhhhhh",
-    "imageUrl": "",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-14T19:26:24.376Z",
-    "expiresAt": "2026-12-29T19:26:24.376Z",
-    "likes": [
-      "guest_155e4863-1117-4c09-a5a3-ce12f0daf21a"
-    ],
-    "comments": []
-  },
-  {
     "id": "post_5fe871a4-42d4-4e80-9d85-5001b7c23760",
     "authorId": "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
     "authorName": "OfficialEvilLucas",

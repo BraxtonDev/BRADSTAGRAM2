@@ -1,21 +1,5 @@
 [
   {
-    "id": "post_42ca9a88-6b71-4baa-a711-7f64f15725bf",
-    "authorId": "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0",
-    "fp": "fp_2212ulay9fz",
-    "authorName": "shrimp_wizard11",
-    "caption": "who is delting  this post",
-    "imageUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/post_1797540633751_z9h6iye.jpg",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-17T20:50:36.164Z",
-    "expiresAt": "2027-01-01T20:50:36.164Z",
-    "likes": [],
-    "comments": []
-  },
-  {
     "id": "post_91e388de-e7e0-4c7d-a10c-beaa9b3e3ad3",
     "authorId": "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b",
     "authorName": "kiidkatzereal",

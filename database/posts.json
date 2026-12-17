@@ -37,6 +37,14 @@
         "text": "Karl Marx is owen btw",
         "createdAt": "2026-12-17T16:43:05.990Z",
         "likes": []
+      },
+      {
+        "id": "comment_bc082960-54a4-49bf-9ac3-7d28eacf3182",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "authorName": "OwenAI",
+        "text": "#Lmao",
+        "createdAt": "2026-12-17T16:43:41.432Z",
+        "likes": []
       }
     ]
   },

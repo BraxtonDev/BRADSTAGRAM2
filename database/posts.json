@@ -167,6 +167,14 @@
         "text": "yeeeeeeeeeeesssssssssssssssssssssssssssss",
         "createdAt": "2026-12-16T23:48:06.993Z",
         "likes": []
+      },
+      {
+        "id": "comment_80102f43-be15-481a-b39e-b0774a7b4ae6",
+        "authorId": "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "shrimp_wizard11",
+        "text": "yes",
+        "createdAt": "2026-12-17T14:29:15.838Z"
       }
     ],
     "editedAt": "2026-12-16T23:36:45.668Z"

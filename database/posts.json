@@ -13,7 +13,16 @@
     "createdAt": "2026-12-17T00:01:50.115Z",
     "expiresAt": "2027-01-01T00:01:50.115Z",
     "likes": [],
-    "comments": [],
+    "comments": [
+      {
+        "id": "comment_b1ae60ae-51d3-4fe7-8a7f-6808c99cfe2e",
+        "authorId": "guest_90acde32-97e7-40ea-adc9-e3848e13a4d1",
+        "authorName": "Oliver Durfees 15th alt",
+        "text": "boo it doesn't work",
+        "createdAt": "2026-12-17T00:02:20.856Z",
+        "likes": []
+      }
+    ],
     "html": "data:text/html,<h1 onclick=Y=Y?Y:150><img onerror=\"X=W=500;Y=setInterval(_=>(p.style.margin=X+Y<30?Y=-1:(Y&&--Y)+' '+(X=--X?X:W-Y),height=W-Y))\"src=?>&<p id=p>Y"
   },
   {

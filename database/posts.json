@@ -40,7 +40,16 @@
     "createdAt": "2026-12-17T21:06:42.033Z",
     "expiresAt": "2027-01-01T21:06:42.033Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_9adbbc10-30fc-4152-95bc-9dcb0deb3c65",
+        "authorId": "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b",
+        "authorName": "kiidkatzereal",
+        "text": "what does that mean",
+        "createdAt": "2026-12-17T21:27:08.958Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_28e1fc8f-3758-4ee5-8c6e-0c0d6c7fcb8a",

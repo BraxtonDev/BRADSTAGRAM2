@@ -31,7 +31,16 @@
     "likes": [
       "guest_0d4b5f3a-bfdf-4e3b-a99a-229e480c6f95"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_0c9e6dac-824d-49ea-89df-032441f88786",
+        "authorId": "guest_54849052-8c45-48ad-b8d9-5f539ce7bc57",
+        "fp": "fp_m6wf4ylgdu",
+        "authorName": "SlatOut",
+        "text": "can u stop ts coeny",
+        "createdAt": "2026-12-17T21:11:05.474Z"
+      }
+    ]
   },
   {
     "id": "post_af76a2a0-32ae-4f15-97d7-e1f450c8fbd5",

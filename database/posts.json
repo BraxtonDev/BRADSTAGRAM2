@@ -121,6 +121,15 @@
         "text": "........................",
         "createdAt": "2026-12-17T18:03:17.706Z",
         "likes": []
+      },
+      {
+        "id": "comment_dcf3ea76-c94c-470e-ab03-331cdf2c55c8",
+        "authorId": "guest_567e04ae-f8d1-434c-8a3c-8bd8fde242fc",
+        "authorName": "ティルラバー:3",
+        "text": "@OwenAI wat",
+        "createdAt": "2026-12-17T18:14:57.849Z",
+        "likes": [],
+        "replyTo": "i:comment_cacda4e7-e512-4b19-8b9c-bac85b00369d"
       }
     ],
     "editedAt": "2026-12-17T17:55:14.899Z"

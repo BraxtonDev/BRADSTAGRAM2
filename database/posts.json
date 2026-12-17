@@ -13,7 +13,16 @@
     "createdAt": "2026-12-17T20:18:39.284Z",
     "expiresAt": "2027-01-01T20:18:39.284Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_82163b01-7041-4504-92d2-231c27715a9e",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "authorName": "OwenAI",
+        "text": "what the freak",
+        "createdAt": "2026-12-17T20:19:51.934Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_6d5b016e-4fb0-4437-97e3-afa507d579e7",

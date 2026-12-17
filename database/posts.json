@@ -86,6 +86,15 @@
         "text": "fuck",
         "createdAt": "2026-12-17T15:07:46.608Z",
         "likes": []
+      },
+      {
+        "id": "comment_8965a199-4c62-46f2-b0a7-a50f3ac4d063",
+        "authorId": "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
+        "authorName": "Green Knight Speedrunner",
+        "text": "@thegreengoon I will do it, one way or another",
+        "createdAt": "2026-12-17T15:10:48.027Z",
+        "likes": [],
+        "replyTo": "i:comment_078c0706-c099-4f78-8cf9-721b0511669b"
       }
     ]
   },

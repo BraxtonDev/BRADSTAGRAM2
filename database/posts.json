@@ -6510,7 +6510,9 @@
     "fileSize": 0,
     "createdAt": "2026-12-12T14:19:24.863Z",
     "expiresAt": "2026-12-27T14:19:24.863Z",
-    "likes": [],
+    "likes": [
+      "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e"
+    ],
     "comments": [
       {
         "id": "comment_9c8464cc-2ef1-4d24-b835-24b5d92dc065",

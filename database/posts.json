@@ -20,7 +20,9 @@
         "authorName": "Lesluk",
         "text": "that's Robert e. legal",
         "createdAt": "2026-12-17T20:24:32.846Z",
-        "likes": []
+        "likes": [
+          "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2"
+        ]
       },
       {
         "id": "comment_86d53baf-86d1-4c9a-bf3f-0865f2e05a99",

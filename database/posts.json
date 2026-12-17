@@ -434,6 +434,14 @@
         "text": "idk",
         "createdAt": "2026-12-17T17:18:58.770Z",
         "likes": []
+      },
+      {
+        "id": "comment_4530413d-b244-4003-bf71-29eca87ad292",
+        "authorId": "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295",
+        "fp": "fp_3yrat6bm45",
+        "authorName": "Crinkle_Waffle2",
+        "text": "I'm getting an assessment soon",
+        "createdAt": "2026-12-17T19:33:16.006Z"
       }
     ]
   },

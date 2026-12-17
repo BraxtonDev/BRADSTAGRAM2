@@ -21,6 +21,14 @@
         "text": "I cant see",
         "createdAt": "2026-12-17T19:45:30.985Z",
         "likes": []
+      },
+      {
+        "id": "comment_69096e90-4a23-47c9-acd3-06770e4df4c8",
+        "authorId": "guest_54849052-8c45-48ad-b8d9-5f539ce7bc57",
+        "fp": "fp_m6wf4ylgdu",
+        "authorName": "SlatOut",
+        "text": "ew",
+        "createdAt": "2026-12-17T19:46:05.333Z"
       }
     ]
   },

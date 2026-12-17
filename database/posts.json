@@ -72,6 +72,14 @@
         "text": "peak:DDDDDDDD",
         "createdAt": "2026-12-17T17:53:59.087Z",
         "likes": []
+      },
+      {
+        "id": "comment_cacda4e7-e512-4b19-8b9c-bac85b00369d",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "authorName": "OwenAI",
+        "text": "........................",
+        "createdAt": "2026-12-17T18:03:17.706Z",
+        "likes": []
       }
     ],
     "editedAt": "2026-12-17T17:55:14.899Z"

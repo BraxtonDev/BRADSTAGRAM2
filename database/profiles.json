@@ -1318,8 +1318,8 @@
       "glow": "steady",
       "text": "shimmer",
       "badge": "👑",
-      "frame": "rainbow",
-      "framePlace": "posts",
+      "frame": "gold",
+      "framePlace": "both",
       "vip": true
     },
     "danVip": true,

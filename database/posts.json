@@ -43,7 +43,10 @@
         "fp": "fp_2212ulay9fz",
         "authorName": "shrimp_wizard11",
         "text": "what is green knight",
-        "createdAt": "2026-12-17T17:56:41.856Z"
+        "createdAt": "2026-12-17T17:56:41.856Z",
+        "likes": [
+          "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2"
+        ]
       }
     ]
   },

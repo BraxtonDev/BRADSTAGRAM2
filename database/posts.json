@@ -9,16 +9,7 @@
     "createdAt": "2026-12-17T18:01:02.294Z",
     "expiresAt": "2027-01-01T18:01:02.294Z",
     "likes": [],
-    "comments": [
-      {
-        "id": "comment_cb567d2c-edcd-4700-af62-54c89bef0807",
-        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
-        "authorName": "OwenAI",
-        "text": "Guys I actually did not post this one I swear",
-        "createdAt": "2026-12-17T18:01:35.348Z",
-        "likes": []
-      }
-    ]
+    "comments": []
   },
   {
     "id": "post_a2b0de4d-b561-446e-9738-d156e7d78cf6",

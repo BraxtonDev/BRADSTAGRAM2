@@ -1,17 +1,5 @@
 [
   {
-    "id": "post_ba5bb59d-d266-4c04-bfa0-25ecb690373a",
-    "authorId": "guest_8bd00fb0-0226-4cdf-89c4-29b896a0e3ca",
-    "authorName": "EVIL Uncle Ekber",
-    "caption": "Hi",
-    "imageUrl": "",
-    "videoUrl": "",
-    "createdAt": "2026-12-17T18:44:29.610Z",
-    "expiresAt": "2027-01-01T18:44:29.610Z",
-    "likes": [],
-    "comments": []
-  },
-  {
     "id": "post_5d1aca1e-0fd1-4495-959e-d9c632845750",
     "authorId": "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295",
     "fp": "fp_3yrat6bm45",

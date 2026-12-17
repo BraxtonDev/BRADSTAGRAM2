@@ -83,6 +83,14 @@
         "authorName": "shrimp_wizard11",
         "text": "thay are sick I think",
         "createdAt": "2026-12-17T16:28:57.970Z"
+      },
+      {
+        "id": "comment_4c55a2b3-2a99-4aa2-b00e-0a582c4b1873",
+        "authorId": "guest_0d4b5f3a-bfdf-4e3b-a99a-229e480c6f95",
+        "fp": "fp_qv6i257mus",
+        "authorName": "DanTheEel",
+        "text": "idk",
+        "createdAt": "2026-12-17T16:34:23.417Z"
       }
     ]
   },

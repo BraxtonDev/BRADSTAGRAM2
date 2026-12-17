@@ -13,7 +13,16 @@
     "createdAt": "2026-12-17T18:35:43.990Z",
     "expiresAt": "2027-01-01T18:35:43.990Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_ebf02a2c-0f90-48b0-a5cf-294bc939b723",
+        "authorId": "guest_54849052-8c45-48ad-b8d9-5f539ce7bc57",
+        "fp": "fp_m6wf4ylgdu",
+        "authorName": "SlatOut",
+        "text": "can he charge my dog?",
+        "createdAt": "2026-12-17T18:36:19.048Z"
+      }
+    ]
   },
   {
     "id": "post_ddb9b875-af9f-4d61-a0c2-b664130258b8",

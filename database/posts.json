@@ -21,6 +21,14 @@
         "text": "Kill the evil green goon",
         "createdAt": "2026-12-17T18:30:39.082Z",
         "likes": []
+      },
+      {
+        "id": "comment_07f20237-0330-4457-a337-bfcb7b782493",
+        "authorId": "guest_54849052-8c45-48ad-b8d9-5f539ce7bc57",
+        "fp": "fp_m6wf4ylgdu",
+        "authorName": "SlatOut",
+        "text": "nah wtf kinda AI is this",
+        "createdAt": "2026-12-17T18:30:42.145Z"
       }
     ]
   },

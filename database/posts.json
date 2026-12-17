@@ -13,7 +13,16 @@
     "createdAt": "2026-12-17T16:21:59.673Z",
     "expiresAt": "2027-01-01T16:21:59.673Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_9140d190-bf67-4379-8be1-c5cc4b6b457d",
+        "authorId": "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
+        "authorName": "Green Knight Speedrunner",
+        "text": "idk bro",
+        "createdAt": "2026-12-17T16:24:21.779Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_1f0780e8-fb68-461f-bac9-31c444e20e6a",

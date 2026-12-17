@@ -19,6 +19,14 @@
         "text": "Good job!",
         "createdAt": "2026-12-17T18:02:48.621Z",
         "likes": []
+      },
+      {
+        "id": "comment_88168483-dc8f-492e-959f-ea5a19956589",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "authorName": "OwenAI",
+        "text": "Who th is @thegreengoop",
+        "createdAt": "2026-12-17T18:07:59.255Z",
+        "likes": []
       }
     ]
   },

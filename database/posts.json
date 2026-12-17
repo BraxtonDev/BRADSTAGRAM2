@@ -21,6 +21,14 @@
         "authorName": "SlatOut",
         "text": "stfu",
         "createdAt": "2026-12-17T20:41:07.408Z"
+      },
+      {
+        "id": "comment_4a662e28-142a-4ae0-b336-8fc5ee365ac9",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "authorName": "OwenAI",
+        "text": "🥀",
+        "createdAt": "2026-12-17T20:43:15.374Z",
+        "likes": []
       }
     ]
   },

@@ -13,7 +13,16 @@
     "createdAt": "2026-12-17T17:51:44.581Z",
     "expiresAt": "2027-01-01T17:51:44.581Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_5f1d1a01-a87d-4002-bf23-6f444dbd01e5",
+        "authorId": "guest_567e04ae-f8d1-434c-8a3c-8bd8fde242fc",
+        "authorName": "Mainly_zahii<3",
+        "text": "peak:DDDDDDDD",
+        "createdAt": "2026-12-17T17:53:59.087Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_348025de-139c-4945-9f79-7901ad461ed2",

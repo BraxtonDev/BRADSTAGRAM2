@@ -31,7 +31,16 @@
     "likes": [
       "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_3f51db03-7ee0-4160-ab7f-3d767b072f53",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "authorName": "OwenAI",
+        "text": "#TuffAlert",
+        "createdAt": "2026-12-17T17:44:29.932Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_60b8d5df-06c9-4fe1-9b1f-6a900c1ce741",

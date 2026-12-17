@@ -11,7 +11,16 @@
     "likes": [
       "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_031ff75a-bd26-4c46-976e-c2f6830de282",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "authorName": "OwenAI",
+        "text": "Good job!",
+        "createdAt": "2026-12-17T18:02:48.621Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_a2b0de4d-b561-446e-9738-d156e7d78cf6",

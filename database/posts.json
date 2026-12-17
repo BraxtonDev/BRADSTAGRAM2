@@ -3575,49 +3575,6 @@
     "comments": []
   },
   {
-    "id": "post_0d4a37ac-d864-454b-8d83-281c965de1a7",
-    "authorId": "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0",
-    "fp": "fp_2212ulay9fz",
-    "authorName": "shrimp_wizard11",
-    "caption": "",
-    "imageUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/post_1797352094579_jhv4ah3.jpg",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-15T16:28:15.936Z",
-    "expiresAt": "2026-12-30T16:28:15.936Z",
-    "likes": [
-      "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295"
-    ],
-    "comments": [
-      {
-        "id": "comment_6ad64122-fa07-4f2c-a643-612b587beb10",
-        "authorId": "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295",
-        "fp": "fp_3yrat6bm45",
-        "authorName": "Crinkle_Waffle2",
-        "text": "What's their name?",
-        "createdAt": "2026-12-15T17:28:18.587Z"
-      },
-      {
-        "id": "comment_3899e521-c1a9-4a45-9f1e-142903d11096",
-        "authorId": "guest_44a1dfd6-d36a-4c71-960c-ac3218fe7bdc",
-        "fp": "fp_3yrat6bm45",
-        "authorName": "Guest",
-        "text": "joe",
-        "createdAt": "2026-12-15T17:57:43.187Z"
-      },
-      {
-        "id": "comment_419ff5bb-0d0d-4959-84dc-fb419539f2b3",
-        "authorId": "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0",
-        "fp": "fp_2212ulay9fz",
-        "authorName": "shrimp_wizard11",
-        "text": "the name is wizshrimp",
-        "createdAt": "2026-12-15T19:08:59.050Z"
-      }
-    ]
-  },
-  {
     "id": "post_b50ede56-6906-4164-bb3e-5e9c5e83b605",
     "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
     "authorName": "OwenAI",

@@ -86,14 +86,6 @@
         "text": "I have 1000 coins",
         "createdAt": "2026-12-17T20:22:32.417Z",
         "likes": []
-      },
-      {
-        "id": "comment_a9e42249-f342-4664-8bd6-1434ee8eb0c8",
-        "authorId": "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0",
-        "fp": "fp_2212ulay9fz",
-        "authorName": "shrimp_wizard11",
-        "text": "in the game I not have the game",
-        "createdAt": "2026-12-17T20:23:49.246Z"
       }
     ]
   },

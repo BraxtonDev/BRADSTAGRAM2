@@ -68,6 +68,14 @@
         "text": "did you draw this? its good",
         "createdAt": "2026-12-17T15:58:59.220Z",
         "likes": []
+      },
+      {
+        "id": "comment_fd8c60e6-6e5c-4d85-945a-a4ccae134c2e",
+        "authorId": "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "shrimp_wizard11",
+        "text": "no I am not good at dealing but I did draw him",
+        "createdAt": "2026-12-17T16:04:35.468Z"
       }
     ]
   },

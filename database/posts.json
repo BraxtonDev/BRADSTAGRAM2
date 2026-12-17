@@ -9,7 +9,16 @@
     "createdAt": "2026-12-17T20:51:42.238Z",
     "expiresAt": "2027-01-01T20:51:42.238Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_5bb8c0b8-feb1-4fde-a5ae-8402fe797b94",
+        "authorId": "guest_0d4b5f3a-bfdf-4e3b-a99a-229e480c6f95",
+        "fp": "fp_qv6i257mus",
+        "authorName": "DanTheEel",
+        "text": "stfu",
+        "createdAt": "2026-12-17T20:52:07.048Z"
+      }
+    ]
   },
   {
     "id": "post_af76a2a0-32ae-4f15-97d7-e1f450c8fbd5",

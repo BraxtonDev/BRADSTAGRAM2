@@ -29,7 +29,16 @@
     "createdAt": "2026-12-17T18:50:42.433Z",
     "expiresAt": "2027-01-01T18:50:42.433Z",
     "likes": [],
-    "comments": [],
+    "comments": [
+      {
+        "id": "comment_86ed249f-7bf8-46da-ba9f-2ca66381d64c",
+        "authorId": "guest_54849052-8c45-48ad-b8d9-5f539ce7bc57",
+        "fp": "fp_m6wf4ylgdu",
+        "authorName": "SlatOut",
+        "text": "nigger",
+        "createdAt": "2026-12-17T19:03:30.293Z"
+      }
+    ],
     "editedAt": "2026-12-17T18:51:15.858Z"
   },
   {

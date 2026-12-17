@@ -1571,56 +1571,6 @@
     "comments": []
   },
   {
-    "id": "post_51f05f72-4db7-4c3b-8b6f-bc411a4cf5ca",
-    "authorId": "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0",
-    "fp": "fp_2212ulay9fz",
-    "authorName": "shrimp_wizard11",
-    "caption": "",
-    "imageUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/post_1797455983847_bechh7f.jpg",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-16T21:19:45.093Z",
-    "expiresAt": "2026-12-31T21:19:45.093Z",
-    "likes": [],
-    "comments": [
-      {
-        "id": "comment_da8ad7b4-b041-47c5-9cdb-d0ea9d985853",
-        "authorId": "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0",
-        "fp": "fp_2212ulay9fz",
-        "authorName": "shrimp_wizard11",
-        "text": "can someone tell me if this get deletid",
-        "createdAt": "2026-12-16T21:20:11.483Z"
-      },
-      {
-        "id": "comment_db51832d-f2ed-43e9-99f7-beb9b33b4f25",
-        "authorId": "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295",
-        "fp": "fp_3yrat6bm45",
-        "authorName": "Crinkle_Waffle2",
-        "text": "OMG lil puppy! N, my baby.",
-        "createdAt": "2026-12-16T21:21:32.741Z"
-      },
-      {
-        "id": "comment_dc2e6371-6401-44f4-92fb-ccfbda9b58bb",
-        "authorId": "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0",
-        "fp": "fp_2212ulay9fz",
-        "authorName": "shrimp_wizard11",
-        "text": "someone  is keep delting this post and i not know how",
-        "createdAt": "2026-12-16T21:22:48.457Z"
-      },
-      {
-        "id": "comment_95da7550-f4c0-45b3-9baa-863121d1eea1",
-        "authorId": "guest_44a1dfd6-d36a-4c71-960c-ac3218fe7bdc",
-        "authorName": "odd",
-        "text": "@shrimp_wizard11 I will",
-        "createdAt": "2026-12-17T03:30:48.105Z",
-        "likes": [],
-        "replyTo": "i:comment_da8ad7b4-b041-47c5-9cdb-d0ea9d985853"
-      }
-    ]
-  },
-  {
     "id": "post_5600b729-6d11-4539-90ee-fbed4e3ce035",
     "authorId": "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295",
     "fp": "fp_3yrat6bm45",

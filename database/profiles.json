@@ -236,7 +236,10 @@
   "guest_91aca190-1b4a-4118-9a36-96927905417d": {
     "name": "Karl Marx",
     "bio": "From each according to his abilities, to each according to his needs.",
-    "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1795206485898_kubr8na.jpg"
+    "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1795206485898_kubr8na.jpg",
+    "following": [
+      "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2"
+    ]
   },
   "guest_d7153ab8-c7a1-477e-9003-051a9acc8532": {
     "name": "the green goon",

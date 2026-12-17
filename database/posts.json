@@ -1519,41 +1519,6 @@
     "editedAt": "2026-12-16T23:36:45.668Z"
   },
   {
-    "id": "post_68ea22a5-9a01-4bab-9af6-fbb4ee4f516a",
-    "authorId": "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0",
-    "fp": "fp_2212ulay9fz",
-    "authorName": "shrimp_wizard11",
-    "caption": "is this good I made it",
-    "imageUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/post_1797457680946_3l12lfr.jpg",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-16T21:48:02.160Z",
-    "expiresAt": "2026-12-31T21:48:02.160Z",
-    "likes": [
-      "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295"
-    ],
-    "comments": [
-      {
-        "id": "comment_294e1c8c-5017-4d9f-9e25-32761e19d801",
-        "authorId": "guest_44a1dfd6-d36a-4c71-960c-ac3218fe7bdc",
-        "authorName": "odd",
-        "text": "yeah",
-        "createdAt": "2026-12-16T23:48:32.632Z",
-        "likes": []
-      },
-      {
-        "id": "comment_4d9dc538-04dc-4b76-b41a-eeaa2582caf0",
-        "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
-        "authorName": "the green goon",
-        "text": "imagine an animation w/ this",
-        "createdAt": "2026-12-17T14:39:22.866Z",
-        "likes": []
-      }
-    ]
-  },
-  {
     "id": "post_d9ac9079-57da-47cc-b2f5-f58ebd5c0c4d",
     "authorId": "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295",
     "fp": "fp_3yrat6bm45",

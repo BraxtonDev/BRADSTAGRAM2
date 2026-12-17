@@ -1310,14 +1310,13 @@
       "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2"
     ],
     "danStyle": {
-      "color": "rainbow",
+      "color": "pink",
       "glow": "steady",
-      "text": "shimmer",
-      "badge": "👑",
-      "frame": "rainbow",
+      "text": "solid",
+      "badge": "",
+      "frame": "none",
       "framePlace": "posts",
-      "vip": true
-    },
-    "danVip": true
+      "vip": false
+    }
   }
 }

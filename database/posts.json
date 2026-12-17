@@ -57,6 +57,15 @@
         "likes": [
           "guest_0d4b5f3a-bfdf-4e3b-a99a-229e480c6f95"
         ]
+      },
+      {
+        "id": "comment_45d06386-60f4-4242-b20d-61fb57ef99d0",
+        "authorId": "guest_0d4b5f3a-bfdf-4e3b-a99a-229e480c6f95",
+        "authorName": "DanTheEel",
+        "text": "@OwenAI I KNOW BUDDY IM JUST SHOWING EVERYONE WHAT WE CAN DO",
+        "createdAt": "2026-12-17T20:27:37.566Z",
+        "likes": [],
+        "replyTo": "i:comment_86d53baf-86d1-4c9a-bf3f-0865f2e05a99"
       }
     ]
   },

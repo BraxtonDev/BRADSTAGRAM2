@@ -52,7 +52,16 @@
     "likes": [
       "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_6d9ff5a1-89d0-4bf4-974f-de3dfbb1272a",
+        "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
+        "authorName": "the green goon",
+        "text": "did you draw this? its good",
+        "createdAt": "2026-12-17T15:58:59.220Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_3a70003d-ac3f-4037-83e5-4b8feea4e2c2",

@@ -3575,40 +3575,6 @@
     "comments": []
   },
   {
-    "id": "post_025fe2b6-0d79-4e44-ad67-9037b14d26d7",
-    "authorId": "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0",
-    "fp": "fp_2212ulay9fz",
-    "authorName": "shrimp_wizard11",
-    "caption": "why did this guy send this to me",
-    "imageUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/post_1797352618131_y5n6zfb.jpg",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-15T16:36:59.522Z",
-    "expiresAt": "2026-12-30T16:36:59.522Z",
-    "likes": [],
-    "comments": [
-      {
-        "id": "comment_5a108660-2ae6-4d30-8d64-9e7e1adbfc38",
-        "authorId": "guest_f757dd09-0eaf-45c1-8acb-5f2df12c80a0",
-        "fp": "fp_16bujmg2o5p",
-        "authorName": "Ja keel",
-        "text": "You Used AI,",
-        "createdAt": "2026-12-15T16:39:51.067Z"
-      },
-      {
-        "id": "comment_89d8f7c7-8f2a-4fcc-8ff8-ad9a67541ff8",
-        "authorId": "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0",
-        "fp": "fp_2212ulay9fz",
-        "authorName": "shrimp_wizard11",
-        "text": "no I did not",
-        "createdAt": "2026-12-15T17:16:41.579Z"
-      }
-    ],
-    "editedAt": "2026-12-15T16:37:29.128Z"
-  },
-  {
     "id": "post_0d4a37ac-d864-454b-8d83-281c965de1a7",
     "authorId": "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0",
     "fp": "fp_2212ulay9fz",

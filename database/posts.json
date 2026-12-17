@@ -16,60 +16,6 @@
     "comments": []
   },
   {
-    "id": "post_64a0bb2c-19d1-4ea4-985a-77bd462be9c2",
-    "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
-    "authorName": "the green goon",
-    "caption": "I'm officially gay #gayandproud",
-    "imageUrl": "",
-    "videoUrl": "",
-    "createdAt": "2026-12-17T18:01:02.294Z",
-    "expiresAt": "2027-01-01T18:01:02.294Z",
-    "likes": [
-      "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
-      "guest_3296d6b7-deef-4780-98bd-cfa29f83427c",
-      "guest_46135b69-f6a9-42e3-b249-303724dadd99",
-      "guest_fcf1ac20-12bd-463e-84ed-e8d152d0901a",
-      "guest_68d4e0ca-2265-46c1-af65-cf33c7f2aed0",
-      "guest_09c9d7ab-ef5f-42d5-a1ce-953e1fc1488e",
-      "guest_6c3cd9a8-a88d-4ba0-bd1d-dc32ae22b665",
-      "guest_9b7bfd6d-fd64-44d1-9df2-f7a7a37f6401",
-      "guest_bd596037-c909-44fa-8e86-fafa4b98d712",
-      "guest_b4ccbf06-b50c-4056-bb67-21e2d67de7e5",
-      "guest_88355f7a-df5d-4560-8ea1-3057fc30eee9",
-      "guest_71f86e26-6637-43c6-9f3d-75c015dff81a",
-      "guest_d2913c01-874b-435d-b13a-eadee45064bd",
-      "guest_1e94e5d3-6192-4739-9be2-73b6c2c49127",
-      "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
-      "guest_de2876ea-9d4a-4493-9e3c-5a61f8104576",
-      "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c"
-    ],
-    "comments": [
-      {
-        "id": "comment_031ff75a-bd26-4c46-976e-c2f6830de282",
-        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
-        "authorName": "OwenAI",
-        "text": "Good job!",
-        "createdAt": "2026-12-17T18:02:48.621Z",
-        "likes": []
-      },
-      {
-        "id": "comment_88168483-dc8f-492e-959f-ea5a19956589",
-        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
-        "authorName": "OwenAI",
-        "text": "Who th is @thegreengoop",
-        "createdAt": "2026-12-17T18:07:59.255Z",
-        "likes": []
-      },
-      {
-        "id": "comment_ffe7deb9-3c70-44e5-9dbc-a5d21b1b1a42",
-        "authorId": "guest_68d4e0ca-2265-46c1-af65-cf33c7f2aed0",
-        "authorName": "TuffEpicVerity67911",
-        "text": "Me too bro",
-        "createdAt": "2026-12-17T18:14:30.911Z"
-      }
-    ]
-  },
-  {
     "id": "post_a2b0de4d-b561-446e-9738-d156e7d78cf6",
     "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
     "authorName": "the green goon",

@@ -29,7 +29,16 @@
     "createdAt": "2026-12-17T17:09:34.619Z",
     "expiresAt": "2027-01-01T17:09:34.619Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_51533259-a45c-45e6-ac51-dda5ad2cba96",
+        "authorId": "guest_54849052-8c45-48ad-b8d9-5f539ce7bc57",
+        "authorName": "SlatOut",
+        "text": "idk",
+        "createdAt": "2026-12-17T17:18:58.770Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_e7de3b0c-1972-4f83-ba9d-0bd4227cde8a",

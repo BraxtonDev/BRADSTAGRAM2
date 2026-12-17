@@ -31,14 +31,6 @@
     "likes": [],
     "comments": [
       {
-        "id": "comment_3a387c27-536f-458e-8ef1-8a799e712b25",
-        "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
-        "authorName": "the green goon",
-        "text": "no ur not",
-        "createdAt": "2026-12-17T14:41:08.484Z",
-        "likes": []
-      },
-      {
         "id": "comment_0c4d4fe8-b988-4aed-a2b1-b2418e8c5066",
         "authorId": "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b",
         "authorName": "kiidkatzereal",

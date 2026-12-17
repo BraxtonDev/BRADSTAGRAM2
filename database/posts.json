@@ -191,6 +191,14 @@
         "createdAt": "2026-12-17T18:53:04.273Z",
         "likes": [],
         "replyTo": "i:comment_d6b044c6-80fb-4cea-a649-9b4918c15d1b"
+      },
+      {
+        "id": "comment_99297692-769a-42cf-8053-afec9fa4019b",
+        "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
+        "authorName": "the green goon",
+        "text": "bro",
+        "createdAt": "2026-12-17T19:23:29.918Z",
+        "likes": []
       }
     ],
     "editedAt": "2026-12-17T18:47:33.320Z"

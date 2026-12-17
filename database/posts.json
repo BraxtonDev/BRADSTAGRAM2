@@ -45,6 +45,15 @@
         "authorName": "shrimp_wizard11",
         "text": "some one is posting on my acout",
         "createdAt": "2026-12-17T20:54:51.688Z"
+      },
+      {
+        "id": "comment_7c7855f9-f748-4c04-a1c5-ea47a9911e7f",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "authorName": "OwenAI",
+        "text": "@DanTheEel no they do not",
+        "createdAt": "2026-12-17T20:55:30.158Z",
+        "likes": [],
+        "replyTo": "i:comment_5571b9cc-a022-4b92-9bdb-8c633be89665"
       }
     ]
   },

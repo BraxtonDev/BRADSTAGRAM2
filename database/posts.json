@@ -444,55 +444,6 @@
     ]
   },
   {
-    "id": "post_3c198c88-7e5b-4a9a-9138-81e214adbb26",
-    "authorId": "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0",
-    "fp": "fp_2212ulay9fz",
-    "authorName": "shrimp_wizard11",
-    "caption": "look it up",
-    "imageUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/post_1797538717780_yk2olh6.jpg",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-17T20:18:39.284Z",
-    "expiresAt": "2027-01-01T20:18:39.284Z",
-    "likes": [],
-    "comments": [
-      {
-        "id": "comment_82163b01-7041-4504-92d2-231c27715a9e",
-        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
-        "authorName": "OwenAI",
-        "text": "what the freak",
-        "createdAt": "2026-12-17T20:19:51.934Z",
-        "likes": []
-      },
-      {
-        "id": "comment_4dafa339-8d1a-4b8b-a987-066b368819bc",
-        "authorId": "guest_0d4b5f3a-bfdf-4e3b-a99a-229e480c6f95",
-        "authorName": "DanTheEel",
-        "text": "what?",
-        "createdAt": "2026-12-17T20:20:08.537Z",
-        "likes": []
-      },
-      {
-        "id": "comment_e4081625-5b5f-4dfe-ad9d-60ea838250fc",
-        "authorId": "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0",
-        "fp": "fp_2212ulay9fz",
-        "authorName": "shrimp_wizard11",
-        "text": "what worg with it",
-        "createdAt": "2026-12-17T20:20:31.775Z"
-      },
-      {
-        "id": "comment_5010f3f0-02ea-424e-bd95-69770cfcd266",
-        "authorId": "guest_a2090939-1e40-40c1-a9e7-5f9860503821",
-        "authorName": "The Ragebaiter",
-        "text": "I have 1000 coins",
-        "createdAt": "2026-12-17T20:22:32.417Z",
-        "likes": []
-      }
-    ]
-  },
-  {
     "id": "post_6d5b016e-4fb0-4437-97e3-afa507d579e7",
     "authorId": "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b",
     "authorName": "kiidkatzereal",

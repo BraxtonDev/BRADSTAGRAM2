@@ -1,21 +1,5 @@
 [
   {
-    "id": "post_7c1baad4-3fd5-4b59-b807-349a33337ac3",
-    "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
-    "authorName": "OwenAI",
-    "title": "",
-    "caption": "@PCdemon_X",
-    "imageUrl": "",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-17T18:11:26.290Z",
-    "expiresAt": "2027-01-01T18:11:26.290Z",
-    "likes": [],
-    "comments": []
-  },
-  {
     "id": "post_64a0bb2c-19d1-4ea4-985a-77bd462be9c2",
     "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
     "authorName": "the green goon",

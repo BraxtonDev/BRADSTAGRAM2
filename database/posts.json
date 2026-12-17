@@ -25,6 +25,14 @@
         "authorName": "DanTheEel",
         "text": "pixel art is what I'm good at :)",
         "createdAt": "2026-12-17T15:36:22.101Z"
+      },
+      {
+        "id": "comment_83155fd7-0108-4071-8d04-134ea8eea94f",
+        "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
+        "authorName": "the green goon",
+        "text": "thats good",
+        "createdAt": "2026-12-17T15:58:44.955Z",
+        "likes": []
       }
     ]
   },

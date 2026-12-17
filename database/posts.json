@@ -39,7 +39,16 @@
     "createdAt": "2026-12-17T14:12:46.635Z",
     "expiresAt": "2027-01-01T14:12:46.635Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_a404eee0-6b18-4949-94f7-d54631f3e23b",
+        "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
+        "authorName": "the green goon",
+        "text": "bruh",
+        "createdAt": "2026-12-17T14:38:50.788Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_11e9cd74-ad66-4419-b43a-0aae23ad989d",

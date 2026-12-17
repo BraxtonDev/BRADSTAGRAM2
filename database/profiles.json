@@ -1315,7 +1315,7 @@
     ],
     "danStyle": {
       "color": "gold",
-      "glow": "pulse",
+      "glow": "steady",
       "text": "shimmer",
       "badge": "👑",
       "frame": "rainbow",

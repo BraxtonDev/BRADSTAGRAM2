@@ -13,7 +13,16 @@
     "createdAt": "2026-12-17T15:01:18.414Z",
     "expiresAt": "2027-01-01T15:01:18.414Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_e3af00a0-1cd1-4f21-826a-7dbc3fd2bd3a",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "authorName": "OwenAI",
+        "text": "#Tuffity",
+        "createdAt": "2026-12-17T15:02:17.485Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_088a467e-1bae-459e-9238-36d49f8d4272",

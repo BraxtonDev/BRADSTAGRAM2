@@ -37,6 +37,15 @@
         "text": "no ur not",
         "createdAt": "2026-12-17T14:41:08.484Z",
         "likes": []
+      },
+      {
+        "id": "comment_0c4d4fe8-b988-4aed-a2b1-b2418e8c5066",
+        "authorId": "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b",
+        "authorName": "kiidkatzereal",
+        "text": "@thegreengoon shut up George I am kiid katze",
+        "createdAt": "2026-12-17T14:42:04.383Z",
+        "likes": [],
+        "replyTo": "i:comment_3a387c27-536f-458e-8ef1-8a799e712b25"
       }
     ]
   },

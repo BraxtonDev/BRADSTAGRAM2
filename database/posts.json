@@ -13,7 +13,16 @@
     "createdAt": "2026-12-17T20:22:57.185Z",
     "expiresAt": "2027-01-01T20:22:57.185Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_8dd6bab9-54bb-44c9-a8b9-72e50b941364",
+        "authorId": "guest_06b98e07-376a-4ae5-94c2-775cce82cb32",
+        "authorName": "Lesluk",
+        "text": "that's Robert e. legal",
+        "createdAt": "2026-12-17T20:24:32.846Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_3c198c88-7e5b-4a9a-9138-81e214adbb26",

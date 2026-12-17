@@ -199,7 +199,16 @@
     "createdAt": "2026-12-17T18:17:48.428Z",
     "expiresAt": "2027-01-01T18:17:48.428Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_791b86d0-d48c-4e37-b398-40ce25f80a33",
+        "authorId": "guest_155e4863-1117-4c09-a5a3-ce12f0daf21a",
+        "authorName": "the EVIL green goon",
+        "text": "this was edited",
+        "createdAt": "2026-12-17T19:12:06.422Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_14ac44fa-c877-49d0-b3ed-26c240bf7aaf",

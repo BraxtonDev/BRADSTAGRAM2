@@ -1306,6 +1306,8 @@
     "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1797534003079_4qynn6h.jpg"
   },
   "guest_04ff0c85-2b34-4d62-95ad-1ec912580579": {
-    "following": []
+    "following": [
+      "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2"
+    ]
   }
 }

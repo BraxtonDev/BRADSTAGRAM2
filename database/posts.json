@@ -21,7 +21,10 @@
         "authorId": "guest_91aca190-1b4a-4118-9a36-96927905417d",
         "authorName": "Karl Marx",
         "text": "From each according to his abilities, to each according to his needs.",
-        "createdAt": "2026-12-17T17:45:16.539Z"
+        "createdAt": "2026-12-17T17:45:16.539Z",
+        "likes": [
+          "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c"
+        ]
       },
       {
         "id": "comment_3769b941-cc31-4993-8cf4-7eac2ef84950",

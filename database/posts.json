@@ -29,7 +29,16 @@
     "createdAt": "2026-12-17T16:37:51.543Z",
     "expiresAt": "2027-01-01T16:37:51.543Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_34dc9a27-7617-4b43-824a-d80a71cc6019",
+        "authorId": "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
+        "authorName": "Green Knight Speedrunner",
+        "text": "rip brad",
+        "createdAt": "2026-12-17T16:38:55.356Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_89c3aeb5-b0d6-44f1-aea1-ab3c64341213",

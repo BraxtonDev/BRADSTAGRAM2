@@ -195,6 +195,15 @@
         "authorName": "SlatOut",
         "text": "n word",
         "createdAt": "2026-12-17T21:11:16.822Z"
+      },
+      {
+        "id": "comment_81ca35ed-0af6-4f7d-bc7c-fde413c474a8",
+        "authorId": "guest_04ff0c85-2b34-4d62-95ad-1ec912580579",
+        "authorName": "DanTheEel",
+        "text": "@SlatOut not nice",
+        "createdAt": "2026-12-17T23:40:41.476Z",
+        "likes": [],
+        "replyTo": "i:comment_c132e4a7-a053-4159-ac35-de3b62db4950"
       }
     ]
   },

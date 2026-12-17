@@ -16,7 +16,16 @@
       "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
       "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_8c2db4b7-0280-4e19-bb2a-0056fb7e10cc",
+        "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
+        "authorName": "the green goon",
+        "text": "wwhat is ts",
+        "createdAt": "2026-12-17T19:23:15.820Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_babf79d0-cac0-4780-a756-3c9488e58cca",

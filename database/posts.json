@@ -13,7 +13,16 @@
     "createdAt": "2026-12-17T14:47:43.942Z",
     "expiresAt": "2027-01-01T14:47:43.942Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_078c0706-c099-4f78-8cf9-721b0511669b",
+        "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
+        "authorName": "the green goon",
+        "text": "screw you @greenknightspeedrunner",
+        "createdAt": "2026-12-17T14:48:33.713Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_c75fa130-0c98-46a5-91af-ff36bb013be2",

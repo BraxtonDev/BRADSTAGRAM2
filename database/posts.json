@@ -21,6 +21,14 @@
         "authorName": "DanTheEel",
         "text": "noooo",
         "createdAt": "2026-12-17T16:42:59.769Z"
+      },
+      {
+        "id": "comment_7bdadc61-ed8a-48d5-9ec5-7cd4cb53fda6",
+        "authorId": "guest_91aca190-1b4a-4118-9a36-96927905417d",
+        "authorName": "Karl Marx",
+        "text": "From each according to his abilities, to each according to his needs.",
+        "createdAt": "2026-12-17T16:43:04.255Z",
+        "likes": []
       }
     ]
   },

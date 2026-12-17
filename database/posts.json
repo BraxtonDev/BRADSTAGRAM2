@@ -37,6 +37,14 @@
         "authorName": "shrimp_wizard11",
         "text": "what worg with it",
         "createdAt": "2026-12-17T20:20:31.775Z"
+      },
+      {
+        "id": "comment_5010f3f0-02ea-424e-bd95-69770cfcd266",
+        "authorId": "guest_a2090939-1e40-40c1-a9e7-5f9860503821",
+        "authorName": "The Ragebaiter",
+        "text": "I have 1000 coins",
+        "createdAt": "2026-12-17T20:22:32.417Z",
+        "likes": []
       }
     ]
   },

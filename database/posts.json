@@ -32,6 +32,15 @@
         "text": "thats good",
         "createdAt": "2026-12-17T15:58:44.955Z",
         "likes": []
+      },
+      {
+        "id": "comment_b406cc20-57e9-40c6-8894-4aeab8042e79",
+        "authorId": "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
+        "authorName": "Green Knight Speedrunner",
+        "text": "@thegreengoon you are NOT safe green goon",
+        "createdAt": "2026-12-17T15:59:55.897Z",
+        "likes": [],
+        "replyTo": "i:comment_83155fd7-0108-4071-8d04-134ea8eea94f"
       }
     ]
   },

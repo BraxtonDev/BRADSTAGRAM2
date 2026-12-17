@@ -42,7 +42,16 @@
     "createdAt": "2026-12-17T20:51:38.142Z",
     "expiresAt": "2027-01-01T20:51:38.142Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_4f513dc8-cfd2-44ba-9ded-732c81e0d0f8",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "authorName": "OwenAI",
+        "text": "wait do dms actually work now",
+        "createdAt": "2026-12-17T20:52:37.371Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_91e388de-e7e0-4c7d-a10c-beaa9b3e3ad3",

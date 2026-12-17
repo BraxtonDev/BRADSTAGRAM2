@@ -13,7 +13,16 @@
     "createdAt": "2026-12-17T21:12:49.667Z",
     "expiresAt": "2027-01-01T21:12:49.667Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_7352946b-c161-438e-9629-927d18c309d6",
+        "authorId": "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "shrimp_wizard11",
+        "text": "idk my friend call me good boy sometimes",
+        "createdAt": "2026-12-17T21:14:16.586Z"
+      }
+    ]
   },
   {
     "id": "post_2878180d-d1aa-4224-bb14-884efb43c702",

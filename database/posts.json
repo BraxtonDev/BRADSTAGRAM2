@@ -13,7 +13,16 @@
     "createdAt": "2026-12-17T14:33:22.382Z",
     "expiresAt": "2027-01-01T14:33:22.382Z",
     "likes": [],
-    "comments": [],
+    "comments": [
+      {
+        "id": "comment_278d965b-56b8-4bd6-8227-0dce1e67f449",
+        "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
+        "authorName": "the green goon",
+        "text": "did u draw this",
+        "createdAt": "2026-12-17T14:38:43.443Z",
+        "likes": []
+      }
+    ],
     "editedAt": "2026-12-17T14:38:25.039Z"
   },
   {

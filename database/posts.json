@@ -13,7 +13,16 @@
     "createdAt": "2026-12-17T18:29:58.193Z",
     "expiresAt": "2027-01-01T18:29:58.193Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_d6b044c6-80fb-4cea-a649-9b4918c15d1b",
+        "authorId": "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
+        "authorName": "Green Knight Speedrunner",
+        "text": "Kill the evil green goon",
+        "createdAt": "2026-12-17T18:30:39.082Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_935db0bc-b547-4634-898b-cd557aee2593",

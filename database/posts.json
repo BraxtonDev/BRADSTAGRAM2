@@ -29,6 +29,14 @@
         "text": "what?",
         "createdAt": "2026-12-17T20:20:08.537Z",
         "likes": []
+      },
+      {
+        "id": "comment_e4081625-5b5f-4dfe-ad9d-60ea838250fc",
+        "authorId": "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "shrimp_wizard11",
+        "text": "what worg with it",
+        "createdAt": "2026-12-17T20:20:31.775Z"
       }
     ]
   },

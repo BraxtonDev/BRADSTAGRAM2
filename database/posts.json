@@ -21,6 +21,14 @@
         "text": "why is there not a \"none\" option",
         "createdAt": "2026-12-17T16:31:24.485Z",
         "likes": []
+      },
+      {
+        "id": "comment_d9e657ef-8068-43cd-82b0-52363bfd2d47",
+        "authorId": "guest_91aca190-1b4a-4118-9a36-96927905417d",
+        "authorName": "Karl Marx",
+        "text": "From each according to his abilities, to each according to his needs.",
+        "createdAt": "2026-12-17T16:32:21.272Z",
+        "likes": []
       }
     ],
     "editedAt": "2026-12-17T16:29:24.544Z"

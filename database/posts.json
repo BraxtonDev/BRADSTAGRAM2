@@ -105,6 +105,15 @@
         "likes": [
           "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2"
         ]
+      },
+      {
+        "id": "comment_8f80d880-35c6-4491-815d-9fbd1d832f47",
+        "authorId": "guest_155e4863-1117-4c09-a5a3-ce12f0daf21a",
+        "authorName": "the EVIL green goon",
+        "text": "@GreenKnightSpeedrunner count your days...",
+        "createdAt": "2026-12-17T18:53:04.273Z",
+        "likes": [],
+        "replyTo": "i:comment_d6b044c6-80fb-4cea-a649-9b4918c15d1b"
       }
     ],
     "editedAt": "2026-12-17T18:47:33.320Z"

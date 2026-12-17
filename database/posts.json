@@ -1,21 +1,5 @@
 [
   {
-    "id": "post_a7ad8772-f195-47b3-95af-9c14249fa86b",
-    "authorId": "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0",
-    "fp": "fp_2212ulay9fz",
-    "authorName": "shrimp_wizard11",
-    "caption": "iven alien stage",
-    "imageUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/post_1797524292530_94jk3l7.jpg",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-17T16:18:14.046Z",
-    "expiresAt": "2027-01-01T16:18:14.046Z",
-    "likes": [],
-    "comments": []
-  },
-  {
     "id": "post_11caf75c-2bf3-4571-a878-935cc203c75c",
     "authorId": "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e",
     "authorName": "Amelia69",

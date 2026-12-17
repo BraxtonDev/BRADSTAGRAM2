@@ -37,6 +37,14 @@
         "text": "I know",
         "createdAt": "2026-12-17T20:29:51.461Z",
         "likes": []
+      },
+      {
+        "id": "comment_57ab4f7a-0309-4e26-9901-4279746a7715",
+        "authorId": "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
+        "authorName": "Green Knight Speedrunner",
+        "text": "totally gabino btw and gabino is dum",
+        "createdAt": "2026-12-17T20:30:03.436Z",
+        "likes": []
       }
     ]
   },

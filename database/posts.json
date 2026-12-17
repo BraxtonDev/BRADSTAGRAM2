@@ -232,6 +232,14 @@
         "text": "yeah",
         "createdAt": "2026-12-16T23:48:32.632Z",
         "likes": []
+      },
+      {
+        "id": "comment_4d9dc538-04dc-4b76-b41a-eeaa2582caf0",
+        "authorId": "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
+        "authorName": "the green goon",
+        "text": "imagine an animation w/ this",
+        "createdAt": "2026-12-17T14:39:22.866Z",
+        "likes": []
       }
     ]
   },

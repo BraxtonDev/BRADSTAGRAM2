@@ -29,7 +29,16 @@
     "createdAt": "2026-12-18T17:05:07.383Z",
     "expiresAt": "2027-01-02T17:05:07.383Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_c4e8f10a-a8a6-44dc-b1ee-3164fddb6c31",
+        "authorId": "guest_0d4b5f3a-bfdf-4e3b-a99a-229e480c6f95",
+        "authorName": "DanTheEel",
+        "text": "that's not u bro",
+        "createdAt": "2026-12-18T17:08:05.940Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_3cb340a3-1c14-45d0-834d-b62d28fa8119",

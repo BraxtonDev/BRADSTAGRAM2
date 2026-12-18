@@ -35,37 +35,6 @@
     "comments": []
   },
   {
-    "id": "post_9023841f-1d67-4b57-bf18-121cc77c32d0",
-    "authorId": "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0",
-    "authorName": "Guest",
-    "caption": "I am an ass",
-    "imageUrl": "",
-    "videoUrl": "",
-    "createdAt": "2026-12-18T15:33:14.884Z",
-    "expiresAt": "2027-01-02T15:33:14.884Z",
-    "likes": [
-      "guest_cc0c0bc5-1186-405a-99a8-ad6f75fdac84"
-    ],
-    "comments": [
-      {
-        "id": "comment_8f6c4639-5975-47bd-941c-3349052ff305",
-        "authorId": "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
-        "authorName": "OfficialEvilLucas",
-        "text": "someone is hacking me too",
-        "createdAt": "2026-12-18T15:37:24.143Z",
-        "likes": []
-      },
-      {
-        "id": "comment_6bb6ba1f-5925-40b5-ad02-2c6d3aa16c8d",
-        "authorId": "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0",
-        "fp": "fp_2212ulay9fz",
-        "authorName": "shrimp_wizard11",
-        "text": "ok",
-        "createdAt": "2026-12-18T15:40:39.320Z"
-      }
-    ]
-  },
-  {
     "id": "post_386bd28d-f700-420d-8543-6d296281fb3f",
     "authorId": "guest_06b98e07-376a-4ae5-94c2-775cce82cb32",
     "authorName": "Lesluk",

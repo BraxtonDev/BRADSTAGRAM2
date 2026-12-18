@@ -13,7 +13,16 @@
     "createdAt": "2026-12-18T15:44:21.756Z",
     "expiresAt": "2027-01-02T15:44:21.756Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_1af4cde0-4156-45a8-b86c-3e09d2ad3c4f",
+        "authorId": "guest_54849052-8c45-48ad-b8d9-5f539ce7bc57",
+        "fp": "fp_m6wf4ylgdu",
+        "authorName": "SlatOut",
+        "text": "igger",
+        "createdAt": "2026-12-18T15:45:26.469Z"
+      }
+    ]
   },
   {
     "id": "post_3cafc87f-411c-4dc8-8955-9d59daef0520",

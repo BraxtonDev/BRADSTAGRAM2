@@ -1,30 +1,5 @@
 [
   {
-    "id": "post_6993d948-081b-41a7-948d-e30068331dcf",
-    "authorId": "guest_7e2c4b00-ca79-4c48-9909-6306052297d0",
-    "authorName": "Alien cat",
-    "title": "I have so many children I cant count them all.(fictional characters btw)",
-    "caption": "comment if you have any fictional children!!!",
-    "imageUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/post_1797621020431_9n4p0yl.jpg",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-18T19:10:21.824Z",
-    "expiresAt": "2027-01-02T19:10:21.824Z",
-    "likes": [],
-    "comments": [
-      {
-        "id": "comment_2aaf7965-8dc2-45fa-bfcf-83f71e5a6a6a",
-        "authorId": "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
-        "authorName": "OfficialEvilLucas",
-        "text": "I hate this",
-        "createdAt": "2026-12-18T19:14:44.422Z",
-        "likes": []
-      }
-    ]
-  },
-  {
     "id": "post_65bc1b7d-b5b0-4097-8ab8-bcdc0b44282e",
     "authorId": "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
     "authorName": "OfficialEvilLucas",

@@ -15,7 +15,16 @@
     "likes": [
       "guest_cc0c0bc5-1186-405a-99a8-ad6f75fdac84"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_59c9029e-e9fc-456e-a22b-dfe96a247b4e",
+        "authorId": "guest_cc0c0bc5-1186-405a-99a8-ad6f75fdac84",
+        "fp": "fp_qv6i257mus",
+        "authorName": "dino",
+        "text": "good",
+        "createdAt": "2026-12-18T14:38:24.537Z"
+      }
+    ]
   },
   {
     "id": "post_f7f56e56-af27-49a8-8425-ee1f8a088051",

@@ -37,6 +37,14 @@
         "text": "um are you good",
         "createdAt": "2026-12-18T03:53:41.211Z",
         "likes": []
+      },
+      {
+        "id": "comment_955fe20a-8626-4579-b201-4f48cc00b323",
+        "authorId": "guest_46135b69-f6a9-42e3-b249-303724dadd99",
+        "authorName": "imkiidkatze",
+        "text": "no they're stuck up there realll far",
+        "createdAt": "2026-12-18T03:59:44.904Z",
+        "likes": []
       }
     ]
   },

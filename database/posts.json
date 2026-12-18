@@ -138,6 +138,14 @@
         "text": "I think I'm getting hacked like shrimp",
         "createdAt": "2026-12-18T14:57:12.341Z",
         "likes": []
+      },
+      {
+        "id": "comment_e36a239f-9f47-471a-bbb7-3d615cb4d7c7",
+        "authorId": "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "shrimp_wizard11",
+        "text": "am I getting hacked",
+        "createdAt": "2026-12-18T15:09:43.760Z"
       }
     ]
   },

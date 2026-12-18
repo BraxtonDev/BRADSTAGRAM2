@@ -1181,7 +1181,6 @@
     ]
   },
   "guest_a2090939-1e40-40c1-a9e7-5f9860503821": {
-    "fp": "fp_1yblpx1g7mi",
     "following": [
       "guest_eb1b8d0a-ca6b-4a46-95fe-cc5cdfdfc1fa",
       "guest_0d4b5f3a-bfdf-4e3b-a99a-229e480c6f95",
@@ -1189,7 +1188,7 @@
       "guest_c954047e-6b39-4ff1-9744-e67d1512c95d"
     ],
     "name": "The Ragebaiter",
-    "bio": "I will RAGEBAIT EVERYONE to DEATH!!!! (btw I'm a 6th grader) #limitless",
+    "bio": "I will RAGEBAIT EVERYONE to DEATH!!!! (btw I'm a 6th grader)",
     "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1797027907397_wj1enad.jpg",
     "danStyle": {
       "color": "gold",

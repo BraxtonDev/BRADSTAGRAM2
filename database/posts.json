@@ -1,21 +1,5 @@
 [
   {
-    "id": "post_80b2ef50-8e54-471d-a797-b5188fcdefbd",
-    "authorId": "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0",
-    "fp": "fp_2212ulay9fz",
-    "authorName": "shrimp_wizard11",
-    "caption": "who is delting my post",
-    "imageUrl": "",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-18T14:49:54.603Z",
-    "expiresAt": "2027-01-02T14:49:54.603Z",
-    "likes": [],
-    "comments": []
-  },
-  {
     "id": "post_b255eed2-8999-4fcf-8368-388e23e1e796",
     "authorId": "guest_4e2fd437-d0ba-47ef-80b1-2096c01a1129",
     "authorName": "EVIL OwenAI",

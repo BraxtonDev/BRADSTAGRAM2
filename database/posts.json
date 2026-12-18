@@ -269,6 +269,14 @@
         "text": "CHED",
         "createdAt": "2026-12-18T17:28:33.758Z",
         "likes": []
+      },
+      {
+        "id": "comment_f9a90b7d-0fef-4402-b64e-e1a31ed194cf",
+        "authorId": "guest_7e2c4b00-ca79-4c48-9909-6306052297d0",
+        "authorName": "Alien cat",
+        "text": "yum",
+        "createdAt": "2026-12-18T18:32:17.097Z",
+        "likes": []
       }
     ]
   },

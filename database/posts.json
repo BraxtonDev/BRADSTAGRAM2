@@ -193,39 +193,6 @@
     ]
   },
   {
-    "id": "post_333601b9-205b-4962-a36f-f42b93e75b3d",
-    "authorId": "guest_0d4b5f3a-bfdf-4e3b-a99a-229e480c6f95",
-    "authorName": "DanTheEel",
-    "title": "My bradstagram looks waaaay different than other peoples",
-    "caption": "#IHackBradstagram",
-    "imageUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/post_1797539393475_77v06i3.jpg",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-17T20:29:55.269Z",
-    "expiresAt": "2027-01-01T20:29:55.269Z",
-    "likes": [],
-    "comments": [
-      {
-        "id": "comment_bb473a55-c5a5-488b-bba3-14ac8fbf4189",
-        "authorId": "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
-        "authorName": "Green Knight Speedrunner",
-        "text": "kill evil green goon",
-        "createdAt": "2026-12-17T20:30:16.204Z",
-        "likes": []
-      },
-      {
-        "id": "comment_a1e5eae0-d2c2-499c-a6e1-39827ad9ddb3",
-        "authorId": "guest_0d4b5f3a-bfdf-4e3b-a99a-229e480c6f95",
-        "authorName": "DanTheEel",
-        "text": "I need 2 update it to the more modern version tho",
-        "createdAt": "2026-12-17T20:30:42.113Z",
-        "likes": []
-      }
-    ]
-  },
-  {
     "id": "post_05f8e298-e6ee-4e71-9b49-94b8250e62c4",
     "authorId": "guest_558f3b9b-488f-42ac-9aa5-09b56f9c49ab",
     "authorName": "Green Knight Speedrunner",

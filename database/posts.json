@@ -29,6 +29,14 @@
         "text": "u have 0 followers 🫩",
         "createdAt": "2026-12-18T04:57:08.206Z",
         "likes": []
+      },
+      {
+        "id": "comment_6d2470f4-a37e-4314-b622-b8bf70be2de8",
+        "authorId": "guest_a27839b6-ea66-4ac5-8a64-dfcca0933262",
+        "authorName": "alt 26",
+        "text": "my main account @OliverD",
+        "createdAt": "2026-12-18T05:00:48.550Z",
+        "likes": []
       }
     ]
   },

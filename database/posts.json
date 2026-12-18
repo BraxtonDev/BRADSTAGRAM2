@@ -13,7 +13,16 @@
     "createdAt": "2026-12-18T02:27:09.091Z",
     "expiresAt": "2027-01-02T02:27:09.091Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_f3e25094-bf9e-49a2-a2c0-ee4334335c09",
+        "authorId": "guest_46135b69-f6a9-42e3-b249-303724dadd99",
+        "authorName": "olivergptthabest",
+        "text": "my names not even dan how tf",
+        "createdAt": "2026-12-18T02:27:20.480Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_83a50260-e660-4c18-9e99-53730f5c9f86",

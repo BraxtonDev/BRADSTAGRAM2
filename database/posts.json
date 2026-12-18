@@ -85,6 +85,14 @@
         "text": "i need to burn those files",
         "createdAt": "2026-12-18T03:15:57.790Z",
         "likes": []
+      },
+      {
+        "id": "comment_978aded6-865f-451b-8c07-8e5bfb6570ee",
+        "authorId": "guest_2697bd8e-eb22-431c-a596-a4f537279c02",
+        "authorName": "odd",
+        "text": "bro what",
+        "createdAt": "2026-12-18T03:22:28.964Z",
+        "likes": []
       }
     ]
   },

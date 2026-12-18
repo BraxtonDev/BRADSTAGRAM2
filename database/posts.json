@@ -31,7 +31,16 @@
     "likes": [
       "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2"
     ],
-    "comments": [],
+    "comments": [
+      {
+        "id": "comment_bcc7ee87-ab10-4f22-8cea-a79a807a668c",
+        "authorId": "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b",
+        "authorName": "kiidkatzereal",
+        "text": "selah spotted?",
+        "createdAt": "2026-12-18T20:06:27.281Z",
+        "likes": []
+      }
+    ],
     "editedAt": "2026-12-18T19:57:50.684Z"
   },
   {

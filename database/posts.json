@@ -345,6 +345,14 @@
         "text": "why is my name guest on this post",
         "createdAt": "2026-12-18T14:56:51.071Z",
         "likes": []
+      },
+      {
+        "id": "comment_36c39420-ea27-43c3-b55e-26a773907bdf",
+        "authorId": "guest_8582f8a6-2860-45d0-baa8-33bf6f9c648e",
+        "authorName": "UNSEENLINO",
+        "text": "GG",
+        "createdAt": "2026-12-18T17:14:03.103Z",
+        "likes": []
       }
     ]
   },

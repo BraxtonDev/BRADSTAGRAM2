@@ -289,7 +289,16 @@
     "likes": [
       "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_21dcd7cd-b89d-4cf5-871e-ac9f64a1a30a",
+        "authorId": "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295",
+        "authorName": "Crinkle_Waffle2",
+        "text": "Bro, he also only has one post. It's Oliver d",
+        "createdAt": "2026-12-18T19:55:25.060Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_65bc1b7d-b5b0-4097-8ab8-bcdc0b44282e",

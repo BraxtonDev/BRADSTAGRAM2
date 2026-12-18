@@ -1247,7 +1247,10 @@
   },
   "guest_6091da69-e5b5-4c64-b1f9-635f4846f5a7": {
     "name": "Joseph Stalin",
-    "bio": "Follow or I will erase you from history"
+    "bio": "Follow or I will erase you from history",
+    "following": [
+      "guest_c954047e-6b39-4ff1-9744-e67d1512c95d"
+    ]
   },
   "guest_cc0c0bc5-1186-405a-99a8-ad6f75fdac84": {
     "fp": "fp_qv6i257mus",

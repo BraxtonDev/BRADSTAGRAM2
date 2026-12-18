@@ -13,7 +13,16 @@
     "createdAt": "2026-12-18T04:56:15.339Z",
     "expiresAt": "2027-01-02T04:56:15.339Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_7c2cad19-353b-4e89-a08a-c07ead7ca46e",
+        "authorId": "guest_4bfb787d-4f2e-4e0b-9354-d27e5fcf8ab4",
+        "authorName": "odd 3",
+        "text": "my main account not this one",
+        "createdAt": "2026-12-18T04:56:43.459Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_9a61d314-f7fb-4516-a254-de5f09b3ad27",

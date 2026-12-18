@@ -365,47 +365,6 @@
     ]
   },
   {
-    "id": "post_3cb340a3-1c14-45d0-834d-b62d28fa8119",
-    "authorId": "guest_7e2c4b00-ca79-4c48-9909-6306052297d0",
-    "authorName": "Alien cat",
-    "title": "hai",
-    "caption": "",
-    "imageUrl": "",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-18T16:53:36.025Z",
-    "expiresAt": "2027-01-02T16:53:36.025Z",
-    "likes": [],
-    "comments": [
-      {
-        "id": "comment_a8f4ff54-3ccc-421c-b7ea-0d01691010e8",
-        "authorId": "guest_0d4b5f3a-bfdf-4e3b-a99a-229e480c6f95",
-        "authorName": "DanTheEel",
-        "text": "hello",
-        "createdAt": "2026-12-18T16:57:26.433Z",
-        "likes": []
-      },
-      {
-        "id": "comment_1c186820-b646-4a67-8fb4-eabdf4cd87dc",
-        "authorId": "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0",
-        "fp": "fp_2212ulay9fz",
-        "authorName": "shrimp_wizard11",
-        "text": "hi",
-        "createdAt": "2026-12-18T17:21:47.808Z"
-      },
-      {
-        "id": "comment_9db16c59-8883-4dde-9383-825d9ee55b4e",
-        "authorId": "guest_567e04ae-f8d1-434c-8a3c-8bd8fde242fc",
-        "authorName": "ティルラバー:3",
-        "text": "halloo",
-        "createdAt": "2026-12-18T17:55:56.854Z",
-        "likes": []
-      }
-    ]
-  },
-  {
     "id": "post_20dcf564-501f-44cc-a8c0-9e66e857c328",
     "authorId": "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295",
     "authorName": "Crinkle_Waffle2",

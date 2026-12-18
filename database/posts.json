@@ -848,6 +848,15 @@
         "text": "the ragebaiter! don't say that its mean!",
         "createdAt": "2026-12-18T18:58:25.883Z",
         "likes": []
+      },
+      {
+        "id": "comment_935abd2e-3af2-469c-898d-146a5b2726ce",
+        "authorId": "guest_0d4b5f3a-bfdf-4e3b-a99a-229e480c6f95",
+        "authorName": "✧ DanTheEel ✧",
+        "text": "@TheRagebaiter clipped",
+        "createdAt": "2026-12-18T19:40:24.634Z",
+        "likes": [],
+        "replyTo": "i:comment_dde10660-d970-412d-80ca-a5088a35a81c"
       }
     ]
   },

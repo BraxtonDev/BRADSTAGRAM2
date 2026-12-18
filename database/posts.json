@@ -21,6 +21,14 @@
         "text": "fuck they all gonna know what i did",
         "createdAt": "2026-12-18T03:13:18.273Z",
         "likes": []
+      },
+      {
+        "id": "comment_c0989e17-69e4-4216-b7ed-ada2bfbb49f8",
+        "authorId": "guest_2697bd8e-eb22-431c-a596-a4f537279c02",
+        "authorName": "odd",
+        "text": "what did you do",
+        "createdAt": "2026-12-18T03:14:40.836Z",
+        "likes": []
       }
     ]
   },

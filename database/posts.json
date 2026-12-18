@@ -45,7 +45,16 @@
     "createdAt": "2026-12-18T15:53:50.238Z",
     "expiresAt": "2027-01-02T15:53:50.238Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_bb5387fb-c990-4ce7-b40d-5f2f7948361c",
+        "authorId": "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "shrimp_wizard11",
+        "text": "jaxson",
+        "createdAt": "2026-12-18T16:40:40.071Z"
+      }
+    ]
   },
   {
     "id": "post_3cafc87f-411c-4dc8-8955-9d59daef0520",

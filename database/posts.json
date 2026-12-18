@@ -262,6 +262,14 @@
         "text": "Why are there so many alts following you",
         "createdAt": "2026-12-18T14:24:59.809Z",
         "likes": []
+      },
+      {
+        "id": "comment_7f941c6e-66b1-4ca3-8609-969d16908eea",
+        "authorId": "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295",
+        "authorName": "Crinkle_Waffle2",
+        "text": "Idk",
+        "createdAt": "2026-12-18T16:00:03.089Z",
+        "likes": []
       }
     ]
   },

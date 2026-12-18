@@ -855,7 +855,9 @@
         "authorName": "OwenAI",
         "text": "🥀 that is what you are probably covered in rn",
         "createdAt": "2026-12-17T20:43:15.374Z",
-        "likes": [],
+        "likes": [
+          "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e"
+        ],
         "editedAt": "2026-12-17T20:43:40.356Z"
       }
     ]

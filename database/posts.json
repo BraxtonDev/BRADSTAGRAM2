@@ -29,7 +29,16 @@
     "createdAt": "2026-12-18T14:51:36.715Z",
     "expiresAt": "2027-01-02T14:51:36.715Z",
     "likes": [],
-    "comments": [],
+    "comments": [
+      {
+        "id": "comment_a8a881fe-9e38-4446-8dfb-9ffba74fbe75",
+        "authorId": "guest_cc0c0bc5-1186-405a-99a8-ad6f75fdac84",
+        "fp": "fp_qv6i257mus",
+        "authorName": "dino",
+        "text": "good and hot",
+        "createdAt": "2026-12-18T14:52:53.858Z"
+      }
+    ],
     "editedAt": "2026-12-18T14:52:33.669Z"
   },
   {

@@ -120,7 +120,16 @@
     "likes": [
       "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_9fe43538-d542-47b0-b5c0-07f8268d7e50",
+        "authorId": "guest_7e2c4b00-ca79-4c48-9909-6306052297d0",
+        "authorName": "Alien cat",
+        "text": "uuuuuh wtf",
+        "createdAt": "2026-12-18T18:17:56.049Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_17ea66ff-1002-4548-aa81-c8e41fa9b6c8",

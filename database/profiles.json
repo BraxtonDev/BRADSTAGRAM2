@@ -1370,6 +1370,9 @@
   },
   "guest_4bfb787d-4f2e-4e0b-9354-d27e5fcf8ab4": {
     "name": "odd 3",
-    "bio": ""
+    "bio": "",
+    "following": [
+      "guest_dd22649c-ea14-4c05-a466-4c947155252c"
+    ]
   }
 }

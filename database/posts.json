@@ -95,9 +95,10 @@
         "id": "comment_90ad7f07-788b-4206-8ccb-728559872e3e",
         "authorId": "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295",
         "authorName": "Crinkle_Waffle2",
-        "text": "Cab I come?",
+        "text": "Can I come?",
         "createdAt": "2026-12-18T16:20:26.348Z",
-        "likes": []
+        "likes": [],
+        "editedAt": "2026-12-18T16:20:38.485Z"
       }
     ]
   },

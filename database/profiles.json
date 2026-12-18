@@ -1493,14 +1493,15 @@
     "bio": "I'm a NON BIANARY Omni therian bleh\nbleh bleh bleh I love hazbin helluva dead plate and tadc!!!!",
     "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1797612774609_5rybncp.jpg",
     "danStyle": {
-      "color": "pink",
+      "color": "gold",
       "glow": "steady",
       "text": "solid",
-      "badge": "",
-      "frame": "none",
+      "badge": "👑",
+      "frame": "gold",
       "framePlace": "both",
-      "vip": false,
+      "vip": true,
       "mvp": false
-    }
+    },
+    "danVip": true
   }
 }

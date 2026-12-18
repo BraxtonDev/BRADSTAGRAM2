@@ -45,6 +45,14 @@
         "authorName": "shrimp_wizard11",
         "text": "ok :b",
         "createdAt": "2026-12-18T14:21:57.242Z"
+      },
+      {
+        "id": "comment_1f926b59-ad04-414d-b7d4-ef611add503b",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "authorName": "OwenAI",
+        "text": "Why are there so many alts following you",
+        "createdAt": "2026-12-18T14:24:59.809Z",
+        "likes": []
       }
     ]
   },

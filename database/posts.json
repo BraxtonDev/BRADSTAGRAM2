@@ -29,6 +29,14 @@
         "text": "what did you do",
         "createdAt": "2026-12-18T03:14:40.836Z",
         "likes": []
+      },
+      {
+        "id": "comment_4385fa36-f29c-4940-a110-74b66e22739a",
+        "authorId": "guest_46135b69-f6a9-42e3-b249-303724dadd99",
+        "authorName": "imkiidkatze",
+        "text": "i need to burn those files",
+        "createdAt": "2026-12-18T03:15:57.790Z",
+        "likes": []
       }
     ]
   },

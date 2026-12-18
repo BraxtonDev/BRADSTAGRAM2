@@ -59,7 +59,16 @@
     "createdAt": "2026-12-18T14:32:28.112Z",
     "expiresAt": "2027-01-02T14:32:28.112Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_4b038d6a-c61d-404f-9e18-158778d6e577",
+        "authorId": "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "shrimp_wizard11",
+        "text": "do you know who is keep delting my post",
+        "createdAt": "2026-12-18T14:38:29.204Z"
+      }
+    ]
   },
   {
     "id": "post_781d313a-851d-4dbe-b776-838600775dcb",

@@ -814,18 +814,6 @@
     ],
     "comments": [
       {
-        "id": "comment_dde10660-d970-412d-80ca-a5088a35a81c",
-        "authorId": "guest_a2090939-1e40-40c1-a9e7-5f9860503821",
-        "fp": "fp_1yblpx1g7mi",
-        "authorName": "The Ragebaiter",
-        "text": "Dumbass",
-        "createdAt": "2026-12-18T14:21:34.138Z",
-        "likes": [
-          "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
-          "guest_4e2fd437-d0ba-47ef-80b1-2096c01a1129"
-        ]
-      },
-      {
         "id": "comment_1f926b59-ad04-414d-b7d4-ef611add503b",
         "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
         "authorName": "OwenAI",

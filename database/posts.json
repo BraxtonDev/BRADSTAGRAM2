@@ -1014,7 +1014,16 @@
     "createdAt": "2026-12-18T03:03:21.902Z",
     "expiresAt": "2027-01-02T03:03:21.902Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_3aff067b-ada5-4638-bd62-8d88c7abda84",
+        "authorId": "guest_7e2c4b00-ca79-4c48-9909-6306052297d0",
+        "authorName": "Alien cat",
+        "text": "why it pawse in the midddddle",
+        "createdAt": "2026-12-18T18:39:04.995Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_9b8f388f-a436-4f9c-8bce-6edc8402ad5f",

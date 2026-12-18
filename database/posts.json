@@ -37,6 +37,14 @@
         "text": "Tabbypac, that you?",
         "createdAt": "2026-12-18T02:59:53.441Z",
         "likes": []
+      },
+      {
+        "id": "comment_e0d1243a-2600-42a1-bd1a-cc7d90c7aab6",
+        "authorId": "guest_46135b69-f6a9-42e3-b249-303724dadd99",
+        "authorName": "imkiidkatze",
+        "text": "no im kiid katze",
+        "createdAt": "2026-12-18T03:00:12.183Z",
+        "likes": []
       }
     ]
   },

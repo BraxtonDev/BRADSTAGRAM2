@@ -65,39 +65,6 @@
     ]
   },
   {
-    "id": "post_cada02f5-6410-4228-a82d-0e132a64f9ab",
-    "authorId": "guest_46135b69-f6a9-42e3-b249-303724dadd99",
-    "authorName": "imkiidkatze",
-    "title": "",
-    "caption": "who tf changed bradstagram github repo to danstagram",
-    "imageUrl": "",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-18T02:27:09.091Z",
-    "expiresAt": "2027-01-02T02:27:09.091Z",
-    "likes": [],
-    "comments": [
-      {
-        "id": "comment_f3e25094-bf9e-49a2-a2c0-ee4334335c09",
-        "authorId": "guest_46135b69-f6a9-42e3-b249-303724dadd99",
-        "authorName": "imkiidkatze",
-        "text": "my names not even dan how tf",
-        "createdAt": "2026-12-18T02:27:20.480Z",
-        "likes": []
-      },
-      {
-        "id": "comment_6ee7cbf0-bf14-4dbd-8d19-680680ce57a2",
-        "authorId": "guest_46135b69-f6a9-42e3-b249-303724dadd99",
-        "authorName": "imkiidkatze",
-        "text": "oh shi its the other dan",
-        "createdAt": "2026-12-18T02:38:52.192Z",
-        "likes": []
-      }
-    ]
-  },
-  {
     "id": "post_83a50260-e660-4c18-9e99-53730f5c9f86",
     "authorId": "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295",
     "authorName": "Crinkle_Waffle2",

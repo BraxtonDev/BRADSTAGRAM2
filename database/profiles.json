@@ -1314,19 +1314,17 @@
       "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2"
     ],
     "danStyle": {
-      "color": "gold",
+      "color": "pink",
       "glow": "steady",
-      "text": "shimmer",
-      "badge": "👑",
-      "frame": "gold",
+      "text": "solid",
+      "badge": "",
+      "frame": "none",
       "framePlace": "posts",
-      "vip": true,
+      "vip": false,
       "mvp": false
     },
     "name": "DanTheEel - - ALT",
     "dmKey": "BG3M3Fkaq1t/rKQRKIOfxfgfKBqCq2s95Tl7NklPa1ClANiL8vfR1ha3zdrGR8cX1y9Fcj0mwcaNL8HmtKNP9CQ=",
-    "danVip": true,
-    "danMod": true,
     "bio": ""
   }
 }

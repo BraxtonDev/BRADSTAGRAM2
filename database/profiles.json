@@ -1513,7 +1513,7 @@
       "color": "fire",
       "glow": "pulse",
       "text": "solid",
-      "badge": "",
+      "badge": "bluestar",
       "frame": "legend",
       "framePlace": "both",
       "vip": true,

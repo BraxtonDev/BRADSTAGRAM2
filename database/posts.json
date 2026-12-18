@@ -21,6 +21,14 @@
         "text": "do it",
         "createdAt": "2026-12-18T03:35:13.233Z",
         "likes": []
+      },
+      {
+        "id": "comment_9c55b61b-5786-4352-b773-32f4f27caa8f",
+        "authorId": "guest_46135b69-f6a9-42e3-b249-303724dadd99",
+        "authorName": "imkiidkatze",
+        "text": "#done",
+        "createdAt": "2026-12-18T03:35:33.162Z",
+        "likes": []
       }
     ]
   },

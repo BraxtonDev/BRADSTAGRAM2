@@ -1,6 +1,14 @@
 {
   "gifts": [
     {
+      "id": "gift_f44ef83b-94b0-463b-827b-ce8f183b8178",
+      "to": "guest_a2090939-1e40-40c1-a9e7-5f9860503821",
+      "toName": "The Ragebaiter",
+      "amount": 3000,
+      "at": "2026-12-18T20:48:50.786Z",
+      "sig": "pdnhx304YARTInBYSqDL+p8X/WEBrOKwhK9kbSwRH9ziNuRy5poOup8BReYt9bD5Ra4YVe2+HLZ532yKrJIYbg=="
+    },
+    {
       "id": "gift_c96ab348-903c-4261-8214-6b32b6b6f5e8",
       "to": "guest_8582f8a6-2860-45d0-baa8-33bf6f9c648e",
       "toName": "UNSEENLINO",

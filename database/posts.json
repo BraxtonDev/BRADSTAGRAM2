@@ -124,7 +124,16 @@
     "createdAt": "2026-12-18T14:54:07.721Z",
     "expiresAt": "2027-01-02T14:54:07.721Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_b002ddef-389e-4acd-a9f3-3d87267b7727",
+        "authorId": "guest_0d4b5f3a-bfdf-4e3b-a99a-229e480c6f95",
+        "authorName": "DanTheEel",
+        "text": "poopy goopy",
+        "createdAt": "2026-12-18T15:40:27.654Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_75a47a42-6705-42f3-8ebf-a700db305b87",

@@ -1192,15 +1192,17 @@
     "bio": "I will RAGEBAIT EVERYONE to DEATH!!!! (btw I'm a 6th grader) #limitless",
     "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1797027907397_wj1enad.jpg",
     "danStyle": {
-      "color": "pink",
+      "color": "gold",
       "glow": "steady",
-      "text": "solid",
-      "badge": "",
-      "frame": "none",
+      "text": "shimmer",
+      "badge": "👑",
+      "frame": "gold",
       "framePlace": "both",
-      "vip": false,
-      "mvp": false
-    }
+      "vip": true,
+      "mvp": true
+    },
+    "danVip": true,
+    "danMvp": true
   },
   "guest_37007d3d-58dd-4d82-a98d-665d09ef5ac8": {
     "name": "ODs 14th alt",

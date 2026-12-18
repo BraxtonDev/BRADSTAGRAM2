@@ -119,6 +119,14 @@
         "text": "ok",
         "createdAt": "2026-12-18T17:28:19.366Z",
         "likes": []
+      },
+      {
+        "id": "comment_ca4f820a-c764-4165-b1ef-c52f8746c6a9",
+        "authorId": "guest_567e04ae-f8d1-434c-8a3c-8bd8fde242fc",
+        "authorName": "ティルラバー:3",
+        "text": "ig bro",
+        "createdAt": "2026-12-18T17:55:45.564Z",
+        "likes": []
       }
     ]
   },

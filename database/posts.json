@@ -47,7 +47,10 @@
         "fp": "fp_1yblpx1g7mi",
         "authorName": "The Ragebaiter",
         "text": "Dumbass",
-        "createdAt": "2026-12-18T14:21:34.138Z"
+        "createdAt": "2026-12-18T14:21:34.138Z",
+        "likes": [
+          "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2"
+        ]
       },
       {
         "id": "comment_58743caf-0399-460e-9dd9-655cbd737d8f",

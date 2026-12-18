@@ -1,22 +1,5 @@
 [
   {
-    "id": "post_6919ce3d-1cdb-4817-940b-8ce7ddcfca80",
-    "authorId": "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0",
-    "fp": "fp_2212ulay9fz",
-    "authorName": "shrimp_wizard11",
-    "caption": "Think you stop hacking me",
-    "imageUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/post_1797608659472_190p2bi.jpg",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-18T15:44:21.756Z",
-    "expiresAt": "2027-01-02T15:44:21.756Z",
-    "likes": [],
-    "comments": [],
-    "editedAt": "2026-12-18T15:45:54.089Z"
-  },
-  {
     "id": "post_3cafc87f-411c-4dc8-8955-9d59daef0520",
     "authorId": "guest_54849052-8c45-48ad-b8d9-5f539ce7bc57",
     "fp": "fp_m6wf4ylgdu",

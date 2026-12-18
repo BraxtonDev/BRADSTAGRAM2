@@ -1374,5 +1374,10 @@
     "following": [
       "guest_dd22649c-ea14-4c05-a466-4c947155252c"
     ]
+  },
+  "guest_60b34419-3c46-4dd0-965e-b3412957564b": {
+    "following": [
+      "guest_dd22649c-ea14-4c05-a466-4c947155252c"
+    ]
   }
 }

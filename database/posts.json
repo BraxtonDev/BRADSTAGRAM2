@@ -94,6 +94,14 @@
         "text": "you are he shrimp wizard",
         "createdAt": "2026-12-18T17:04:48.347Z",
         "likes": []
+      },
+      {
+        "id": "comment_16d1a162-755a-45b7-8c85-3571a79a337b",
+        "authorId": "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "shrimp_wizard11",
+        "text": "you like hazbin hotel",
+        "createdAt": "2026-12-18T17:06:20.324Z"
       }
     ],
     "editedAt": "2026-12-18T17:01:03.890Z"

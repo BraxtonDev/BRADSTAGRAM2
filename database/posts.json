@@ -29,7 +29,16 @@
     "createdAt": "2026-12-18T18:06:31.105Z",
     "expiresAt": "2027-01-02T18:06:31.105Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_7428eb5a-f2e0-45db-97b4-1279e030bec6",
+        "authorId": "guest_7e2c4b00-ca79-4c48-9909-6306052297d0",
+        "authorName": "Alien cat",
+        "text": "boooooooooooooooo ai boooooooo",
+        "createdAt": "2026-12-18T18:28:20.741Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_3c7b097d-dec6-4493-88c3-0f76a002cc9c",

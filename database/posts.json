@@ -70,14 +70,6 @@
     ],
     "comments": [
       {
-        "id": "comment_2ccfd0cf-c47d-4b89-ae71-4f3eea87a96a",
-        "authorId": "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0",
-        "fp": "fp_2212ulay9fz",
-        "authorName": "Guest",
-        "text": "same",
-        "createdAt": "2026-12-18T14:59:56.142Z"
-      },
-      {
         "id": "comment_385c83c2-7c2d-4dac-b321-ebcb62bd0457",
         "authorId": "guest_b62c9b9b-126b-40ca-bdba-8166046a9f37",
         "fp": "fp_3yrat6bm45",

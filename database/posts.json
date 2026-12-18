@@ -1243,6 +1243,14 @@
         "text": "wwhat is ts",
         "createdAt": "2026-12-17T19:23:15.820Z",
         "likes": []
+      },
+      {
+        "id": "comment_013a8db5-7058-46be-a6fa-49ddd31f9f06",
+        "authorId": "guest_8582f8a6-2860-45d0-baa8-33bf6f9c648e",
+        "authorName": "UNSEENLINO",
+        "text": "AI slop",
+        "createdAt": "2026-12-18T17:16:49.887Z",
+        "likes": []
       }
     ]
   },

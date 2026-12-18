@@ -1511,7 +1511,7 @@
     "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1797613478068_875xw1n.jpg",
     "danStyle": {
       "color": "pink",
-      "glow": "steady",
+      "glow": "pulse",
       "text": "solid",
       "badge": "",
       "frame": "legend",

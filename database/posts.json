@@ -46,6 +46,15 @@
         "text": "if you are in Ms. chao's class than its fine, just make an account",
         "createdAt": "2026-12-18T19:32:29.598Z",
         "likes": []
+      },
+      {
+        "id": "comment_4f0fd13f-7b45-41cf-81f2-a7d5472652ce",
+        "authorId": "guest_0d4b5f3a-bfdf-4e3b-a99a-229e480c6f95",
+        "authorName": "DanTheEel",
+        "text": "@OwenAI YES, BRO",
+        "createdAt": "2026-12-18T19:33:06.403Z",
+        "likes": [],
+        "replyTo": "i:comment_94867506-cedd-4e56-8298-943fc8f198a1"
       }
     ]
   },

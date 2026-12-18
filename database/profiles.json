@@ -1540,5 +1540,10 @@
     "danVip": true,
     "danMvp": true,
     "danMod": true
+  },
+  "guest_c597ab9d-368f-4c8f-92ef-56ad175d9f27": {
+    "following": [
+      "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295"
+    ]
   }
 }

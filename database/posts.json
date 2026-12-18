@@ -15,7 +15,16 @@
     "likes": [
       "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_3f770e20-41ff-4f88-bc53-a848c9740898",
+        "authorId": "guest_4e2fd437-d0ba-47ef-80b1-2096c01a1129",
+        "authorName": "EVIL OwenAI",
+        "text": "whwhWHAT is THIS",
+        "createdAt": "2026-12-18T14:44:03.166Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_f7f56e56-af27-49a8-8425-ee1f8a088051",

@@ -13,7 +13,16 @@
     "createdAt": "2026-12-18T02:55:03.724Z",
     "expiresAt": "2027-01-02T02:55:03.724Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_7fbd5c5d-a9a8-4933-86f8-78166ce8793c",
+        "authorId": "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295",
+        "authorName": "Crinkle_Waffle2",
+        "text": "Tabbypac, that you?",
+        "createdAt": "2026-12-18T02:59:53.441Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_cada02f5-6410-4228-a82d-0e132a64f9ab",

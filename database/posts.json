@@ -13,7 +13,16 @@
     "createdAt": "2026-12-18T14:59:25.085Z",
     "expiresAt": "2027-01-02T14:59:25.085Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_2ccfd0cf-c47d-4b89-ae71-4f3eea87a96a",
+        "authorId": "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "shrimp_wizard11",
+        "text": "same",
+        "createdAt": "2026-12-18T14:59:56.142Z"
+      }
+    ]
   },
   {
     "id": "post_0f0d0865-3ad4-4b90-bbbe-930dc8a0805e",

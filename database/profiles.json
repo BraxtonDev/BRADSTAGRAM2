@@ -1323,9 +1323,9 @@
     "danStyle": {
       "color": "gold",
       "glow": "pulse",
-      "text": "shimmer",
+      "text": "rainbow",
       "badge": "bluestar",
-      "frame": "fire",
+      "frame": "galaxy",
       "framePlace": "both",
       "vip": true,
       "mvp": true

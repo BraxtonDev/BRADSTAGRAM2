@@ -21,6 +21,14 @@
         "text": "my main account not this one",
         "createdAt": "2026-12-18T04:56:43.459Z",
         "likes": []
+      },
+      {
+        "id": "comment_5942e75d-2800-4d35-b3c5-a36969918cff",
+        "authorId": "guest_46135b69-f6a9-42e3-b249-303724dadd99",
+        "authorName": "imkiidkatze",
+        "text": "u have 0 followers 🫩",
+        "createdAt": "2026-12-18T04:57:08.206Z",
+        "likes": []
       }
     ]
   },

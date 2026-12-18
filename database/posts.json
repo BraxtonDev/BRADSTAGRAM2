@@ -682,7 +682,16 @@
       "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0",
       "guest_cc0c0bc5-1186-405a-99a8-ad6f75fdac84"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_d499b49a-9f36-4efd-bb0d-c03451a5a1c9",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "authorName": "OwenAI",
+        "text": "nuh uh",
+        "createdAt": "2026-12-18T19:41:56.465Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_08432e95-cce2-429f-914a-1c1e347c271f",

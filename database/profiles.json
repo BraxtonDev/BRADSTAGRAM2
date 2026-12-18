@@ -1470,6 +1470,8 @@
   "guest_f6dd1a36-657f-4f05-80d3-1a4777db2044": {
     "name": "UnclesSmuncles",
     "bio": "I can do anything",
-    "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1797608071212_xxnfkaz.jpg"
+    "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1797608071212_xxnfkaz.jpg",
+    "danVip": true,
+    "danMvp": true
   }
 }

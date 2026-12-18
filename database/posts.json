@@ -13,7 +13,16 @@
     "createdAt": "2026-12-18T19:25:05.383Z",
     "expiresAt": "2027-01-02T19:25:05.383Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_63c00743-b3ed-4335-8c51-a0315164500e",
+        "authorId": "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295",
+        "authorName": "Crinkle_Waffle2",
+        "text": "I HAVE NO IDEA WHO ALT IS!!!",
+        "createdAt": "2026-12-18T19:27:12.659Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_ea5c9ea2-feca-4171-b2aa-ea4a14079ec7",

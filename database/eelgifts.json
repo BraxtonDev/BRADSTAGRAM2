@@ -1,6 +1,14 @@
 {
   "gifts": [
     {
+      "id": "gift_588d413a-d71e-408b-9ccd-f2e5a40af9e1",
+      "to": "guest_7e2c4b00-ca79-4c48-9909-6306052297d0",
+      "toName": "Alien cat",
+      "amount": 1500,
+      "at": "2026-12-18T16:58:11.866Z",
+      "sig": "1VJHkh9in51U+NggSjyXphsV7NC3rDKsmPVOCjssJUjx2n0QKIkfMSR6DRiczxhofDzPCF6if4FvyMxVRHnQew=="
+    },
+    {
       "id": "gift_1e278fdc-7025-442a-a8d9-593d1b1657ff",
       "to": "guest_f6dd1a36-657f-4f05-80d3-1a4777db2044",
       "toName": "UnclesSmuncles",

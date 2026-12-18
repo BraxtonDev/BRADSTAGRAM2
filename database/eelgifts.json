@@ -1,6 +1,15 @@
 {
   "gifts": [
     {
+      "id": "gift_a9064514-f869-4b90-a797-4255371cd61e",
+      "to": "guest_8582f8a6-2860-45d0-baa8-33bf6f9c648e",
+      "toName": "UNSEENLINO",
+      "amount": 0,
+      "at": "2026-12-18T17:05:09.821Z",
+      "item": "legend",
+      "sig": "9+AMtIiA9ms15YyEK0MQ6QeBrUr4UZWiKow699bpxyr8gOKXonQmlxPq/RjoGwXSeQwUvVUeK2OggP3UY57h0g=="
+    },
+    {
       "id": "gift_588d413a-d71e-408b-9ccd-f2e5a40af9e1",
       "to": "guest_7e2c4b00-ca79-4c48-9909-6306052297d0",
       "toName": "Alien cat",

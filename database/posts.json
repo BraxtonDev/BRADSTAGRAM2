@@ -1,17 +1,5 @@
 [
   {
-    "id": "post_f1074e0b-d954-4758-8476-6164ae1e8dac",
-    "authorId": "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0",
-    "authorName": "shrimp_wizard11",
-    "caption": "What is up",
-    "imageUrl": "",
-    "videoUrl": "",
-    "createdAt": "2026-12-18T18:00:20.113Z",
-    "expiresAt": "2027-01-02T18:00:20.113Z",
-    "likes": [],
-    "comments": []
-  },
-  {
     "id": "post_3c7b097d-dec6-4493-88c3-0f76a002cc9c",
     "authorId": "guest_567e04ae-f8d1-434c-8a3c-8bd8fde242fc",
     "authorName": "ティルラバー:3",

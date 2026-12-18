@@ -1311,7 +1311,8 @@
   "guest_82bf632f-0f32-49c6-9396-7c1899f2efbe": {
     "following": [
       "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
-      "guest_d7153ab8-c7a1-477e-9003-051a9acc8532"
+      "guest_d7153ab8-c7a1-477e-9003-051a9acc8532",
+      "guest_c954047e-6b39-4ff1-9744-e67d1512c95d"
     ],
     "name": "The green goop",
     "bio": ""

@@ -20,7 +20,7 @@
     "authorId": "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295",
     "authorName": "Crinkle_Waffle2",
     "title": "Sorry",
-    "caption": "Guys, earlier today I posted reasons why you should follow me. Later I realized that nobody likes that type of content. So, I'm sorry. I'll stop begging for followers, and start posting regular posts. Nobody likes the type of people who beg, so I'm sorry.",
+    "caption": "Guys, earlier today I posted reasons why you should follow me. Later I realized that nobody likes that type of content. So, I'm sorry. I'll stop begging for followers, and start posting regular posts. Nobody likes the type of people who beg, so I'm sorry. I'll also delete that other post.",
     "imageUrl": "",
     "videoUrl": "",
     "fileUrl": "",
@@ -50,7 +50,8 @@
           "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295"
         ]
       }
-    ]
+    ],
+    "editedAt": "2026-12-18T19:49:02.058Z"
   },
   {
     "id": "post_11df0a64-8491-44bd-8a1a-b544ddafcf24",

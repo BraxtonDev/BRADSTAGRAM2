@@ -64,7 +64,16 @@
     "createdAt": "2026-12-18T15:12:49.663Z",
     "expiresAt": "2027-01-02T15:12:49.663Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_248c6918-d7ea-49d6-9f58-546d1277574d",
+        "authorId": "guest_0d4b5f3a-bfdf-4e3b-a99a-229e480c6f95",
+        "authorName": "DanTheEel",
+        "text": "danstagram is a skinned version of bradstagram, with new cosmtics and shit",
+        "createdAt": "2026-12-18T15:45:13.482Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_af379b25-747e-4393-b219-31fbb3195920",

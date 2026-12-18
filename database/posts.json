@@ -13,7 +13,16 @@
     "createdAt": "2026-12-18T17:26:59.815Z",
     "expiresAt": "2027-01-02T17:26:59.815Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_6b772f75-fb28-441b-9767-55a935ea75c6",
+        "authorId": "guest_0d4b5f3a-bfdf-4e3b-a99a-229e480c6f95",
+        "authorName": "DanTheEel",
+        "text": "ok",
+        "createdAt": "2026-12-18T17:28:19.366Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_245690ed-cec9-44df-8dcf-138357d1e8ee",

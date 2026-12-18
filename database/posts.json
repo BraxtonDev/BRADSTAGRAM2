@@ -70,7 +70,16 @@
     "createdAt": "2026-12-18T03:11:15.934Z",
     "expiresAt": "2027-01-02T03:11:15.934Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_27dbe56b-1234-41b4-ae94-8dd9662ef558",
+        "authorId": "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295",
+        "authorName": "Crinkle_Waffle2",
+        "text": "Money is money",
+        "createdAt": "2026-12-18T03:20:04.461Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_b4b15f2e-59a4-4e31-a547-718300dc2274",

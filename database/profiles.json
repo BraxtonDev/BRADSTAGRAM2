@@ -1315,7 +1315,17 @@
       "guest_c954047e-6b39-4ff1-9744-e67d1512c95d",
       "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2"
     ],
-    "danMvp": true
+    "danMvp": true,
+    "danStyle": {
+      "color": "gold",
+      "glow": "pulse",
+      "text": "shimmer",
+      "badge": "bluestar",
+      "frame": "legend",
+      "framePlace": "both",
+      "vip": true,
+      "mvp": true
+    }
   },
   "guest_af058f64-906e-4695-916a-3269ef5d0a35": {
     "name": "PFRDragon >:D",

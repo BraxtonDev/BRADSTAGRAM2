@@ -1168,7 +1168,10 @@
   "guest_dd3445a9-2f65-402c-8f69-e997403b229f": {
     "name": "Lynx",
     "bio": "no",
-    "fp": "fp_3yrat6bm45"
+    "fp": "fp_3yrat6bm45",
+    "following": [
+      "guest_c954047e-6b39-4ff1-9744-e67d1512c95d"
+    ]
   },
   "guest_a2090939-1e40-40c1-a9e7-5f9860503821": {
     "fp": "fp_1yblpx1g7mi",

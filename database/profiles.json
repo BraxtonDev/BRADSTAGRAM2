@@ -1473,6 +1473,16 @@
     "bio": "I can do anything",
     "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1797608071212_xxnfkaz.jpg",
     "danVip": true,
-    "danMvp": true
+    "danMvp": true,
+    "danStyle": {
+      "color": "rainbow",
+      "glow": "pulse",
+      "text": "rainbow",
+      "badge": "bluestar",
+      "frame": "legend",
+      "framePlace": "both",
+      "vip": true,
+      "mvp": true
+    }
   }
 }

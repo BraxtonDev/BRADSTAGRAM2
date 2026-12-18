@@ -1321,13 +1321,14 @@
       "frame": "legend",
       "framePlace": "both",
       "vip": true,
-      "mvp": false
+      "mvp": true
     },
     "name": "✧ DanTheEel - - ALT ✧",
     "dmKey": "BG3M3Fkaq1t/rKQRKIOfxfgfKBqCq2s95Tl7NklPa1ClANiL8vfR1ha3zdrGR8cX1y9Fcj0mwcaNL8HmtKNP9CQ=",
     "bio": "",
     "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1797555429709_7ppjndz.jpg",
     "danVip": true,
-    "danMod": true
+    "danMod": true,
+    "danMvp": true
   }
 }

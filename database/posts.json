@@ -56,7 +56,16 @@
     "likes": [
       "guest_15591087-2642-447e-b8e4-da75fe2d6590"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_3905f581-0132-4d1e-9f80-a02dbccad4ae",
+        "authorId": "guest_0d4b5f3a-bfdf-4e3b-a99a-229e480c6f95",
+        "authorName": "DanTheEel",
+        "text": "CHED",
+        "createdAt": "2026-12-18T17:28:33.758Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_73c5b075-c73e-44c7-87a1-b9aa5dbba48b",

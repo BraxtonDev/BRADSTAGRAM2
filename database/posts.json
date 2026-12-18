@@ -21,6 +21,14 @@
         "text": "well im kiid katze",
         "createdAt": "2026-12-18T03:06:48.926Z",
         "likes": []
+      },
+      {
+        "id": "comment_c2ed84b6-7f79-48b0-b24b-1408c718b5d6",
+        "authorId": "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295",
+        "authorName": "Crinkle_Waffle2",
+        "text": "wow",
+        "createdAt": "2026-12-18T03:08:01.255Z",
+        "likes": []
       }
     ]
   },

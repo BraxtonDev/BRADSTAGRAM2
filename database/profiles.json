@@ -1278,7 +1278,10 @@
   "guest_567e04ae-f8d1-434c-8a3c-8bd8fde242fc": {
     "name": "ティルラバー:3",
     "bio": "just an ordinary guy dw about it:3",
-    "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1797437479268_k3wgk5i.jpg"
+    "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1797437479268_k3wgk5i.jpg",
+    "following": [
+      "guest_c954047e-6b39-4ff1-9744-e67d1512c95d"
+    ]
   },
   "guest_0d4b5f3a-bfdf-4e3b-a99a-229e480c6f95": {
     "name": "DanTheEel",

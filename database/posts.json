@@ -21,6 +21,14 @@
         "text": "my names not even dan how tf",
         "createdAt": "2026-12-18T02:27:20.480Z",
         "likes": []
+      },
+      {
+        "id": "comment_6ee7cbf0-bf14-4dbd-8d19-680680ce57a2",
+        "authorId": "guest_46135b69-f6a9-42e3-b249-303724dadd99",
+        "authorName": "olivergptthabest",
+        "text": "oh shi its the other dan",
+        "createdAt": "2026-12-18T02:38:52.192Z",
+        "likes": []
       }
     ]
   },

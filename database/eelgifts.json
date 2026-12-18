@@ -1,0 +1,12 @@
+{
+  "gifts": [
+    {
+      "id": "gift_2667bd8b-35d7-44d1-a9d3-fb52bfedeb39",
+      "to": "guest_0d4b5f3a-bfdf-4e3b-a99a-229e480c6f95",
+      "toName": "DanTheEel",
+      "amount": 100000,
+      "at": "2026-12-18T01:06:55.243Z",
+      "sig": "KhyCaAbZl8YQWd/uDqkb6Wh4QrwRNuKvTtZ/TBjhno4Uk1GN/JgMcw8kEr81/XGVQHNkM0YCuBEuonuYsvL7jQ=="
+    }
+  ]
+}

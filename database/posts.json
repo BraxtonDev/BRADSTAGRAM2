@@ -56,6 +56,14 @@
         "text": "why is my name guest on this post",
         "createdAt": "2026-12-18T14:56:51.071Z",
         "likes": []
+      },
+      {
+        "id": "comment_595e901c-22eb-4294-b185-4f78b750ee79",
+        "authorId": "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
+        "authorName": "OfficialEvilLucas",
+        "text": "I think I'm getting hacked like shrimp",
+        "createdAt": "2026-12-18T14:57:12.341Z",
+        "likes": []
       }
     ]
   },

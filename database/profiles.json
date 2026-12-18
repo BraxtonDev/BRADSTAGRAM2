@@ -1319,7 +1319,10 @@
   "guest_d07c9061-d11b-491b-a605-2d9124e04f49": {
     "name": "ShortKid",
     "bio": "",
-    "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1797534003079_4qynn6h.jpg"
+    "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1797534003079_4qynn6h.jpg",
+    "following": [
+      "guest_c954047e-6b39-4ff1-9744-e67d1512c95d"
+    ]
   },
   "guest_04ff0c85-2b34-4d62-95ad-1ec912580579": {
     "following": [

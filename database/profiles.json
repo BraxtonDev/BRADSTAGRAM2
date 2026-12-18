@@ -1319,7 +1319,7 @@
       "text": "shimmer",
       "badge": "👑",
       "frame": "legend",
-      "framePlace": "posts",
+      "framePlace": "both",
       "vip": true,
       "mvp": false
     },

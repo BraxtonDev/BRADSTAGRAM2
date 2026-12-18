@@ -161,6 +161,14 @@
         "text": "ig bro",
         "createdAt": "2026-12-18T17:55:45.564Z",
         "likes": []
+      },
+      {
+        "id": "comment_0188911f-4e36-4da0-945e-387f1c574f64",
+        "authorId": "guest_7e2c4b00-ca79-4c48-9909-6306052297d0",
+        "authorName": "Alien cat",
+        "text": "HI evry one!",
+        "createdAt": "2026-12-18T18:19:10.227Z",
+        "likes": []
       }
     ]
   },

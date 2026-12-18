@@ -48,7 +48,16 @@
     "likes": [
       "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_c7e27cee-703f-41d0-a1eb-756ed9f177ee",
+        "authorId": "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b",
+        "authorName": "kiidkatzereal",
+        "text": "Imma work at the femboy hooters",
+        "createdAt": "2026-12-18T15:57:02.711Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_386bd28d-f700-420d-8543-6d296281fb3f",

@@ -1140,7 +1140,10 @@
     "name": "cha0s_",
     "bio": "I'm just here checkin this out\ndrop a follow\n:)",
     "fp": "fp_3yrat6bm45",
-    "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1797006286624_a1qo7lz.jpg"
+    "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1797006286624_a1qo7lz.jpg",
+    "following": [
+      "guest_fea25cc5-e907-4efb-a1a1-e24c92c107ae"
+    ]
   },
   "guest_0fa889b1-5b15-4c0f-bde0-5dfdbdf30ac6": {
     "name": "DrDoomie",

@@ -29,7 +29,16 @@
     "createdAt": "2026-12-18T15:53:50.238Z",
     "expiresAt": "2027-01-02T15:53:50.238Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_47252e3e-5589-485e-8494-2cdfb012119f",
+        "authorId": "guest_cc0c0bc5-1186-405a-99a8-ad6f75fdac84",
+        "fp": "fp_qv6i257mus",
+        "authorName": "dino",
+        "text": "stop delete his post",
+        "createdAt": "2026-12-18T16:16:23.820Z"
+      }
+    ]
   },
   {
     "id": "post_3cafc87f-411c-4dc8-8955-9d59daef0520",

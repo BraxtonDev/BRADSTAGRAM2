@@ -48,7 +48,16 @@
       "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
       "guest_09c9d7ab-ef5f-42d5-a1ce-953e1fc1488e"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_96e11e92-99cc-46a2-bb86-c344b451e399",
+        "authorId": "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
+        "authorName": "OfficialEvilLucas",
+        "text": "why is my name guest on this post",
+        "createdAt": "2026-12-18T14:56:51.071Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_99b72dad-58cf-44f8-9b4e-72bd4cc49a49",

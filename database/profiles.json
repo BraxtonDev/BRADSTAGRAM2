@@ -1314,19 +1314,19 @@
       "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2"
     ],
     "danStyle": {
-      "color": "pink",
+      "color": "gold",
       "glow": "steady",
-      "text": "solid",
-      "badge": "",
-      "frame": "none",
+      "text": "shimmer",
+      "badge": "👑",
+      "frame": "legend",
       "framePlace": "both",
-      "vip": false,
+      "vip": true,
       "mvp": false
     },
     "name": "✧ DanTheEel - - ALT ✧",
     "dmKey": "BG3M3Fkaq1t/rKQRKIOfxfgfKBqCq2s95Tl7NklPa1ClANiL8vfR1ha3zdrGR8cX1y9Fcj0mwcaNL8HmtKNP9CQ=",
     "bio": "",
     "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1797555429709_7ppjndz.jpg",
-    "danMod": true
+    "danVip": true
   }
 }

@@ -46,6 +46,14 @@
         "text": "hi I'm alien cat no I do not",
         "createdAt": "2026-12-18T17:04:07.074Z",
         "likes": []
+      },
+      {
+        "id": "comment_a6f071c9-a137-4a50-83a2-c9ee24231ad9",
+        "authorId": "guest_7e2c4b00-ca79-4c48-9909-6306052297d0",
+        "authorName": "Alien cat",
+        "text": "but.....",
+        "createdAt": "2026-12-18T17:04:30.600Z",
+        "likes": []
       }
     ],
     "editedAt": "2026-12-18T17:01:03.890Z"

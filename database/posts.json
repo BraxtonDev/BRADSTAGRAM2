@@ -3089,6 +3089,14 @@
         "likes": [
           "guest_44a1dfd6-d36a-4c71-960c-ac3218fe7bdc"
         ]
+      },
+      {
+        "id": "comment_c62be2e7-c36e-4532-994d-69adf5c6656f",
+        "authorId": "guest_04ff0c85-2b34-4d62-95ad-1ec912580579",
+        "authorName": "✧ DanTheEel - - ALT ✧",
+        "text": "yes.",
+        "createdAt": "2026-12-18T02:32:57.256Z",
+        "likes": []
       }
     ]
   },

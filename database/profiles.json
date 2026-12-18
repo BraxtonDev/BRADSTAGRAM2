@@ -1262,7 +1262,10 @@
   "guest_560a8dcd-1ed4-4abe-bd8a-a9f6af01fb79": {
     "name": "odd",
     "bio": "oliver",
-    "fp": "fp_3yrat6bm45"
+    "fp": "fp_3yrat6bm45",
+    "following": [
+      "guest_c954047e-6b39-4ff1-9744-e67d1512c95d"
+    ]
   },
   "guest_44a1dfd6-d36a-4c71-960c-ac3218fe7bdc": {
     "name": "odd",

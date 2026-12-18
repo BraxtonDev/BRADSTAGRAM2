@@ -1241,7 +1241,8 @@
   "guest_cc0c0bc5-1186-405a-99a8-ad6f75fdac84": {
     "fp": "fp_qv6i257mus",
     "following": [
-      "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0"
+      "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0",
+      "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295"
     ],
     "name": "dino",
     "bio": "",

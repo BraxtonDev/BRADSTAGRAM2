@@ -25,7 +25,16 @@
     "createdAt": "2026-12-18T15:33:14.884Z",
     "expiresAt": "2027-01-02T15:33:14.884Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_e3c6e6d4-1784-4968-81ee-9e3545cf24b4",
+        "authorId": "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "shrimp_wizard11",
+        "text": "why",
+        "createdAt": "2026-12-18T15:34:17.540Z"
+      }
+    ]
   },
   {
     "id": "post_386bd28d-f700-420d-8543-6d296281fb3f",

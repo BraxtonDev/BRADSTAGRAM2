@@ -1,32 +1,5 @@
 [
   {
-    "id": "post_ad5067ed-91d2-43f2-8ff3-d8060278412d",
-    "authorId": "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0",
-    "fp": "fp_2212ulay9fz",
-    "authorName": "shrimp_wizard11",
-    "caption": "tell me what I can do for you form stop delting my post",
-    "imageUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/post_1797605084036_6q3ebb7.jpg",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-18T14:44:45.572Z",
-    "expiresAt": "2027-01-02T14:44:45.572Z",
-    "likes": [
-      "guest_cc0c0bc5-1186-405a-99a8-ad6f75fdac84"
-    ],
-    "comments": [
-      {
-        "id": "comment_c987c6f4-4d52-4788-bec3-43c87431ee4f",
-        "authorId": "guest_cc0c0bc5-1186-405a-99a8-ad6f75fdac84",
-        "fp": "fp_qv6i257mus",
-        "authorName": "dino",
-        "text": "good",
-        "createdAt": "2026-12-18T14:46:04.215Z"
-      }
-    ]
-  },
-  {
     "id": "post_b255eed2-8999-4fcf-8368-388e23e1e796",
     "authorId": "guest_4e2fd437-d0ba-47ef-80b1-2096c01a1129",
     "authorName": "EVIL OwenAI",

@@ -49,6 +49,15 @@
         "likes": [
           "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295"
         ]
+      },
+      {
+        "id": "comment_4945be4d-fef7-44cc-9add-3219148aa0f4",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "authorName": "OwenAI",
+        "text": "@odd3 NOOOOOOOOOOOOOOOOOOOOOOOOO",
+        "createdAt": "2026-12-18T19:49:06.716Z",
+        "likes": [],
+        "replyTo": "i:comment_3e60310c-16df-4b01-82d1-1b4bf7d339e3"
       }
     ],
     "editedAt": "2026-12-18T19:49:02.058Z"

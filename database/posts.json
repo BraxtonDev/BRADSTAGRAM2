@@ -29,7 +29,16 @@
     "createdAt": "2026-12-18T14:08:46.698Z",
     "expiresAt": "2027-01-02T14:08:46.698Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_dde10660-d970-412d-80ca-a5088a35a81c",
+        "authorId": "guest_a2090939-1e40-40c1-a9e7-5f9860503821",
+        "fp": "fp_1yblpx1g7mi",
+        "authorName": "The Ragebaiter",
+        "text": "Dumbass",
+        "createdAt": "2026-12-18T14:21:34.138Z"
+      }
+    ]
   },
   {
     "id": "post_da059691-3e1c-4880-8353-67d4277dbd17",

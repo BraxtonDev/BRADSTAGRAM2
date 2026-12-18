@@ -65,6 +65,14 @@
         "likes": [
           "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c"
         ]
+      },
+      {
+        "id": "comment_ce179d9a-4cc5-4fff-ad4a-802fd696acaa",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "authorName": "OwenAI",
+        "text": "GUYS EVERYONE FOLLOW ME INSTEAD",
+        "createdAt": "2026-12-18T19:23:06.934Z",
+        "likes": []
       }
     ]
   },

@@ -1516,8 +1516,10 @@
       "badge": "",
       "frame": "legend",
       "framePlace": "both",
-      "vip": false,
-      "mvp": false
-    }
+      "vip": true,
+      "mvp": true
+    },
+    "danVip": true,
+    "danMvp": true
   }
 }

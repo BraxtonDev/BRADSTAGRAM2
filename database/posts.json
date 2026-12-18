@@ -13,7 +13,16 @@
     "createdAt": "2026-12-18T18:38:29.491Z",
     "expiresAt": "2027-01-02T18:38:29.491Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_5a0e1ca6-4b85-494a-a3eb-448c7c7c513c",
+        "authorId": "guest_54849052-8c45-48ad-b8d9-5f539ce7bc57",
+        "fp": "fp_m6wf4ylgdu",
+        "authorName": "SlatOut",
+        "text": "no one gives a shit",
+        "createdAt": "2026-12-18T18:39:41.690Z"
+      }
+    ]
   },
   {
     "id": "post_dd91a324-a45c-4e65-8234-3bfb170ad2a9",

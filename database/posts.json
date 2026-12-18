@@ -419,7 +419,9 @@
         "authorName": "Crinkle_Waffle2",
         "text": "Can I come?",
         "createdAt": "2026-12-18T16:20:26.348Z",
-        "likes": [],
+        "likes": [
+          "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e"
+        ],
         "editedAt": "2026-12-18T16:20:38.485Z"
       }
     ]

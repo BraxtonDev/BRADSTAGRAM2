@@ -1341,7 +1341,8 @@
       "framePlace": "both",
       "vip": true,
       "mvp": true
-    }
+    },
+    "danMod": true
   },
   "guest_af058f64-906e-4695-916a-3269ef5d0a35": {
     "name": "PFRDragon >:D",

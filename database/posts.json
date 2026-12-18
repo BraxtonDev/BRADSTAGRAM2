@@ -13,7 +13,16 @@
     "createdAt": "2026-12-18T14:16:53.130Z",
     "expiresAt": "2027-01-02T14:16:53.130Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_8a53981f-7a7f-49e4-9c36-e12a67d08c31",
+        "authorId": "guest_cc0c0bc5-1186-405a-99a8-ad6f75fdac84",
+        "fp": "fp_qv6i257mus",
+        "authorName": "dino",
+        "text": "good this is hot",
+        "createdAt": "2026-12-18T14:27:23.225Z"
+      }
+    ]
   },
   {
     "id": "post_781d313a-851d-4dbe-b776-838600775dcb",

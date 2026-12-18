@@ -77,6 +77,14 @@
         "authorName": "shrimp_wizard11",
         "text": "can you stop",
         "createdAt": "2026-12-18T15:37:27.278Z"
+      },
+      {
+        "id": "comment_974c8182-a787-4fa4-9a72-95e05fd538bf",
+        "authorId": "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
+        "authorName": "OfficialEvilLucas",
+        "text": "How do you expect me to stop it",
+        "createdAt": "2026-12-18T15:38:12.525Z",
+        "likes": []
       }
     ]
   },

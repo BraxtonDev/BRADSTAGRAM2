@@ -1273,7 +1273,10 @@
     "name": "Oliver Durfees 15th alt",
     "bio": "",
     "bypass": true,
-    "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1797401592485_gvk669i.jpg"
+    "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1797401592485_gvk669i.jpg",
+    "following": [
+      "guest_c954047e-6b39-4ff1-9744-e67d1512c95d"
+    ]
   },
   "guest_567e04ae-f8d1-434c-8a3c-8bd8fde242fc": {
     "name": "ティルラバー:3",

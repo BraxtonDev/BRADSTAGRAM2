@@ -54,6 +54,14 @@
         "text": "someone is hacking me too",
         "createdAt": "2026-12-18T15:37:24.143Z",
         "likes": []
+      },
+      {
+        "id": "comment_6bb6ba1f-5925-40b5-ad02-2c6d3aa16c8d",
+        "authorId": "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "shrimp_wizard11",
+        "text": "ok",
+        "createdAt": "2026-12-18T15:40:39.320Z"
       }
     ]
   },

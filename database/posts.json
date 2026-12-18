@@ -1113,7 +1113,16 @@
     "createdAt": "2026-12-18T01:08:54.667Z",
     "expiresAt": "2027-01-02T01:08:54.667Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_14511b08-9160-4276-84e0-97ae9b4faf0f",
+        "authorId": "guest_7e2c4b00-ca79-4c48-9909-6306052297d0",
+        "authorName": "Alien cat",
+        "text": "uuuuuuuuuuuh your mom is weird",
+        "createdAt": "2026-12-18T19:00:54.945Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_a4542082-b423-4dd9-af62-6afed00f92b7",

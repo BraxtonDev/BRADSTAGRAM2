@@ -13,7 +13,16 @@
     "createdAt": "2026-12-18T19:10:21.824Z",
     "expiresAt": "2027-01-02T19:10:21.824Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_2aaf7965-8dc2-45fa-bfcf-83f71e5a6a6a",
+        "authorId": "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
+        "authorName": "OfficialEvilLucas",
+        "text": "I hate this",
+        "createdAt": "2026-12-18T19:14:44.422Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_65bc1b7d-b5b0-4097-8ab8-bcdc0b44282e",

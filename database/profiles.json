@@ -624,7 +624,8 @@
   "guest_155e4863-1117-4c09-a5a3-ce12f0daf21a": {
     "following": [
       "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
-      "guest_8bd00fb0-0226-4cdf-89c4-29b896a0e3ca"
+      "guest_8bd00fb0-0226-4cdf-89c4-29b896a0e3ca",
+      "guest_4e2fd437-d0ba-47ef-80b1-2096c01a1129"
     ],
     "name": "the EVIL green goon",
     "bio": "I'm just EVIL green",

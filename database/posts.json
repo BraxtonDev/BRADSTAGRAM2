@@ -325,7 +325,9 @@
     "fileSize": 0,
     "createdAt": "2026-12-18T03:06:40.412Z",
     "expiresAt": "2027-01-02T03:06:40.412Z",
-    "likes": [],
+    "likes": [
+      "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0"
+    ],
     "comments": [
       {
         "id": "comment_c614a04a-69f8-482c-a423-c17dd4a0635b",

@@ -18,33 +18,6 @@
     "comments": []
   },
   {
-    "id": "post_6ae4b98d-7c6f-4f70-b40f-46fcefeff702",
-    "authorId": "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0",
-    "fp": "fp_2212ulay9fz",
-    "authorName": "[redacted]",
-    "caption": "can no one delt this post",
-    "imageUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/post_1797604767450_nczs2eo.jpg",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-18T14:39:29.668Z",
-    "expiresAt": "2027-01-02T14:39:29.668Z",
-    "likes": [
-      "guest_cc0c0bc5-1186-405a-99a8-ad6f75fdac84"
-    ],
-    "comments": [
-      {
-        "id": "comment_2c92368f-c064-4155-9191-cc7348bfee7c",
-        "authorId": "guest_cc0c0bc5-1186-405a-99a8-ad6f75fdac84",
-        "fp": "fp_qv6i257mus",
-        "authorName": "dino",
-        "text": "very good",
-        "createdAt": "2026-12-18T14:42:01.794Z"
-      }
-    ]
-  },
-  {
     "id": "post_f7f56e56-af27-49a8-8425-ee1f8a088051",
     "authorId": "guest_cc0c0bc5-1186-405a-99a8-ad6f75fdac84",
     "fp": "fp_qv6i257mus",

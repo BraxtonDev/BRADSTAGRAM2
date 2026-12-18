@@ -30,7 +30,16 @@
     "createdAt": "2026-12-18T19:31:20.424Z",
     "expiresAt": "2027-01-02T19:31:20.424Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_94867506-cedd-4e56-8298-943fc8f198a1",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "authorName": "OwenAI",
+        "text": "Is there anyone who actually knows how to code besides me",
+        "createdAt": "2026-12-18T19:32:23.702Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_a6b3dee6-6192-407e-a9fa-0f945e3d7329",

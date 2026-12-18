@@ -203,6 +203,14 @@
         "text": "that's not u bro",
         "createdAt": "2026-12-18T17:08:05.940Z",
         "likes": []
+      },
+      {
+        "id": "comment_beef87f0-2de8-4045-92ee-50171a459c96",
+        "authorId": "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c",
+        "authorName": "OfficialEvilLucas",
+        "text": "hi 6 boy",
+        "createdAt": "2026-12-18T17:40:53.780Z",
+        "likes": []
       }
     ]
   },

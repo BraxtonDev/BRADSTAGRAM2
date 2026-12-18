@@ -1193,7 +1193,7 @@
     "avatarUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/avatar_1797027907397_wj1enad.jpg",
     "danStyle": {
       "color": "gold",
-      "glow": "steady",
+      "glow": "pulse",
       "text": "shimmer",
       "badge": "🎮",
       "frame": "legend",

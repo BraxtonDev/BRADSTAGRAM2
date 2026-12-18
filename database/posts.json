@@ -141,6 +141,15 @@
         "text": "GUYS EVERYONE FOLLOW ME INSTEAD",
         "createdAt": "2026-12-18T19:23:06.934Z",
         "likes": []
+      },
+      {
+        "id": "comment_c14b11e3-a3ab-4b5f-be58-55df61700e0c",
+        "authorId": "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295",
+        "authorName": "Crinkle_Waffle2",
+        "text": "@- I did",
+        "createdAt": "2026-12-18T19:26:16.525Z",
+        "likes": [],
+        "replyTo": "i:comment_3059dbbd-7c9f-4167-90a3-8099b19b740c"
       }
     ]
   },

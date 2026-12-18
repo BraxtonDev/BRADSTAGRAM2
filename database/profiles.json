@@ -1322,7 +1322,7 @@
     "danMvp": true,
     "danStyle": {
       "color": "gold",
-      "glow": "steady",
+      "glow": "pulse",
       "text": "rainbow",
       "badge": "bluestar",
       "frame": "galaxy",

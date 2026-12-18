@@ -76,24 +76,6 @@
     ]
   },
   {
-    "id": "post_da059691-3e1c-4880-8353-67d4277dbd17",
-    "authorId": "guest_155e4863-1117-4c09-a5a3-ce12f0daf21a",
-    "authorName": "the EVIL green goon",
-    "title": "DAY 1",
-    "caption": "gooning is my fun",
-    "imageUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/post_1797601894069_5e63mnx.jpg",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-18T13:51:35.751Z",
-    "expiresAt": "2027-01-02T13:51:35.751Z",
-    "likes": [
-      "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2"
-    ],
-    "comments": []
-  },
-  {
     "id": "post_3eed89d3-487c-470c-9781-1a2611221c4b",
     "authorId": "guest_4bfb787d-4f2e-4e0b-9354-d27e5fcf8ab4",
     "authorName": "odd 3",

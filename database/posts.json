@@ -155,7 +155,16 @@
     "createdAt": "2026-12-18T15:36:48.160Z",
     "expiresAt": "2027-01-02T15:36:48.160Z",
     "likes": [],
-    "comments": [],
+    "comments": [
+      {
+        "id": "comment_c506ca10-0488-4fed-8700-9c2c75ce168c",
+        "authorId": "guest_7e2c4b00-ca79-4c48-9909-6306052297d0",
+        "authorName": "Alien cat",
+        "text": "ayo why are the chairs shaped lile that",
+        "createdAt": "2026-12-18T17:05:42.382Z",
+        "likes": []
+      }
+    ],
     "editedAt": "2026-12-18T15:38:15.922Z"
   },
   {

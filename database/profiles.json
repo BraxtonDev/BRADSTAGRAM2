@@ -1361,6 +1361,9 @@
   },
   "guest_b391500c-40f3-4bcb-bb7d-61629491c9ea": {
     "name": "alt 18",
-    "bio": ""
+    "bio": "",
+    "following": [
+      "guest_dd22649c-ea14-4c05-a466-4c947155252c"
+    ]
   }
 }

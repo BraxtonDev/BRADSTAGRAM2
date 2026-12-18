@@ -83,6 +83,15 @@
         "text": "selah spotted?",
         "createdAt": "2026-12-18T20:06:27.281Z",
         "likes": []
+      },
+      {
+        "id": "comment_8d12d2ac-2b58-4e0f-9f52-86d597b9401f",
+        "authorId": "guest_0d4b5f3a-bfdf-4e3b-a99a-229e480c6f95",
+        "authorName": "✧ DanTheEel ✧",
+        "text": "@kiidkatzereal ?",
+        "createdAt": "2026-12-18T20:45:04.096Z",
+        "likes": [],
+        "replyTo": "i:comment_bcc7ee87-ab10-4f22-8cea-a79a807a668c"
       }
     ],
     "editedAt": "2026-12-18T19:57:50.684Z"

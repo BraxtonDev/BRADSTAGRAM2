@@ -1318,7 +1318,7 @@
       "glow": "pulse",
       "text": "rainbow",
       "badge": "bluestar",
-      "frame": "legend",
+      "frame": "none",
       "framePlace": "both",
       "vip": true,
       "mvp": true

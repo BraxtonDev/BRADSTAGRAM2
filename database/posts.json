@@ -13,7 +13,16 @@
     "createdAt": "2026-12-18T01:04:07.645Z",
     "expiresAt": "2027-01-02T01:04:07.645Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_5ee61c74-8a97-48b7-975f-43924ad3f150",
+        "authorId": "guest_04ff0c85-2b34-4d62-95ad-1ec912580579",
+        "authorName": "✧ DanTheEel - - ALT ✧",
+        "text": "idk i wante dto put a star ig",
+        "createdAt": "2026-12-18T01:04:28.792Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_3870fdf6-7b2a-4295-9ce9-a0f7f482c7c7",

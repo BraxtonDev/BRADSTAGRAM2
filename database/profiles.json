@@ -1514,7 +1514,10 @@
       "vip": true,
       "mvp": false
     },
-    "danVip": true
+    "danVip": true,
+    "following": [
+      "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0"
+    ]
   },
   "guest_8582f8a6-2860-45d0-baa8-33bf6f9c648e": {
     "name": "UNSEENLINO",

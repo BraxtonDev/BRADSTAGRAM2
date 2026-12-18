@@ -13,7 +13,16 @@
     "createdAt": "2026-12-18T20:05:16.676Z",
     "expiresAt": "2027-01-02T20:05:16.676Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_1052accc-a874-4b55-833b-24bdae42ba6c",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "authorName": "OwenAI",
+        "text": "crap store repost",
+        "createdAt": "2026-12-18T20:19:36.306Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_e9c579c4-818b-4a1e-86c8-42527947ee8e",

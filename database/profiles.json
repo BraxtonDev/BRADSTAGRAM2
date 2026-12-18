@@ -1496,7 +1496,7 @@
       "color": "gold",
       "glow": "steady",
       "text": "solid",
-      "badge": "👑",
+      "badge": "",
       "frame": "gold",
       "framePlace": "both",
       "vip": true,

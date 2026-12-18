@@ -794,7 +794,10 @@
         "fp": "fp_qv6i257mus",
         "authorName": "DanTheEel",
         "text": "not",
-        "createdAt": "2026-12-17T21:04:53.731Z"
+        "createdAt": "2026-12-17T21:04:53.731Z",
+        "likes": [
+          "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e"
+        ]
       }
     ]
   },

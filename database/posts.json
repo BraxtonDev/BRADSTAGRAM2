@@ -48,22 +48,6 @@
     "comments": []
   },
   {
-    "id": "post_80517e0f-5071-4af4-8a21-5732bdc8c57e",
-    "authorId": "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0",
-    "fp": "fp_2212ulay9fz",
-    "authorName": "shrimp_wizard11",
-    "caption": "i cot pikk up ely from school",
-    "imageUrl": "",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-18T17:34:41.177Z",
-    "expiresAt": "2027-01-02T17:34:41.177Z",
-    "likes": [],
-    "comments": []
-  },
-  {
     "id": "post_5379918b-e556-440f-be46-c8765d5f330f",
     "authorId": "guest_54849052-8c45-48ad-b8d9-5f539ce7bc57",
     "fp": "fp_13wb4ln81oh",
@@ -174,40 +158,6 @@
     ]
   },
   {
-    "id": "post_73c5b075-c73e-44c7-87a1-b9aa5dbba48b",
-    "authorId": "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0",
-    "fp": "fp_2212ulay9fz",
-    "authorName": "shrimp_wizard11",
-    "caption": "did the hacker stop hacking me",
-    "imageUrl": "",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-18T17:12:40.684Z",
-    "expiresAt": "2027-01-02T17:12:40.684Z",
-    "likes": [],
-    "comments": []
-  },
-  {
-    "id": "post_ab8587d5-f675-4086-afb6-10e32ae4f6c5",
-    "authorId": "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0",
-    "fp": "fp_2212ulay9fz",
-    "authorName": "shrimp_wizard11",
-    "caption": "this is couch k last year  at this school",
-    "imageUrl": "",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-18T17:05:02.226Z",
-    "expiresAt": "2027-01-02T17:05:02.226Z",
-    "likes": [
-      "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e"
-    ],
-    "comments": []
-  },
-  {
     "id": "post_c1eb419b-6d90-402d-a3dd-4f2417b50db4",
     "authorId": "guest_8582f8a6-2860-45d0-baa8-33bf6f9c648e",
     "authorName": "UNSEENLINO",
@@ -280,56 +230,6 @@
         "likes": []
       }
     ]
-  },
-  {
-    "id": "post_7ad07d44-e694-4fce-abfa-bcd2374cd88a",
-    "authorId": "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0",
-    "fp": "fp_2212ulay9fz",
-    "authorName": "shrimp_wizard11",
-    "caption": "why does the hacker need my identity. tell I will give it to you  \n\n\ndo you what my name",
-    "imageUrl": "",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-18T16:52:59.374Z",
-    "expiresAt": "2027-01-02T16:52:59.374Z",
-    "likes": [],
-    "comments": [
-      {
-        "id": "comment_2eada7cc-704b-44a7-8b8f-db9e6b78fa21",
-        "authorId": "guest_7e2c4b00-ca79-4c48-9909-6306052297d0",
-        "authorName": "Alien cat",
-        "text": "hi I'm alien cat no I do not",
-        "createdAt": "2026-12-18T17:04:07.074Z",
-        "likes": []
-      },
-      {
-        "id": "comment_a6f071c9-a137-4a50-83a2-c9ee24231ad9",
-        "authorId": "guest_7e2c4b00-ca79-4c48-9909-6306052297d0",
-        "authorName": "Alien cat",
-        "text": "but.....",
-        "createdAt": "2026-12-18T17:04:30.600Z",
-        "likes": []
-      },
-      {
-        "id": "comment_0d8ed2e1-a1b9-4973-87d3-5e4b39ad5ff5",
-        "authorId": "guest_7e2c4b00-ca79-4c48-9909-6306052297d0",
-        "authorName": "Alien cat",
-        "text": "you are he shrimp wizard",
-        "createdAt": "2026-12-18T17:04:48.347Z",
-        "likes": []
-      },
-      {
-        "id": "comment_16d1a162-755a-45b7-8c85-3571a79a337b",
-        "authorId": "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0",
-        "fp": "fp_2212ulay9fz",
-        "authorName": "shrimp_wizard11",
-        "text": "you like hazbin hotel",
-        "createdAt": "2026-12-18T17:06:20.324Z"
-      }
-    ],
-    "editedAt": "2026-12-18T17:01:03.890Z"
   },
   {
     "id": "post_20dcf564-501f-44cc-a8c0-9e66e857c328",

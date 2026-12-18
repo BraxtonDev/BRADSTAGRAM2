@@ -101,7 +101,9 @@
         "authorName": "OfficialEvilLucas",
         "text": "notice the like count",
         "createdAt": "2026-12-18T19:02:37.175Z",
-        "likes": []
+        "likes": [
+          "guest_88b5ce42-c69e-41e8-88d4-70da4bf2600c"
+        ]
       }
     ]
   },

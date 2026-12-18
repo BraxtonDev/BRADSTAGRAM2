@@ -465,6 +465,14 @@
         "text": "uuuuuh wtf",
         "createdAt": "2026-12-18T18:17:56.049Z",
         "likes": []
+      },
+      {
+        "id": "comment_b3478392-e38a-471f-9d33-474dff4a2772",
+        "authorId": "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295",
+        "authorName": "Crinkle_Waffle2",
+        "text": "fr",
+        "createdAt": "2026-12-18T20:00:38.751Z",
+        "likes": []
       }
     ]
   },

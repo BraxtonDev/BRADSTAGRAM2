@@ -266,6 +266,15 @@
         "createdAt": "2026-12-18T20:45:04.096Z",
         "likes": [],
         "replyTo": "i:comment_bcc7ee87-ab10-4f22-8cea-a79a807a668c"
+      },
+      {
+        "id": "comment_04597f3d-3584-487c-a4c3-471ad34a8061",
+        "authorId": "guest_c597ab9d-368f-4c8f-92ef-56ad175d9f27",
+        "authorName": "odd 4",
+        "text": "@✧DanTheEel✧ lol",
+        "createdAt": "2026-12-19T07:26:37.494Z",
+        "likes": [],
+        "replyTo": "i:comment_8d12d2ac-2b58-4e0f-9f52-86d597b9401f"
       }
     ],
     "editedAt": "2026-12-18T19:57:50.684Z"

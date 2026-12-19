@@ -163,6 +163,26 @@ html{background:var(--bg)}body{background:transparent}#cosCanvas{position:fixed;
 .lgP{position:absolute;width:10px;height:10px;border-radius:50%;background:#ffd700;box-shadow:0 0 10px #ffd700;top:50%;left:50%;opacity:0}
 .lgP.go{animation:lgP 1.6s ease-out forwards}
 @keyframes lgP{0%{opacity:1;transform:translate(0,0) scale(1)}100%{opacity:0;transform:translate(var(--dx),var(--dy)) scale(.3)}}
+.auracard{text-align:center}
+.auraStage{min-height:130px;display:flex;flex-direction:column;align-items:center;justify-content:center;border-radius:16px;background:radial-gradient(circle at 50% 50%,var(--panel2),var(--panel));border:1px solid var(--line);margin-bottom:10px;padding:16px;overflow:hidden}
+.auraName{font-size:34px;font-weight:900;letter-spacing:2px;line-height:1.1}
+.auraName.pop{animation:auraPop .5s cubic-bezier(.2,1.6,.4,1)}
+@keyframes auraPop{0%{transform:scale(.4);opacity:0}100%{transform:scale(1);opacity:1}}
+.auraOdds{font-weight:800;opacity:.9;margin-top:6px}
+.auraRainbow{background:linear-gradient(90deg,#ff4d4d,#ffc93c,#4dff88,#4dc3ff,#c84dff,#ff4d4d);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent !important;-webkit-text-fill-color:transparent;animation:cosSlide 2s linear infinite}
+.aurabtns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:10px}
+.auraInfo{font-size:14px;line-height:1.5}
+.auragrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px}
+.auracell{border:1px solid var(--line);border-radius:14px;padding:10px;text-align:center;background:var(--panel2)}
+.auracell b{display:block;font-size:15px;margin-bottom:2px}
+.auracell.lock{opacity:.5}
+.auracell .btn{margin-top:6px}
+.aurafeed div{padding:6px 0;border-bottom:1px solid var(--line);font-size:14px}
+#auraRare{position:fixed;inset:0;z-index:2147483000;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#000d;animation:auraFade 2.8s ease forwards;pointer-events:none;text-align:center}
+#auraRare .auraName{font-size:54px}
+@keyframes auraFade{0%{opacity:0}8%{opacity:1}82%{opacity:1}100%{opacity:0}}
+.lgWarn{position:absolute;top:18%;left:0;right:0;text-align:center;color:#fff;font-weight:900;font-size:22px;letter-spacing:3px;z-index:3;animation:lgBlink .4s steps(2) infinite}
+@keyframes lgBlink{50%{opacity:.2}}
 </style>
 </head>
 <body>
@@ -1064,10 +1084,12 @@ function applyCosmetics() {
       css += `${cosSelsFor(id, false).name.map(x => x + "::after").join(", ")}{content:" ${word}";color:${col};-webkit-text-fill-color:${col};font-weight:900;font-size:.8em;letter-spacing:.5px;text-shadow:0 0 6px ${col}99}`;
     }
     if (prof.danMod === true) css += modTagCss(cosSelsFor(id, false).name);  // red MOD tag for moderators
+    if (typeof prof.danAura === "string" && AURA_BY && AURA_BY[prof.danAura]) css += auraCss(AURA_BY[prof.danAura], cosSelsFor(id, false).avatar);
   }
   // my own style goes last so it always wins on my screen
   css += cosUserCss({...me, vip: _h5() && showVipTag(), mvp: hasMvp() && showMvpTag()}, cosSelsFor(guestId, true), "Me");
   if (isMod()) css += modTagCss(cosSelsFor(guestId, true).name);  // show my own MOD tag right away
+  try { const myAura = auraEquipped(); if (myAura) css += auraCss(myAura, cosSelsFor(guestId, true).avatar); } catch (e) {}
   const c = (COS_COLORS[me.color] || COS_COLORS.pink)[1];
   if (me.logo) css += `.brand{--cg:${c};animation:${me.color === "rainbow" ? "cosRainbowGlow 4s linear infinite" : "cosPulse 2s ease-in-out infinite"}}`;
   if (tag.textContent !== css) tag.textContent = css;
@@ -1107,8 +1129,9 @@ async function cosSync() {
   const wantVip = _h5() && showVipTag(), haveVip = mine.danVip === true;
   const wantMvp = hasMvp() && showMvpTag(), haveMvp = mine.danMvp === true;
   const wantMod = isMod(), haveMod = mine.danMod === true;
+  const wantAura = (auraEquipped() || {}).id || "", haveAura = typeof mine.danAura === "string" ? mine.danAura : "";
   const styleSame = JSON.stringify(want) === JSON.stringify(have ? cosCleanShared(have) : null);
-  if (styleSame && wantVip === haveVip && wantMvp === haveMvp && wantMod === haveMod) return;
+  if (styleSame && wantVip === haveVip && wantMvp === haveMvp && wantMod === haveMod && wantAura === haveAura) return;
   try { requireConfig(); } catch { return; }
   if (state.busy) { cosQueueSync(); return; }
   try {
@@ -1119,6 +1142,7 @@ async function cosSync() {
       if (wantVip) entry.danVip = true; else delete entry.danVip;
       if (wantMvp) entry.danMvp = true; else delete entry.danMvp;
       if (wantMod) entry.danMod = true; else delete entry.danMod;
+      if (wantAura) entry.danAura = wantAura; else delete entry.danAura;
       next[guestId] = entry;
       return next;
     }, "Danstagram: update style");
@@ -1409,7 +1433,7 @@ function _r1() {
     }
     (Array.isArray(p.comments) ? p.comments : []).forEach(c => { if (c && c.authorId === guestId) give("c:" + p.id + ":" + (c.id || c.createdAt), 1); });
   }
-  for (const [k, t] of Object.entries(w.credited)) if (now - Number(t) > 60 * 86400000) delete w.credited[k];
+  for (const [k, t] of Object.entries(w.credited)) if (!k.startsWith("a:") && now - Number(t) > 60 * 86400000) delete w.credited[k];
   if (gained) { w.earned += gained; _s6(w); showToast(`+${gained} 🔷 Eel Coins!`); }
   else _s6(w);
 }
@@ -1491,6 +1515,263 @@ function playLegendCutscene() {
   const close = () => { clearTimeout(roller.t); if (scene.parentNode) scene.remove(); };
   scene.addEventListener("click", close);
   setTimeout(() => { if (document.body.contains(scene)) close(); }, 8000);
+}
+var AURAS = [
+  {id:"puddle", name:"Puddle", n:2, c:"#9ca3af", c2:"#e5e7eb"},
+  {id:"seaweed", name:"Seaweed", n:4, c:"#22c55e", c2:"#86efac"},
+  {id:"bubble", name:"Bubble", n:6, c:"#7dd3fc", c2:"#e0f2fe"},
+  {id:"sandy", name:"Sandy", n:9, c:"#fbbf24", c2:"#fde68a"},
+  {id:"coral", name:"Coral", n:16, c:"#fb7185", c2:"#fecdd3"},
+  {id:"tidal", name:"Tidal", n:32, c:"#0ea5e9", c2:"#7dd3fc"},
+  {id:"pearl", name:"Pearl", n:64, c:"#f5f5f4", c2:"#f9a8d4"},
+  {id:"jelly", name:"Jellyfish", n:128, c:"#e879f9", c2:"#a78bfa"},
+  {id:"eel", name:"Electric Eel", n:256, c:"#facc15", c2:"#38bdf8"},
+  {id:"shark", name:"Shark", n:512, c:"#94a3b8", c2:"#38bdf8"},
+  {id:"abyss", name:"Abyss", n:1000, c:"#8b5cf6", c2:"#c4b5fd"},
+  {id:"gold", name:"Sunken Gold", n:2500, c:"#f59e0b", c2:"#fef3c7"},
+  {id:"kraken", name:"Kraken", n:5000, c:"#c026d3", c2:"#22d3ee"},
+  {id:"aurora", name:"Aurora Tide", n:10000, c:"#34d399", c2:"#818cf8", rainbow:true},
+  {id:"leviathan", name:"Leviathan", n:25000, c:"#06b6d4", c2:"#f0abfc"},
+  {id:"eelgod", name:"Eel God", n:100000, c:"#fde047", c2:"#ec4899", rainbow:true},
+];
+var AURA_BY = {};
+AURAS.forEach(a => { AURA_BY[a.id] = a; });
+const AURA_KEY = "danstagram_auras";
+const AURA_COOLDOWN = 3200;
+const AURA_FEED = "database/aurafeed.json";
+var auraBusy = false, auraAuto = false, auraLast = null;
+function auraToday() { return new Date().toISOString().slice(0, 10); }
+function auraSig(st) { return _q7([_z9, "aura", guestId, st.rolls, st.lastAt, st.lastDaily, st.equipped, Object.keys(st.counts).sort().map(k => k + ":" + st.counts[k]).join(",")].join("|")); }
+function auraFresh() { return {rolls:0, lastAt:0, lastDaily:"", equipped:"", counts:{}}; }
+function auraLoad() {
+  let st; try { st = JSON.parse(localStorage.getItem(AURA_KEY) || "null"); } catch (e) { st = null; }
+  if (!st || typeof st !== "object") return auraFresh();
+  st = {...auraFresh(), ...st};
+  if (!st.counts || typeof st.counts !== "object" || Array.isArray(st.counts)) st.counts = {};
+  if (st.sig !== auraSig(st)) {
+    if (!auraLoad.warned) { auraLoad.warned = true; setTimeout(() => showToast("\u{1F6A8} Aura data was edited by hand, so it was reset."), 0); }
+    return auraFresh();
+  }
+  return st;
+}
+function auraSave(st) { st.sig = auraSig(st); localStorage.setItem(AURA_KEY, JSON.stringify(st)); }
+function auraEquipped() { try { const st = auraLoad(); return st.equipped && st.counts[st.equipped] && AURA_BY[st.equipped] ? AURA_BY[st.equipped] : null; } catch (e) { return null; } }
+function auraPick(luck) {
+  const list = AURAS.slice(1).sort((x, y) => y.n - x.n);
+  for (const a of list) if (Math.random() < luck / a.n) return a;
+  return AURAS[0];
+}
+function auraOdds(a) { return "1 in " + a.n.toLocaleString(); }
+function auraDailyCoins(a) { return Math.min(500, 10 + Math.round(Math.sqrt(a.n) * 2)); }
+function auraFindCoins(a) { return Math.min(1000, 5 + Math.round(a.n / 4)); }
+function auraCss(a, sels) {
+  return cosSel(sels) + "{filter:drop-shadow(0 0 4px " + a.c + ") drop-shadow(0 0 10px " + a.c2 + ")" + (a.n >= 1000 ? " drop-shadow(0 0 18px " + a.c + ")" : "") + "}";
+}
+function auraLabel(a, pop) {
+  if (!a) return '<div class="auraName" style="color:var(--muted)">Press Roll!</div><div class="auraOdds muted">What aura will you get?</div>';
+  const cls = "auraName" + (pop ? " pop" : "") + (a.rainbow ? " auraRainbow" : "");
+  return '<div class="' + cls + '" style="color:' + a.c + ';text-shadow:0 0 14px ' + a.c + '88">' + safeText(a.name) + '</div><div class="auraOdds" style="color:' + a.c2 + '">' + auraOdds(a) + '</div>';
+}
+function auraFlicker(final, done) {
+  const stage = $("auraStage");
+  if (!stage) { done(); return; }
+  const weights = AURAS.map(a => 1 / Math.sqrt(a.n));
+  const total = weights.reduce((x, y) => x + y, 0);
+  const pick = () => { let r = Math.random() * total; for (let k = 0; k < AURAS.length; k++) { r -= weights[k]; if (r <= 0) return AURAS[k]; } return AURAS[0]; };
+  let i = 0, delay = 30;
+  const tick = () => {
+    const st = $("auraStage");
+    if (!st) { done(); return; }
+    if (i < 20) { st.innerHTML = auraLabel(pick(), false); i++; delay = Math.round(delay * 1.1); auraFlicker.t = setTimeout(tick, delay); }
+    else { st.innerHTML = auraLabel(final, true); done(); }
+  };
+  tick();
+}
+function auraBeep(freq, len) {
+  try {
+    const AC = window.AudioContext || window.webkitAudioContext; if (!AC) return;
+    const ac = auraBeep.ac || (auraBeep.ac = new AC()); const t = ac.currentTime;
+    const o = ac.createOscillator(), g = ac.createGain();
+    o.type = "triangle"; o.frequency.value = freq;
+    g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(0.1, t + 0.02); g.gain.exponentialRampToValueAtTime(0.0001, t + len);
+    o.connect(g).connect(ac.destination); o.start(t); o.stop(t + len + 0.05);
+  } catch (e) {}
+}
+function playAuraRare(a, done) {
+  const o = document.createElement("div"); o.id = "auraRare";
+  o.innerHTML = auraLabel(a, true);
+  o.style.background = "radial-gradient(circle at 50% 50%, " + a.c + "55, #000e 70%)";
+  document.body.appendChild(o);
+  auraBeep(660, 0.25); setTimeout(() => auraBeep(990, 0.5), 140);
+  setTimeout(() => { o.remove(); done(); }, 2800);
+}
+function playAuraCutscene(a, done) {
+  const huge = a.n >= 25000;
+  const scene = document.createElement("div"); scene.id = "legendScene";
+  const roll = document.createElement("div"); roll.className = "lgRoll";
+  const rays = document.createElement("div"); rays.className = "lgRays";
+  rays.style.background = a.rainbow ? "repeating-conic-gradient(from 0deg,#ff4d4d44 0deg 6deg,#4dc3ff44 6deg 12deg,transparent 12deg 18deg)" : "repeating-conic-gradient(from 0deg," + a.c + "44 0deg 6deg,transparent 6deg 12deg)";
+  const flash = document.createElement("div"); flash.className = "lgFlash";
+  const orb = document.createElement("div"); orb.className = "lgRing";
+  orb.style.clipPath = "none"; orb.style.borderRadius = "50%";
+  orb.style.background = "radial-gradient(circle, #ffffff 0%, " + a.c + " 40%, " + a.c2 + " 68%, transparent 70%)";
+  orb.style.filter = "drop-shadow(0 0 24px " + a.c + ") drop-shadow(0 0 50px " + a.c2 + ")";
+  const title = document.createElement("div"); title.className = "lgTitle"; title.textContent = a.name.toUpperCase();
+  title.style.background = a.rainbow ? "linear-gradient(90deg,#ff4d4d,#ffc93c,#4dff88,#4dc3ff,#c84dff,#ff4d4d)" : "linear-gradient(100deg," + a.c + " 35%,#ffffff 50%," + a.c + " 65%)";
+  title.style.backgroundSize = "220% 100%"; title.style.webkitBackgroundClip = "text"; title.style.backgroundClip = "text";
+  const sub = document.createElement("div"); sub.className = "lgSub"; sub.textContent = "★ " + auraOdds(a) + " ★"; sub.style.color = a.c2;
+  const hint = document.createElement("div"); hint.className = "lgHint"; hint.textContent = "tap anywhere to continue";
+  scene.append(roll, rays, flash, orb, title, sub, hint);
+  let warn = null;
+  if (huge) { warn = document.createElement("div"); warn.className = "lgWarn"; warn.textContent = "⚠ SOMETHING IMPOSSIBLE IS COMING ⚠"; warn.style.color = a.c; scene.append(warn); }
+  document.body.appendChild(scene);
+  const cols = [a.c, a.c2, "#ffffff", "#000000", a.c, "#4da3ff", "#ff6fb5", a.c2];
+  let i = 0, delay = huge ? 160 : 120;
+  const roller = () => {
+    roll.style.background = "radial-gradient(circle at 50% 50%, " + cols[i % cols.length] + ", #000 70%)";
+    i++; delay = Math.max(26, delay - 5);
+    if (i < (huge ? 44 : 28)) roller.t = setTimeout(roller, delay);
+  };
+  scene.classList.add("shake"); roller();
+  const pre = huge ? 3600 : 2500;
+  setTimeout(() => { try { legendFanfare(); } catch (e) {} }, pre - 2500);
+  setTimeout(() => {
+    if (warn) warn.remove();
+    scene.classList.remove("shake");
+    [flash, rays, orb, title, sub, hint].forEach(x => x.classList.add("go"));
+    for (let k = 0; k < (huge ? 60 : 30); k++) {
+      const p = document.createElement("div"); p.className = "lgP";
+      const ang = Math.random() * 6.283, dist = 120 + Math.random() * (huge ? 420 : 280);
+      p.style.setProperty("--dx", (Math.cos(ang) * dist) + "px"); p.style.setProperty("--dy", (Math.sin(ang) * dist) + "px");
+      const col = k % 2 ? a.c : a.c2; p.style.background = col; p.style.boxShadow = "0 0 10px " + col;
+      p.style.animationDelay = (Math.random() * 0.4) + "s";
+      scene.appendChild(p); requestAnimationFrame(() => p.classList.add("go"));
+    }
+  }, pre);
+  let closed = false;
+  const close = () => { if (closed) return; closed = true; clearTimeout(roller.t); scene.remove(); done(); };
+  scene.addEventListener("click", close);
+  setTimeout(close, pre + (huge ? 7000 : 5500));
+}
+async function auraAnnounce(a) {
+  try { requireConfig(); } catch (e) { return; }
+  try {
+    await mutateJsonFile(AURA_FEED, {rolls:[]}, d => {
+      const r = Array.isArray(d.rolls) ? d.rolls : [];
+      return {...d, rolls:[{id:newId("roll"), who:guestId, aura:a.id, at:new Date().toISOString()}, ...r].slice(0, 30)};
+    }, "Danstagram: update");
+  } catch (e) {}
+}
+var auraFeedCache = [];
+function auraFeedHtml() {
+  if (!auraFeedCache.length) return '<div class="muted">No rare rolls yet. Be the first!</div>';
+  return auraFeedCache.slice(0, 10).map(r => { const a = AURA_BY[r.aura]; return '<div><b>' + safeText(nameFor(r.who)) + '</b> rolled <b style="color:' + a.c + '">' + safeText(a.name) + '</b> <span class="muted">(' + auraOdds(a) + ')</span></div>'; }).join("");
+}
+async function auraFeedCheck() {
+  try { requireConfig(); } catch (e) { return; }
+  try {
+    const f = await getFile(AURA_FEED);
+    if (!f.content) return;
+    const d = JSON.parse(f.content);
+    const rolls = Array.isArray(d.rolls) ? d.rolls : [];
+    auraFeedCache = rolls.filter(r => r && typeof r.id === "string" && AURA_BY[r.aura] && AURA_BY[r.aura].n >= 1000 && safeKey(r.who) && !isNaN(Date.parse(r.at))).slice(0, 30);
+    let seen = {};
+    try { seen = JSON.parse(localStorage.getItem("danstagram_aura_seen") || "{}") || {}; } catch (e) { seen = {}; }
+    const now = Date.now(); let shown = 0; const keep = {};
+    for (const r of auraFeedCache) {
+      keep[r.id] = 1;
+      if (seen[r.id] || r.who === guestId || now - Date.parse(r.at) > 15 * 60000) continue;
+      if (shown++ < 2) { const a = AURA_BY[r.aura]; showToast("\u{1F30D} " + nameFor(r.who) + " just rolled " + a.name.toUpperCase() + " · " + auraOdds(a) + "!", 7000); }
+    }
+    localStorage.setItem("danstagram_aura_seen", JSON.stringify(keep));
+    if ($("auraFeedList")) $("auraFeedList").innerHTML = auraFeedHtml();
+  } catch (e) {}
+}
+function auraFeedSoon() { const now = Date.now(); if (now - (auraFeedSoon.last || 0) < 60000) return; auraFeedSoon.last = now; auraFeedCheck(); }
+function auraRoll() {
+  if (auraBusy) return;
+  const st = auraLoad();
+  const now = Date.now();
+  if (now - (Number(st.lastAt) || 0) < AURA_COOLDOWN) return;
+  auraBusy = true;
+  const today = auraToday();
+  const daily = st.lastDaily !== today;
+  const tenth = (st.rolls + 1) % 10 === 0;
+  const luck = (daily ? 5 : 1) * (tenth ? 2 : 1);
+  const a = auraPick(luck);
+  const first = !st.counts[a.id];
+  st.rolls += 1; st.lastAt = now;
+  if (daily) st.lastDaily = today;
+  st.counts[a.id] = (st.counts[a.id] || 0) + 1;
+  const cur = st.equipped && AURA_BY[st.equipped];
+  const equipNew = !cur || a.n > cur.n;
+  if (equipNew) st.equipped = a.id;
+  auraSave(st);
+  let gain = 0;
+  const notes = [];
+  if (DAN_SHOP_ON) {
+    const w = _l0();
+    if (daily && !w.credited["d:" + today]) { const c = auraDailyCoins(a); w.credited["d:" + today] = now; gain += c; notes.push("daily roll +" + c); }
+    if (first && !w.credited["a:" + a.id]) { const c = auraFindCoins(a); w.credited["a:" + a.id] = now; gain += c; notes.push("new aura +" + c); }
+    if (gain) { w.earned += gain; _s6(w); }
+  }
+  auraLast = a;
+  if (a.n >= 1000) auraAnnounce(a);
+  const finish = () => {
+    if (gain) { updateBlueChip(); showToast("\u{1F537} +" + gain + " Eel Coins (" + notes.join(", ") + ")", 5000); }
+    if (first) setTimeout(() => showToast("\u{1F4D6} New aura discovered: " + a.name + "!" + (equipNew ? " It's equipped now." : ""), 4500), gain ? 900 : 0);
+    if (equipNew) { applyCosmetics(); cosQueueSync(); }
+    auraBusy = false;
+    if (state.view === "rewards" && state.rewardsTab === "aura") renderFeed();
+    if (auraAuto) { if ($("auraStage")) setTimeout(auraRoll, 900); else auraAuto = false; }
+  };
+  if (tenth || daily) auraBeep(daily ? 880 : 740, 0.15);
+  auraFlicker(a, () => {
+    if (a.n >= 1000) playAuraCutscene(a, finish);
+    else if (a.n >= 100) playAuraRare(a, finish);
+    else { auraBeep(520 + Math.min(400, a.n * 6), 0.18); setTimeout(finish, 700); }
+  });
+}
+function renderAuraRoll() {
+  const st = auraLoad();
+  const eq = auraEquipped();
+  const daily = st.lastDaily !== auraToday();
+  const left = 10 - (st.rolls % 10);
+  const found = AURAS.filter(a => st.counts[a.id]).length;
+  const info = [
+    "Rolls: <b>" + st.rolls.toLocaleString() + "</b>",
+    daily ? "✨ <b>Today's first roll has ×5 luck" + (DAN_SHOP_ON ? " + bonus Eel Coins" : "") + "!</b>" : "Daily ×5 roll used. Come back tomorrow!",
+    left === 1 ? "\u{1F340} <b>This roll is ×2 lucky!</b>" : "\u{1F340} ×2 luck in " + left + " rolls"
+  ].join(" &nbsp;·&nbsp; ");
+  let html = '<div class="card socialcard auracard"><h3 style="margin:0 0 10px">\u{1F3B2} Aura Roll</h3><div class="auraStage" id="auraStage">' + auraLabel(auraLast, false) + '</div>'
+    + '<div class="auraInfo">' + info + '</div>'
+    + '<div class="aurabtns"><button class="btn" type="button" id="auraRollBtn"' + (auraBusy ? " disabled" : "") + '>\u{1F3B2} Roll</button>'
+    + '<button class="btn ' + (auraAuto ? "" : "secondary") + '" type="button" id="auraAutoBtn">Auto Roll: ' + (auraAuto ? "ON" : "Off") + '</button></div>'
+    + (DAN_SHOP_ON ? '<div class="muted small" style="margin-top:8px">Find a new aura for the first time to earn Eel Coins. Rarer = more coins!</div>' : '')
+    + '</div>';
+  html += '<div class="card socialcard" style="margin-top:14px"><h3 style="margin:0 0 8px">Equipped aura</h3>'
+    + (eq ? '<div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap"><span style="font-weight:900;font-size:20px;color:' + eq.c + ';text-shadow:0 0 10px ' + eq.c + '"' + (eq.rainbow ? ' class="auraRainbow"' : '') + '>' + safeText(eq.name) + '</span><span class="muted">' + auraOdds(eq) + ' · glows around your profile pic for everyone</span><button class="btn secondary mini" type="button" id="auraUnequip">Take off</button></div>'
+          : '<div class="muted">No aura equipped. Roll to get one!</div>')
+    + '</div>';
+  html += '<div class="card socialcard" style="margin-top:14px"><h3 style="margin:0 0 8px">Your auras (' + found + ' of ' + AURAS.length + ' found)</h3><div class="auragrid">'
+    + AURAS.map(a => {
+      const cnt = st.counts[a.id] || 0;
+      if (!cnt) return '<div class="auracell lock"><b>???</b><div class="muted small">' + auraOdds(a) + '</div></div>';
+      const on = eq && eq.id === a.id;
+      return '<div class="auracell" style="border-color:' + a.c + ';box-shadow:0 0 10px ' + a.c + '44"><b style="color:' + a.c + '"' + (a.rainbow ? ' class="auraRainbow"' : '') + '>' + safeText(a.name) + '</b><div class="muted small">' + auraOdds(a) + ' · ×' + cnt + '</div>'
+        + (on ? '<div class="small" style="margin-top:6px">✓ Equipped</div>' : '<button class="btn mini secondary" type="button" data-auraeq="' + a.id + '">Equip</button>') + '</div>';
+    }).join("") + '</div></div>';
+  html += '<div class="card socialcard" style="margin-top:14px"><h3 style="margin:0 0 8px">\u{1F30D} Recent rare rolls</h3><div class="aurafeed" id="auraFeedList">' + auraFeedHtml() + '</div></div>';
+  $("feed").innerHTML = html;
+  $("auraRollBtn").onclick = () => { auraRoll(); const b = $("auraRollBtn"); if (b) b.disabled = true; };
+  $("auraAutoBtn").onclick = () => { auraAuto = !auraAuto; renderFeed(); if (auraAuto) auraRoll(); };
+  if ($("auraUnequip")) $("auraUnequip").onclick = () => { const x = auraLoad(); x.equipped = ""; auraSave(x); applyCosmetics(); cosQueueSync(); renderFeed(); };
+  $("feed").querySelectorAll("[data-auraeq]").forEach(b => b.onclick = () => {
+    const x = auraLoad(); if (!x.counts[b.dataset.auraeq]) return;
+    x.equipped = b.dataset.auraeq; auraSave(x); applyCosmetics(); cosQueueSync(); renderFeed();
+    showToast("✨ " + AURA_BY[x.equipped].name + " equipped!");
+  });
+  auraFeedSoon();
 }
 function renderDanShop() {
   const bal = _n2();
@@ -1589,7 +1870,7 @@ function renderDanShop() {
 }
 $("blueChip").addEventListener("click", () => { state.rewardsTab = "danshop"; setView("rewards", guestId); });
 setTimeout(updateBlueChip, 0);
-function _t9() { return _q7([_v4, _l0, _k2, _m3, _r1, _s6, _q7].map(f => String(f)).join("")) === "6opa78ark7"; }
+function _t9() { return _q7([_v4, _l0, _k2, _m3, _r1, _s6, _q7].map(f => String(f)).join("")) === "2cid6tj28et"; }
 // CALENDAR ----
 // Your calendar is saved only in this browser (not on GitHub), so it's private to you.
 const CAL_KEY = "danstagram_calendar";
@@ -2337,6 +2618,7 @@ function renderFeed() {
   ["profileName", "profileAvatar", "profileCard"].forEach(x => { $(x).dataset.sid = sid; });
   _r1();
   eelGiftSoon();
+  auraFeedSoon();
   updateBlueChip();
   applyCosmetics();
   updateModBtn();
@@ -4405,10 +4687,10 @@ async function claimPrize(prizeId) {
   }
   return claim;
 }
-const HUB_TABS = [["shop","🪙 Shop"],["teams","👥 Teams"],["leaders","🏆 Leaders"]].concat(DAN_SHOP_ON ? [["danshop","🔷 Eel Shop"]] : []);
+const HUB_TABS = [["shop","🪙 Shop"],["teams","👥 Teams"],["leaders","🏆 Leaders"]].concat(DAN_SHOP_ON ? [["danshop","🔷 Eel Shop"]] : []).concat([["aura","🎲 Aura Roll"]]);
 function renderRewards() {
   const tab = HUB_TABS.map(t => t[0]).includes(state.rewardsTab) ? state.rewardsTab : "shop";
-  ({shop:renderShop, teams:renderTeams, leaders:renderLeaders, danshop:renderDanShop})[tab]();
+  ({shop:renderShop, teams:renderTeams, leaders:renderLeaders, danshop:renderDanShop, aura:renderAuraRoll})[tab]();
   $("feed").insertAdjacentHTML("afterbegin", `<div class="hubtabs" id="hubTabs">${HUB_TABS.map(([k, label]) => `<button type="button" data-hub="${k}" class="${k === tab ? "active" : ""}">${label}</button>`).join("")}</div>`);
 }
 function updateCoinChip() {
@@ -4746,7 +5028,7 @@ async function deleteComment(postId, key) {
 }
 
 // DANSTAGRAM UPDATES ----
-const DAN_BUILD = 202612171949;
+const DAN_BUILD = 202612191050;
 const DAN_VARIANT = "public";
 const DAN_UPDATE_DIR = "danstagram";
 var danOutdated = null;

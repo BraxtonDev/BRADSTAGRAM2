@@ -1388,9 +1388,9 @@
     "danStyle": {
       "color": "blue",
       "glow": "pulse",
-      "text": "rainbow",
+      "text": "shimmer",
       "badge": "bluestar",
-      "frame": "galaxy",
+      "frame": "ice",
       "framePlace": "both",
       "vip": true,
       "mvp": true

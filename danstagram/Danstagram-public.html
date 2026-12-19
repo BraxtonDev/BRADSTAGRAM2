@@ -1702,9 +1702,9 @@ var auraBusy = false, auraAuto = false, auraLast = null;
 function auraToday() { return new Date().toISOString().slice(0, 10); }
 function auraSig(st) { return _q7([_z9, "aura", guestId, st.rolls, st.lastAt, st.lastDaily, st.equipped, Object.keys(st.counts).sort().map(k => k + ":" + st.counts[k]).join(",")].concat(st.potM ? ["pot", st.potM, st.potLeft] : []).concat(st.potQ && Object.keys(st.potQ).length ? ["q", Object.keys(st.potQ).sort().map(k => k + ":" + st.potQ[k]).join(",")] : []).join("|")); }
 function auraFresh() { return {rolls:0, lastAt:0, lastDaily:"", equipped:"", counts:{}, potM:0, potLeft:0, potQ:{}}; }
-function potTop(st) { let m = 1; for (const [k, v] of Object.entries(st.potQ || {})) if (v > 0 && Number(k) > m) m = Number(k); return m; }
+function potTop(st) { let m = 1; for (const [k, v] of Object.entries(st.potQ || {})) if (v > 0 && Number(k) > 1) m *= Number(k); return m; }
 function potTotal(st) { let t = 0; for (const v of Object.values(st.potQ || {})) t += Math.max(0, Number(v) || 0); return t; }
-function potQueueText(st) { return Object.keys(st.potQ || {}).map(Number).filter(k => st.potQ[k] > 0).sort((x, y) => y - x).map(k => "\u00d7" + k.toLocaleString() + " for " + st.potQ[k] + " roll" + (st.potQ[k] === 1 ? "" : "s")).join(", then "); }
+function potQueueText(st) { return Object.keys(st.potQ || {}).map(Number).filter(k => st.potQ[k] > 0).sort((x, y) => y - x).map(k => "\u00d7" + k.toLocaleString() + " for " + st.potQ[k] + " roll" + (st.potQ[k] === 1 ? "" : "s")).join(" + ") + (Object.keys(st.potQ || {}).filter(k => st.potQ[k] > 0).length > 1 ? " \u2192 together \u00d7" + potTop(st).toLocaleString() + " luck" : ""); }
 function auraAutoChip() {
   let c = document.getElementById("auraAutoChip");
   if (!auraAuto || document.getElementById("auraStage")) { if (c) c.remove(); return; }
@@ -2278,7 +2278,7 @@ function auraRoll() {
   const luck = (daily ? 5 : 1) * (tenth ? 2 : 1) * potM;
   const a = auraPick(luck);
   let potsOut = false;
-  if (potM > 1) { st.potQ[potM] -= 1; if (st.potQ[potM] <= 0) delete st.potQ[potM]; potsOut = potTotal(st) === 0; }
+  if (potM > 1) { for (const k of Object.keys(st.potQ)) { st.potQ[k] -= 1; if (st.potQ[k] <= 0) delete st.potQ[k]; } potsOut = potTotal(st) === 0; }
   const first = !st.counts[a.id];
   st.rolls += 1; st.lastAt = now;
   if (daily) st.lastDaily = today;
@@ -2344,7 +2344,7 @@ function renderAuraRoll() {
     + (DAN_SHOP_ON ? '<div class="muted small" style="margin-top:8px">Find a new aura for the first time to earn Eel Coins. Rarer = more coins!</div>' : '')
     + '</div>';
   html += '<div class="card socialcard" style="margin-top:14px"><h3 style="margin:0 0 8px">\u{1F9EA} Potions</h3>'
-    + (potTotal(st) ? '<div style="margin-bottom:8px"><b>Active:</b> ' + potQueueText(st) + ' <span class="muted small">(' + potTotal(st) + ' potion rolls in total, strongest first)</span></div>' : '')
+    + (potTotal(st) ? '<div style="margin-bottom:8px"><b>Active:</b> ' + potQueueText(st) + ' <span class="muted small">(all active potions multiply together, and each roll uses one from each)</span></div>' : '')
     + potionTypes().map(t => { const p = potionInfo(t); const cnt = potionCount(t);
       return '<div class="danrow"><div class="pt"><strong style="color:' + p.c + '">' + p.icon + ' ' + p.name + '</strong><div class="muted small">×' + p.m.toLocaleString() + ' luck for ' + p.rolls + ' roll' + (p.rolls === 1 ? '' : 's') + ' · you have ' + (cnt === Infinity ? '∞' : cnt) + '</div></div>'
         + '<div style="display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end"><button class="btn mini' + (cnt ? '' : ' secondary') + '" type="button" data-potuse="' + t + '" data-potn="1"' + (cnt ? '' : ' disabled style="opacity:.5"') + '>Use 1</button>'
@@ -5715,7 +5715,7 @@ async function deleteComment(postId, key) {
 }
 
 // DANSTAGRAM UPDATES ----
-const DAN_BUILD = 202612191423;
+const DAN_BUILD = 202612191533;
 const DAN_VARIANT = "public";
 const DAN_UPDATE_DIR = "danstagram";
 var danOutdated = null;

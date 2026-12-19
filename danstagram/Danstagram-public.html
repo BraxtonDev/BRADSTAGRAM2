@@ -1397,13 +1397,13 @@ async function eelGiftCheck() {
     if (file.content) { try { data = JSON.parse(file.content); } catch (e) {} }
     const gifts = Array.isArray(data.gifts) ? data.gifts : [];
     const now = Date.now();
-    let got = 0, gotLegend = false;
+    let got = 0, gotLegend = false, gotGodly = 0;
     for (const g of gifts) {
       if (!g || g.to !== guestId || typeof g.id !== "string") continue;
-      const isLegend = g.item === "legend";
-      if (g.item && !isLegend) continue;
+      const isLegend = g.item === "legend", isGodly = g.item === "godly";
+      if (g.item && !isLegend && !isGodly) continue;
       const amt = Number(g.amount);
-      if (!isLegend && (!Number.isInteger(amt) || amt < 1 || amt > 100000)) continue;
+      if (!isLegend && !isGodly && (!Number.isInteger(amt) || amt < 1 || amt > 100000)) continue;
       if (!(now - Date.parse(g.at) < GIFT_MAX_AGE)) continue;
       if (_l0().credited["g:" + g.id]) continue;
       if (!(await giftVerify(g))) continue;
@@ -1412,10 +1412,17 @@ async function eelGiftCheck() {
       w.credited["g:" + g.id] = now;
       if (isLegend) {
         if (!w.owned.includes("frame:legend")) { w.earned += LEGEND_PRICE; w.spent += LEGEND_PRICE; w.owned.push("frame:legend"); gotLegend = true; }
+      } else if (isGodly) {
+        const pp = potionInfo("godly"); w.earned += pp.price; w.spent += pp.price; w.owned.push("potion:godly:g" + g.id.replace(/[^A-Za-z0-9_-]/g, "")); gotGodly++;
       } else { w.earned += amt; got += amt; }
       _s6(w);
     }
     if (got) { showToast("🎁 You got " + got + " 🔷 Eel Coins as a gift!", 6000); updateBlueChip(); if (state.view === "rewards") renderFeed(); }
+    if (gotGodly) {
+      auraBeep(500, 0.15); setTimeout(() => auraBeep(1000, 0.4), 150);
+      setTimeout(() => showToast("\u{1F30C} Lucky you! Someone gifted you " + (gotGodly === 1 ? "a Godly Potion" : gotGodly + " Godly Potions") + "! Use it in \u{1F3B2} Aura Roll.", 8000), gotLegend ? 9000 : 0);
+      if (state.view === "rewards") renderFeed();
+    }
     if (gotLegend) {
       cos.frame = "legend"; cosSave(); applyCosmetics(); cosQueueSync();
       playLegendCutscene();
@@ -5127,7 +5134,7 @@ async function deleteComment(postId, key) {
 }
 
 // DANSTAGRAM UPDATES ----
-const DAN_BUILD = 202612191118;
+const DAN_BUILD = 202612191122;
 const DAN_VARIANT = "public";
 const DAN_UPDATE_DIR = "danstagram";
 var danOutdated = null;

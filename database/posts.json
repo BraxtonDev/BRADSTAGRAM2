@@ -13,7 +13,16 @@
     "createdAt": "2026-12-19T03:58:30.578Z",
     "expiresAt": "2027-01-03T03:58:30.578Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_6ccb81c8-9c2c-4305-8db1-ecec2fe2892b",
+        "authorId": "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b",
+        "authorName": "kiidkatzereal",
+        "text": "woah our accounts are twinning",
+        "createdAt": "2026-12-19T04:19:08.015Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_9740274e-c2f1-4f28-9982-943034a16304",

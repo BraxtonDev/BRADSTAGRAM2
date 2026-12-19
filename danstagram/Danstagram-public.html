@@ -186,6 +186,10 @@ html{background:var(--bg)}body{background:transparent}#cosCanvas{position:fixed;
 #auraMythic .amText{position:absolute;left:0;right:0;text-align:center;color:#cffafe;font-weight:800;letter-spacing:4px;font-size:20px;opacity:0;transition:opacity 1s}
 #auraMythic .amBeam{position:absolute;left:50%;top:-10%;width:6px;height:120%;margin-left:-3px;background:linear-gradient(#fff0,#fff,#67e8f9,#fff0);opacity:0;transform:scaleX(1);transition:transform .9s ease-in,opacity .3s}
 #auraMythic .amFlash{position:absolute;inset:0;background:#fff;opacity:0;transition:opacity .5s}
+.am4{position:absolute;inset:0;clip-path:polygon(50% 0%,58% 42%,100% 50%,58% 58%,50% 100%,42% 58%,0% 50%,42% 42%);background:radial-gradient(circle,#ffffff 0%,#ffffff 18%,#cffafe 40%,#67e8f9 75%);animation:am4spin 4s linear infinite}
+.am4.b{inset:18%;opacity:.75;background:radial-gradient(circle,#ffffff,#a5f3fc);animation:am4spinb 3s linear infinite}
+@keyframes am4spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+@keyframes am4spinb{from{transform:rotate(45deg)}to{transform:rotate(-315deg)}}
 .lgWarn{position:absolute;top:18%;left:0;right:0;text-align:center;color:#fff;font-weight:900;font-size:22px;letter-spacing:3px;z-index:3;animation:lgBlink .4s steps(2) infinite}
 @keyframes lgBlink{50%{opacity:.2}}
 </style>
@@ -1683,6 +1687,13 @@ function playAuraCutscene(a, done) {
   orb.style.clipPath = "none"; orb.style.borderRadius = "50%";
   orb.style.background = "radial-gradient(circle, #ffffff 0%, " + a.c + " 40%, " + a.c2 + " 68%, transparent 70%)";
   orb.style.filter = "drop-shadow(0 0 24px " + a.c + ") drop-shadow(0 0 50px " + a.c2 + ")";
+  if (a.mythic) {
+    orb.style.background = "none"; orb.style.width = "230px"; orb.style.height = "230px"; orb.style.position = "relative";
+    orb.style.filter = "drop-shadow(0 0 16px #ffffff) drop-shadow(0 0 40px #67e8f9) drop-shadow(0 0 80px #22d3ee)";
+    const s1 = document.createElement("div"); s1.className = "am4";
+    const s2 = document.createElement("div"); s2.className = "am4 b";
+    orb.append(s1, s2);
+  }
   const title = document.createElement("div"); title.className = "lgTitle"; title.textContent = a.name.toUpperCase();
   title.style.background = a.rainbow ? "linear-gradient(90deg,#ff4d4d,#ffc93c,#4dff88,#4dc3ff,#c84dff,#ff4d4d)" : "linear-gradient(100deg," + a.c + " 35%,#ffffff 50%," + a.c + " 65%)";
   title.style.backgroundSize = "220% 100%"; title.style.webkitBackgroundClip = "text"; title.style.backgroundClip = "text";
@@ -5134,7 +5145,7 @@ async function deleteComment(postId, key) {
 }
 
 // DANSTAGRAM UPDATES ----
-const DAN_BUILD = 202612191122;
+const DAN_BUILD = 202612191126;
 const DAN_VARIANT = "public";
 const DAN_UPDATE_DIR = "danstagram";
 var danOutdated = null;

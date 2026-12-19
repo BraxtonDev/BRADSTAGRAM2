@@ -1080,6 +1080,7 @@ function cosUserCss(st, sels, k) {
   }
   if (st.lum) css += `${after}{color:#e0f7ff;-webkit-text-fill-color:#e0f7ff;font-family:"DanKings",serif;font-weight:400;font-size:1em;letter-spacing:1px;text-shadow:0 0 6px #67e8f9,0 0 12px #22d3ee}`;
   else if (afterCol) css += `${after}{color:${afterCol};-webkit-text-fill-color:${afterCol};font-weight:900;font-size:.8em;letter-spacing:.5px;text-shadow:0 0 6px ${afterCol}99}`;
+  if (st.lum && sels.text) sels.text.forEach(x => { css += `${x}{font-family:"DanKings",serif !important;font-size:1.1em;color:#e0f7ff !important;text-shadow:0 0 3px #67e8f966}`; });
   if (st.lum) {
     css += `${cosSel(sels.avatar)}{background:linear-gradient(135deg,#e0f7ff,#67e8f9 55%,#0e7490) !important;color:#083344 !important}`;
     if (!st.frame || st.frame === "none") st = {...st, frame: "lum", framePlace: "both"};
@@ -1103,8 +1104,9 @@ function cosSelsFor(id, mine) {
   const name = [`[data-author=${q}]:not(.avatar)`, `#profileName[data-sid=${q}]`];
   const card = [`article.card:has(> .posthead .postname[data-author=${q}])`, `#profileCard[data-sid=${q}]`];
   const avatar = [`.avatar[data-author=${q}]`, `#profileAvatar[data-sid=${q}]`];
-  if (mine) { name.push("#topUsername", "#sideUsername", ".mename"); card.push(".mecard"); avatar.push(".meavatar", "#topAvatar", "#sideAvatar", "#composerAvatar"); }
-  return {name, card, avatar};
+  const text = [`article.card:has(> .posthead .postname[data-author=${q}]) .posttitle`, `.caption:has(> strong[data-author=${q}])`, `.comment:has(> .avatar[data-author=${q}]) .ctext`, `.dmchat:has(.dmhead [data-author=${q}]) .dmmsg.theirs .dmbubble`];
+  if (mine) { name.push("#topUsername", "#sideUsername", ".mename"); card.push(".mecard"); avatar.push(".meavatar", "#topAvatar", "#sideAvatar", "#composerAvatar"); text.push(".dmmsg.mine .dmbubble"); }
+  return {name, card, avatar, text};
 }
 function applyCosmetics() {
   let tag = $("cosStyleTag");
@@ -5385,7 +5387,7 @@ async function deleteComment(postId, key) {
 }
 
 // DANSTAGRAM UPDATES ----
-const DAN_BUILD = 202612191221;
+const DAN_BUILD = 202612191223;
 const DAN_VARIANT = "public";
 const DAN_UPDATE_DIR = "danstagram";
 var danOutdated = null;

@@ -21,6 +21,15 @@
         "text": "I am",
         "createdAt": "2026-12-19T10:14:24.062Z",
         "likes": []
+      },
+      {
+        "id": "comment_089003bd-666f-4336-ad68-7f2459a47e36",
+        "authorId": "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b",
+        "authorName": "kiidkatzereal",
+        "text": "@kiidkatzereal who is bro 😭",
+        "createdAt": "2026-12-19T10:14:44.760Z",
+        "likes": [],
+        "replyTo": "i:comment_7f3d6b22-a8a0-4e1f-af16-f29301a99639"
       }
     ]
   },

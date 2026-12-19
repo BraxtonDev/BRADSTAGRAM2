@@ -297,7 +297,9 @@
         "authorName": "Amelia69",
         "text": "art is NOT awesome",
         "createdAt": "2026-12-19T15:05:55.437Z",
-        "likes": []
+        "likes": [
+          "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e"
+        ]
       }
     ],
     "editedAt": "2026-12-19T15:01:18.290Z"

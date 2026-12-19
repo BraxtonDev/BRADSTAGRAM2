@@ -177,6 +177,14 @@
         "text": "not how that works but ok",
         "createdAt": "2026-12-19T07:04:37.477Z",
         "likes": []
+      },
+      {
+        "id": "comment_e60b5711-fca1-4153-9e8b-c2a7b442f84e",
+        "authorId": "guest_04ff0c85-2b34-4d62-95ad-1ec912580579",
+        "authorName": "✧ DanTheEel - - ALT ✧",
+        "text": "WHY?",
+        "createdAt": "2026-12-19T18:23:55.354Z",
+        "likes": []
       }
     ]
   },

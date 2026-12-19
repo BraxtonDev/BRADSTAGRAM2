@@ -65,7 +65,16 @@
       "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e",
       "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_c226258c-f0b0-476f-8819-7bc4ea98a57d",
+        "authorId": "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295",
+        "authorName": "Crinkle_Waffle2",
+        "text": "Cover me in lights and call me a rizzmas tree.",
+        "createdAt": "2026-12-19T19:02:45.923Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_71ead6bd-8f9c-42df-ac73-2a76c560f643",

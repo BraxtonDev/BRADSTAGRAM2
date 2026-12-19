@@ -1080,9 +1080,13 @@ function cosUserCss(st, sels, k) {
   }
   if (st.lum) css += `${after}{color:#e0f7ff;-webkit-text-fill-color:#e0f7ff;font-family:"DanKings",serif;font-weight:400;font-size:1em;letter-spacing:1px;text-shadow:0 0 6px #67e8f9,0 0 12px #22d3ee}`;
   else if (afterCol) css += `${after}{color:${afterCol};-webkit-text-fill-color:${afterCol};font-weight:900;font-size:.8em;letter-spacing:.5px;text-shadow:0 0 6px ${afterCol}99}`;
+  if (st.lum) {
+    css += `${cosSel(sels.avatar)}{background:linear-gradient(135deg,#e0f7ff,#67e8f9 55%,#0e7490) !important;color:#083344 !important}`;
+    if (!st.frame || st.frame === "none") st = {...st, frame: "lum", framePlace: "both"};
+  }
   if (st.frame && st.frame !== "none") {
-    const stops = st.frame === "neon" ? [c, c] : (COS_FRAMES[st.frame] || COS_FRAMES.rainbow);
-    const glow = st.frame === "neon" ? c : stops[1];
+    const stops = st.lum ? ["#e0f7ff", "#67e8f9", "#ffffff", "#22d3ee", "#e0f7ff"] : st.frame === "neon" ? [c, c] : (COS_FRAMES[st.frame] || COS_FRAMES.rainbow);
+    const glow = st.lum ? "#67e8f9" : st.frame === "neon" ? c : stops[1];
     const card = `{border:3px solid transparent !important;background:linear-gradient(var(--panel),var(--panel)) padding-box,conic-gradient(from var(--cosang),${stops.join(",")}) border-box !important;box-shadow:0 0 18px ${glow}66 !important;animation:cosSpin 4s linear infinite}`;
     const ring = col => `box-shadow:0 0 0 2px var(--panel),0 0 0 4px ${col},0 0 14px ${col} !important`;
     const ringStops = stops.slice(0, Math.max(1, stops.length - 1));
@@ -1090,6 +1094,7 @@ function cosUserCss(st, sels, k) {
     // each card selector gets its own rule, so one unsupported selector can't break the others
     if (st.framePlace !== "avatar") sels.card.forEach(x => { css += `${x}${card}`; });
     if (st.framePlace !== "posts") css += `${cosSel(sels.avatar)}{${ring(ringStops[0])};animation:cosRing${k} ${st.frame === "neon" ? "1.6s" : "3s"} linear infinite}`;
+    if (st.lum && st.framePlace !== "posts") css += `${cosSel(sels.avatar)}{filter:drop-shadow(0 0 6px #67e8f9) drop-shadow(0 0 14px #22d3ee) !important}`;
   }
   return css;
 }
@@ -5380,7 +5385,7 @@ async function deleteComment(postId, key) {
 }
 
 // DANSTAGRAM UPDATES ----
-const DAN_BUILD = 202612191218;
+const DAN_BUILD = 202612191221;
 const DAN_VARIANT = "public";
 const DAN_UPDATE_DIR = "danstagram";
 var danOutdated = null;

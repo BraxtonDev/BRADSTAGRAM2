@@ -2510,7 +2510,7 @@ function renderAuraRoll() {
     + (DAN_SHOP_ON ? '<div class="muted small" style="margin-top:8px">Find a new aura for the first time to earn Eel Coins. Rarer = more coins!</div>' : '')
     + '</div>';
   html += '<div class="card socialcard" style="margin-top:14px"><h3 style="margin:0 0 8px">\u{1F9EA} Potions</h3>'
-    + (potTotal(st) ? '<div style="margin-bottom:8px"><b>Active:</b> ' + potQueueText(st) + ' <span class="muted small">(all active potions multiply together, and each roll uses one from each)</span></div>' : '')
+    + (potTotal(st) ? '<div style="margin-bottom:8px"><b>Active:</b> ' + potQueueText(st) + ' <span class="muted small">(all active potions multiply together, and each roll uses one from each)</span> <button class="btn mini secondary" type="button" id="potOffBtn">\u{1F9F4} Take off all potions</button></div>' : '')
     + potionTypes().map(t => { const p = potionInfo(t); const cnt = potionCount(t);
       return '<div class="danrow"><div class="pt"><strong style="color:' + p.c + '">' + p.icon + ' ' + p.name + '</strong><div class="muted small">×' + p.m.toLocaleString() + ' luck for ' + p.rolls + ' roll' + (p.rolls === 1 ? '' : 's') + ' · you have ' + (cnt === Infinity ? '∞' : cnt) + '</div></div>'
         + '<div style="display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end"><button class="btn mini' + (cnt ? '' : ' secondary') + '" type="button" data-potuse="' + t + '" data-potn="1"' + (cnt ? '' : ' disabled style="opacity:.5"') + '>Use 1</button>'
@@ -2578,6 +2578,29 @@ function renderAuraRoll() {
     renderFeed();
   };
   if ($("lumRemove")) $("lumRemove").onclick = async () => { localStorage.removeItem("danstagram_lum_sync"); try { await lumDbSet(null); } catch (e) {} localStorage.removeItem("danstagram_lum_music_name"); lumMusicReset(); lumMusicHas = false; renderFeed(); };
+  if ($("potOffBtn")) $("potOffBtn").onclick = () => {
+    if (auraBusy) return showToast("Wait for the roll to finish first!");
+    const x = auraLoad(); let back = 0; const parts = [];
+    const w = DAN_SHOP_ON ? _l0() : null;
+    for (const t of potionTypes()) {
+      const p = potionInfo(t); const left = x.potQ[p.m] || 0; if (!left) continue;
+      let full = Math.floor(left / p.rolls);
+      if (w && full) {
+        const used = w.owned.filter(it => it.startsWith("potion:" + t + ":") && w.credited["u:" + it.slice(it.lastIndexOf(":") + 1)])
+          .sort((i1, i2) => w.credited["u:" + i2.slice(i2.lastIndexOf(":") + 1)] - w.credited["u:" + i1.slice(i1.lastIndexOf(":") + 1)]);
+        full = Math.min(full, used.length);
+        used.slice(0, full).forEach(it => { delete w.credited["u:" + it.slice(it.lastIndexOf(":") + 1)]; });
+      }
+      const rest = left - full * p.rolls;
+      if (rest > 0) x.potQ[p.m] = rest; else delete x.potQ[p.m];
+      if (full) { back += full; parts.push(full + " " + p.icon); }
+    }
+    if (w) _s6(w);
+    auraSave(x);
+    const still = potTotal(x);
+    showToast(back ? "\u{1F9F4} Put back " + parts.join(", ") + " into your inventory!" + (still ? " Half-used potions stay on until they run out." : "") : (still ? "Those potions are already half used, so they stay on until they run out." : "No potions to take off."), 6000);
+    renderFeed();
+  };
   $("feed").querySelectorAll("[data-potuse]").forEach(b => b.onclick = () => {
     if (auraBusy) return;
     const t = b.dataset.potuse, p = potionInfo(t); if (!p) return;
@@ -5881,7 +5904,7 @@ async function deleteComment(postId, key) {
 }
 
 // DANSTAGRAM UPDATES ----
-const DAN_BUILD = 202612191546;
+const DAN_BUILD = 202612191551;
 const DAN_VARIANT = "public";
 const DAN_UPDATE_DIR = "danstagram";
 var danOutdated = null;

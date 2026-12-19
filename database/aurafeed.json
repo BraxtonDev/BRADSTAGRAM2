@@ -1,6 +1,12 @@
 {
   "rolls": [
     {
+      "id": "roll_8ddc80f9-c00f-47bf-9e68-f40557ed1004",
+      "who": "guest_04ff0c85-2b34-4d62-95ad-1ec912580579",
+      "aura": "celestial",
+      "at": "2026-12-19T20:16:31.067Z"
+    },
+    {
       "id": "roll_9b4f1adf-c507-4da2-910d-43e3b931fb28",
       "who": "guest_04ff0c85-2b34-4d62-95ad-1ec912580579",
       "aura": "eclipse",
@@ -173,12 +179,6 @@
       "who": "guest_04ff0c85-2b34-4d62-95ad-1ec912580579",
       "aura": "celestial",
       "at": "2026-12-19T19:24:56.047Z"
-    },
-    {
-      "id": "roll_f6fb4c73-e65e-41b1-a3dc-766d8bc3c104",
-      "who": "guest_04ff0c85-2b34-4d62-95ad-1ec912580579",
-      "aura": "radiance",
-      "at": "2026-12-19T18:14:03.343Z"
     }
   ]
 }

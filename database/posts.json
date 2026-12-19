@@ -70,7 +70,16 @@
     "createdAt": "2026-12-18T21:48:01.709Z",
     "expiresAt": "2027-01-02T21:48:01.709Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_7d3ccb1f-4acc-45bc-8f65-15cf898fc947",
+        "authorId": "guest_46135b69-f6a9-42e3-b249-303724dadd99",
+        "authorName": "imkiidkatze",
+        "text": "im already on",
+        "createdAt": "2026-12-19T03:42:41.711Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_1c4ee0b2-1e50-468c-86ff-aee287422eeb",

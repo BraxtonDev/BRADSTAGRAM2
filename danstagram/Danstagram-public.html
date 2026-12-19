@@ -1089,6 +1089,21 @@ function modTagCss(nameSelectors) {
   // a red "MOD" chip before the name (uses ::before so it never fights the ::after badge/VIP)
   return `${nameSelectors.map(x => x + "::before").join(", ")}{content:"MOD ";display:inline-block;background:#e11d48;color:#fff;-webkit-text-fill-color:#fff;font-size:.62em;font-weight:900;letter-spacing:.5px;padding:1px 5px;border-radius:5px;margin-right:5px;vertical-align:middle;text-shadow:none}`;
 }
+function lumGlyphUrl() {
+  if (lumGlyphUrl.v) return lumGlyphUrl.v;
+  let seed = 11; const rnd = () => { seed = (seed * 16807) % 2147483647; return seed / 2147483647; };
+  let paths = "";
+  for (let q = 0; q < 14; q++) {
+    const ang = q / 14 * 6.2832, cx = 50 + Math.cos(ang) * 41, cy = 50 + Math.sin(ang) * 41;
+    let d = ""; const n = 2 + Math.floor(rnd() * 2);
+    for (let z = 0; z < n; z++) { const x1 = cx + (rnd() - 0.5) * 7, y1 = cy + (rnd() - 0.5) * 7, x2 = cx + (rnd() - 0.5) * 7, y2 = cy + (rnd() - 0.5) * 7; d += "M" + x1.toFixed(1) + " " + y1.toFixed(1) + "L" + x2.toFixed(1) + " " + y2.toFixed(1); }
+    if (rnd() < 0.4) d += "M" + (cx + 2).toFixed(1) + " " + cy.toFixed(1) + "a2 2 0 1 0 -4 0a2 2 0 1 0 4 0";
+    paths += '<path d="' + d + '" transform="rotate(' + (ang * 57.3 + 90).toFixed(0) + " " + cx.toFixed(1) + " " + cy.toFixed(1) + ')"/>';
+  }
+  const svg = '<svg xmlns="' + "http:" + "/" + "/www.w3.org/2000/svg" + '" viewBox="0 0 100 100" fill="none" stroke="#cffafe" stroke-width="1.6" stroke-linecap="round"><circle cx="50" cy="50" r="34" stroke-width="1"/><circle cx="50" cy="50" r="48" stroke-width="1"/>' + paths + '</svg>';
+  lumGlyphUrl.v = "data:image/svg+xml," + encodeURIComponent(svg);
+  return lumGlyphUrl.v;
+}
 function cosUserCss(st, sels, k) {
   // st = style, sels = {name:[...], card:[...], avatar:[...]}, k = unique name for animations
   const nameSel = cosSel(sels.name);
@@ -1120,6 +1135,7 @@ function cosUserCss(st, sels, k) {
   else if (afterCol) css += `${after}{color:${afterCol};-webkit-text-fill-color:${afterCol};font-weight:900;font-size:.8em;letter-spacing:.5px;text-shadow:0 0 6px ${afterCol}99}`;
   if (st.lum && sels.text) sels.text.forEach(x => { css += `${x}{font-family:"DanKings",serif !important;font-size:1.1em;color:#e0f7ff !important;text-shadow:0 0 3px #67e8f966}`; });
   if (st.lum) {
+    css += `${cosSel(sels.avatar)}{position:relative;overflow:visible !important}${sels.avatar.map(x => x + " img").join(", ")}{border-radius:50%}${sels.avatar.map(x => x + "::before").join(", ")}{content:"";position:absolute;inset:-30%;pointer-events:none;background:url("${lumGlyphUrl()}") center/contain no-repeat;animation:am4spin 14s linear infinite;filter:drop-shadow(0 0 2px #67e8f9)}`;
     css += `${cosSel(sels.avatar)}{background:linear-gradient(135deg,#e0f7ff,#67e8f9 55%,#0e7490) !important;color:#083344 !important}`;
     if (!st.frame || st.frame === "none") st = {...st, frame: "lum", framePlace: "both"};
   }
@@ -5715,7 +5731,7 @@ async function deleteComment(postId, key) {
 }
 
 // DANSTAGRAM UPDATES ----
-const DAN_BUILD = 202612191533;
+const DAN_BUILD = 202612191535;
 const DAN_VARIANT = "public";
 const DAN_UPDATE_DIR = "danstagram";
 var danOutdated = null;

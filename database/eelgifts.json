@@ -1,6 +1,14 @@
 {
   "gifts": [
     {
+      "id": "gift_dc259c66-66cb-48bf-b1dc-326c3201644b",
+      "to": "guest_04ff0c85-2b34-4d62-95ad-1ec912580579",
+      "toName": "✧ DanTheEel - - ALT ✧",
+      "amount": 100000,
+      "at": "2026-12-19T17:19:23.268Z",
+      "sig": "JM3FTOADCx2/+r/Ii2CMX1wh2Y2nT2ZUe8CfUScb8DgV2wWg//ZTnpnWU9U994futU3CvNe0+VHaZ811tURQnw=="
+    },
+    {
       "id": "gift_da6d166d-6e19-4f75-999f-1600068b07e8",
       "to": "guest_a2090939-1e40-40c1-a9e7-5f9860503821",
       "toName": "The Ragebaiter",

@@ -1389,7 +1389,7 @@
       "color": "blue",
       "glow": "pulse",
       "text": "shimmer",
-      "badge": "bluestar",
+      "badge": "",
       "frame": "legend",
       "framePlace": "both",
       "vip": true,

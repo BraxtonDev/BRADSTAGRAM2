@@ -30,6 +30,14 @@
         "createdAt": "2026-12-19T10:14:44.760Z",
         "likes": [],
         "replyTo": "i:comment_7f3d6b22-a8a0-4e1f-af16-f29301a99639"
+      },
+      {
+        "id": "comment_9d47898c-b6e5-4657-ba7b-d128d198e70b",
+        "authorId": "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b",
+        "authorName": "kiidkatzereal",
+        "text": "I hate people from oklahoma",
+        "createdAt": "2026-12-19T10:20:39.385Z",
+        "likes": []
       }
     ]
   },

@@ -38,6 +38,15 @@
         "text": "I hate people from oklahoma",
         "createdAt": "2026-12-19T10:20:39.385Z",
         "likes": []
+      },
+      {
+        "id": "comment_d134e4bd-eab8-4b93-8336-8b80435e06c1",
+        "authorId": "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b",
+        "authorName": "kiidkatzereal",
+        "text": "@kiidkatzereal oklahomosexuals 🤣",
+        "createdAt": "2026-12-19T10:21:08.212Z",
+        "likes": [],
+        "replyTo": "i:comment_9d47898c-b6e5-4657-ba7b-d128d198e70b"
       }
     ]
   },

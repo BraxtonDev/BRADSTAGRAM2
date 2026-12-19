@@ -1997,7 +1997,9 @@
     "fileSize": 0,
     "createdAt": "2026-12-17T19:37:24.188Z",
     "expiresAt": "2027-01-01T19:37:24.188Z",
-    "likes": [],
+    "likes": [
+      "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e"
+    ],
     "comments": [
       {
         "id": "comment_50df5e3d-9d7f-43e3-805c-5e6f2a108557",

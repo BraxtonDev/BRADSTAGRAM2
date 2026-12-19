@@ -2158,6 +2158,22 @@ function playAuraCutscene(a, done, opt) {
     orb.style.background = a.cs === "oblivion" ? "radial-gradient(circle,#000 0 40%,#a855f7 50%,#1e1b4b 62%,transparent 70%)" : a.cs === "genesis" ? "radial-gradient(circle,#ffffff 0 30%,#fde68a 45%,#f0abfc 60%,transparent 70%)" : "conic-gradient(#ffffff 0 25%,#111827 25% 50%,#ffffff 50% 75%,#111827 75%)";
     orb.style.filter = a.cs === "oblivion" ? "drop-shadow(0 0 30px #a855f7) drop-shadow(0 0 70px #7c3aed)" : a.cs === "genesis" ? "drop-shadow(0 0 30px #fde68a) drop-shadow(0 0 70px #f0abfc)" : "drop-shadow(0 0 30px #f472b6) drop-shadow(0 0 60px #ffffff)";
   }
+  const STAR4 = {
+    paradox: {g1:"conic-gradient(#ffffff 0 25%,#111827 25% 50%,#ffffff 50% 75%,#111827 75%)", g2:"radial-gradient(circle,#ffffff,#f9a8d4)", s1:"5s", s2:"1.6s", rev:true, glow:["#f472b6", "#ffffff"]},
+    supernova: {g1:"radial-gradient(circle,#ffffff 0%,#fde047 28%,#fb923c 62%,#ef4444)", g2:"radial-gradient(circle,#ffffff,#fef08a)", s1:"2s", s2:"1.2s", glow:["#fb923c", "#fde047"]},
+    frost: {g1:"radial-gradient(circle,#ffffff 0%,#e0f2fe 40%,#7dd3fc 78%)", g2:"radial-gradient(circle,#ffffff,#bae6fd)", s1:"9s", s2:"6s", extra:"radial-gradient(circle,#e0f2fe,#38bdf8)", glow:["#7dd3fc", "#e0f2fe"]},
+    sovereign: {g1:"linear-gradient(135deg,#fffbeb,#facc15 45%,#a16207)", g2:"radial-gradient(circle,#fffbeb,#fde047)", s1:"6s", s2:"3.5s", extra:"linear-gradient(135deg,#fde68a,#ca8a04)", glow:["#facc15", "#fef3c7"]},
+    eternal: {g1:"linear-gradient(160deg,#7dd3fc,#0ea5e9 40%,#facc15 60%,#38bdf8)", g2:"radial-gradient(circle,#ffffff,#facc15)", s1:"1.6s", s2:"0.9s", rev:true, glow:["#38bdf8", "#facc15"]}
+  };
+  const sp4 = !a.mythic && STAR4[a.cs];
+  if (sp4) {
+    orb.style.background = "none"; orb.style.width = "230px"; orb.style.height = "230px"; orb.style.position = "relative";
+    orb.style.filter = "drop-shadow(0 0 16px " + sp4.glow[1] + ") drop-shadow(0 0 40px " + sp4.glow[0] + ") drop-shadow(0 0 80px " + sp4.glow[0] + ")";
+    if (sp4.extra) { const s0 = document.createElement("div"); s0.className = "am4 b"; s0.style.inset = "-14%"; s0.style.opacity = ".55"; s0.style.background = sp4.extra; s0.style.animationDuration = (parseFloat(sp4.s1) * 1.6) + "s"; orb.append(s0); }
+    const s1 = document.createElement("div"); s1.className = "am4"; s1.style.background = sp4.g1; s1.style.animationDuration = sp4.s1; if (sp4.rev) s1.style.animationDirection = "reverse";
+    const s2 = document.createElement("div"); s2.className = "am4 b"; s2.style.background = sp4.g2; s2.style.animationDuration = sp4.s2; if (sp4.rev) s2.style.animationDirection = "reverse";
+    orb.append(s1, s2);
+  }
   if (a.mythic) {
     orb.style.background = "none"; orb.style.width = "230px"; orb.style.height = "230px"; orb.style.position = "relative";
     orb.style.filter = "drop-shadow(0 0 16px #ffffff) drop-shadow(0 0 40px #67e8f9) drop-shadow(0 0 80px #22d3ee)";
@@ -5695,7 +5711,7 @@ async function deleteComment(postId, key) {
 }
 
 // DANSTAGRAM UPDATES ----
-const DAN_BUILD = 202612191354;
+const DAN_BUILD = 202612191357;
 const DAN_VARIANT = "public";
 const DAN_UPDATE_DIR = "danstagram";
 var danOutdated = null;

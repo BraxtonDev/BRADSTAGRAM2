@@ -192,6 +192,12 @@ html{background:var(--bg)}body{background:transparent}#cosCanvas{position:fixed;
 .am4.b{inset:18%;opacity:.75;background:radial-gradient(circle,#ffffff,#a5f3fc);animation:am4spinb 3s linear infinite}
 @keyframes am4spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
 @keyframes am4spinb{from{transform:rotate(45deg)}to{transform:rotate(-315deg)}}
+#auraMythic.beat .amStar{box-shadow:0 0 14px #fff,0 0 28px #67e8f9;transform-origin:center}
+#auraMythic.beat .amText{text-shadow:0 0 26px #ffffff,0 0 40px #67e8f9 !important}
+#auraMythic.beat{background:#06121a}
+#legendScene.beat .lgRing{filter:brightness(1.7) drop-shadow(0 0 30px #ffffff) drop-shadow(0 0 70px #67e8f9) !important}
+#legendScene.beat .lgRays{filter:brightness(1.9)}
+#legendScene.beat .lgTitle{filter:brightness(1.5)}
 .lgWarn{position:absolute;top:18%;left:0;right:0;text-align:center;color:#fff;font-weight:900;font-size:22px;letter-spacing:3px;z-index:3;animation:lgBlink .4s steps(2) infinite}
 @keyframes lgBlink{50%{opacity:.2}}
 </style>
@@ -1657,10 +1663,10 @@ async function lumMusicLoad() {
   });
   return lumLoading;
 }
-async function lumMusicStart(restart) {
+async function lumMusicStart(restart, at) {
   if (!lumMusicOn()) return;
   const au = await lumMusicLoad(); if (!au) return;
-  if (restart) au.currentTime = 0;
+  if (restart) au.currentTime = Math.max(0, Number(at) || 0);
   au.play().catch(() => {});
 }
 function lumMusicSync() {
@@ -1672,25 +1678,73 @@ function lumMusicSync() {
 lumMusicLoad();
 setTimeout(lumMusicSync, 1500);
 document.addEventListener("click", () => { if (lumAudio && lumAudio.paused) lumMusicSync(); }, true);
+function lumSyncGet() { try { const x = JSON.parse(localStorage.getItem("danstagram_lum_sync") || "null"); return x && Number.isFinite(x.drop) && Number.isFinite(x.period) && x.period > 0.2 && x.period < 1.2 ? x : null; } catch (e) { return null; } }
+function lumFmt(t) { const m = Math.floor(t / 60), sec = t - m * 60; return m + ":" + (sec < 10 ? "0" : "") + sec.toFixed(1); }
+async function lumAnalyze(blob) {
+  const buf = await blob.arrayBuffer();
+  const OAC = window.OfflineAudioContext || window.webkitOfflineAudioContext;
+  const audio = await new OAC(1, 1, 44100).decodeAudioData(buf);
+  const sr = audio.sampleRate, hop = 1024, fps = sr / hop;
+  const ch = [audio.getChannelData(0)].concat(audio.numberOfChannels > 1 ? [audio.getChannelData(1)] : []);
+  const n = Math.min(Math.floor(ch[0].length / hop), Math.floor(200 * fps));
+  const E = new Float32Array(n);
+  for (let i = 0; i < n; i++) { let sum = 0; for (const c of ch) for (let j = i * hop, e2 = j + hop; j < e2; j += 2) sum += c[j] * c[j]; E[i] = Math.sqrt(sum / (hop / 2 * ch.length)); }
+  const mean = (x, y) => { x = Math.max(0, x); y = Math.min(n, y); let t = 0; for (let i = x; i < y; i++) t += E[i]; return y > x ? t / (y - x) : 0; };
+  let peak = 0; for (let i = 0; i < n; i++) peak = Math.max(peak, E[i]);
+  let best = -1, bi = Math.floor(8 * fps);
+  for (let i = Math.floor(8 * fps); i < n - Math.floor(4 * fps); i++) {
+    const after = mean(i, i + Math.floor(4 * fps)), before = mean(i - Math.floor(6 * fps), i - Math.floor(0.3 * fps));
+    const sc = (after / (before + peak * 0.02)) * (after / (peak || 1));
+    if (sc > best) { best = sc; bi = i; }
+  }
+  let di = bi, bo = -1;
+  for (let i = Math.max(1, bi - Math.floor(0.5 * fps)); i < Math.min(n, bi + Math.floor(0.5 * fps)); i++) { const o = E[i] - E[i - 1]; if (o > bo) { bo = o; di = i; } }
+  const O = new Float32Array(n); for (let i = 1; i < n; i++) O[i] = Math.max(0, E[i] - E[i - 1]);
+  const lo = Math.max(1, di - Math.floor(12 * fps)), hi = Math.min(n, di + Math.floor(20 * fps));
+  const minLag = Math.floor(fps * 60 / 210), maxLag = Math.ceil(fps * 60 / 60);
+  const R = []; for (let L = minLag; L <= maxLag; L++) { let t = 0; for (let i = lo; i + L < hi; i++) t += O[i] * O[i + L]; R[L] = t; }
+  let bl = minLag; for (let L = minLag; L <= maxLag; L++) if (R[L] > R[bl]) bl = L;
+  let lag = bl; if (bl > minLag && bl < maxLag) { const y0 = R[bl - 1], y1 = R[bl], y2 = R[bl + 1], den = y0 - 2 * y1 + y2; if (den) lag = bl + 0.5 * (y0 - y2) / den; }
+  let period = lag / fps; while (60 / period < 90) period /= 2; while (60 / period >= 210) period *= 2;
+  return {drop: di / fps, period, auto: true};
+}
+async function lumAnalyzeSaved(blob, name) {
+  try { const r = await lumAnalyze(blob); r.name = name; localStorage.setItem("danstagram_lum_sync", JSON.stringify(r)); return r; }
+  catch (e) { return null; }
+}
 function playAuraMythic(a, done) {
+  const T = 26200;
+  const sync = lumMusicHas && lumMusicOn() ? lumSyncGet() : null;
+  let k = 1, start = 0;
+  if (sync) {
+    const d = sync.drop;
+    if (d * 1000 >= T) start = d - T / 1000;
+    else if (d >= 8) k = d * 1000 / T;
+  }
+  const music = lumMusicHas && lumMusicOn();
+  const t0 = performance.now();
+  const clock = () => (lumAudio && !lumAudio.paused && lumAudio.currentTime > start + 0.05) ? lumAudio.currentTime : start + (performance.now() - t0) / 1000;
+  const events = [];
+  const sched = (ms, fn) => { if (sync) events.push({at: start + ms / 1000, fn}); else setTimeout(fn, ms); };
+  const snap = ms => { if (!sync) return ms; const st = start + ms / 1000; const b = sync.drop + Math.round((st - sync.drop) / sync.period) * sync.period; return Math.max(0, (b - start) * 1000); };
   const sc = document.createElement("div"); sc.id = "auraMythic";
   const stars = [];
-  for (let k = 0; k < 90; k++) {
+  for (let q = 0; q < 90; q++) {
     const p = document.createElement("div"); p.className = "amStar";
     const ang = Math.random() * 6.283, dist = 300 + Math.random() * 700;
     p.style.transform = "translate(" + Math.cos(ang) * dist + "px," + Math.sin(ang) * dist + "px)";
     sc.appendChild(p); stars.push(p);
   }
   const lines = ["THE ABSOLUTE RADIANCE", "WELL. YOU FINALLY REACHED ME.", "NOW, DON'T BE AFRAID OF THE DARK.", "AS LONG AS YOU'RE WITH ME…"];
-  const texts = lines.map((L, k) => { const t = document.createElement("div"); t.className = "amText"; t.style.top = "auto"; t.style.bottom = "9%"; t.textContent = L; if (k === 0) { t.style.fontSize = "46px"; t.style.color = "#ffffff"; t.style.textShadow = "0 0 18px #67e8f9"; } return t; });
+  const texts = lines.map((L, q) => { const t = document.createElement("div"); t.className = "amText"; t.style.top = "auto"; t.style.bottom = "9%"; t.textContent = L; if (q === 0) { t.style.fontSize = "46px"; t.style.color = "#ffffff"; t.style.textShadow = "0 0 18px #67e8f9"; } return t; });
   const beam = document.createElement("div"); beam.className = "amBeam";
   const flash = document.createElement("div"); flash.className = "amFlash";
   sc.append(...texts, beam, flash);
   document.body.appendChild(sc);
   try {
     const AC = window.AudioContext || window.webkitAudioContext;
-    lumMusicStart(true);
-    if (AC && !(lumMusicHas && lumMusicOn())) {
+    if (music) lumMusicStart(true, start);
+    else if (AC) {
       const ac = auraBeep.ac || (auraBeep.ac = new AC()); const t = ac.currentTime;
       const o = ac.createOscillator(), g = ac.createGain();
       o.type = "sine"; o.frequency.setValueAtTime(55, t); o.frequency.exponentialRampToValueAtTime(1400, t + 22.2);
@@ -1698,18 +1752,36 @@ function playAuraMythic(a, done) {
       o.connect(g).connect(ac.destination); o.start(t); o.stop(t + 22.6);
     }
   } catch (e) {}
-  stars.forEach(p => { p.style.transitionDuration = "20s"; });
+  stars.forEach(p => { p.style.transitionDuration = (20 * k) + "s"; });
   setTimeout(() => { stars.forEach(p => { p.style.transform = "translate(0,0) scale(.5)"; }); }, 300);
-  texts.forEach((t, k) => {
-    setTimeout(() => { t.style.opacity = 1; }, 300 + k * 5200);
-    setTimeout(() => { t.style.opacity = 0; }, 300 + k * 5200 + 4500);
+  texts.forEach((t, q) => {
+    sched(snap(k * (300 + q * 5200)), () => { t.style.opacity = 1; });
+    sched(snap(k * (300 + q * 5200 + 4500)), () => { t.style.opacity = 0; });
   });
-  setTimeout(() => { beam.style.opacity = 1; }, 21000);
-  setTimeout(() => { beam.style.transform = "scaleX(400)"; }, 21300);
-  setTimeout(() => { flash.style.opacity = 1; }, 22000);
-  setTimeout(() => { sc.remove(); playAuraCutscene(a, done); }, 22600);
+  sched(snap(k * 21000), () => { beam.style.opacity = 1; });
+  sched(snap(k * 21300), () => { beam.style.transform = "scaleX(400)"; });
+  sched(k * 22000, () => { flash.style.opacity = 1; });
+  const base = k * 22600;
+  sched(base, () => { sc.remove(); playAuraCutscene(a, done, {pre: T - base, music, sched: sync ? (ms, fn) => sched(base + ms, fn) : null}); });
+  if (sync) {
+    let lastBeat = null;
+    const loop = () => {
+      const now = clock();
+      for (let q = 0; q < events.length; q++) if (!events[q].done && now >= events[q].at) { events[q].done = true; try { events[q].fn(); } catch (e) {} }
+      const scene = document.getElementById("auraMythic") || document.getElementById("legendScene");
+      const beat = Math.floor((now - sync.drop) / sync.period + 0.001);
+      if (scene && beat !== lastBeat) {
+        lastBeat = beat;
+        const strong = beat >= 0 || ((beat % 4) + 4) % 4 === 0;
+        if (strong) { scene.classList.remove("beat"); void scene.offsetWidth; scene.classList.add("beat"); setTimeout(() => scene.classList.remove("beat"), 140); }
+      }
+      if (scene || events.some(x => !x.done)) requestAnimationFrame(loop);
+    };
+    requestAnimationFrame(loop);
+  }
 }
-function playAuraCutscene(a, done) {
+function playAuraCutscene(a, done, opt) {
+  opt = opt || {};
   const huge = a.n >= 25000;
   const scene = document.createElement("div"); scene.id = "legendScene";
   const roll = document.createElement("div"); roll.className = "lgRoll";
@@ -1744,9 +1816,9 @@ function playAuraCutscene(a, done) {
     if (i < (huge ? 44 : 28)) roller.t = setTimeout(roller, delay);
   };
   scene.classList.add("shake"); roller();
-  const pre = huge ? 3600 : 2500;
-  setTimeout(() => { try { legendFanfare(); } catch (e) {} }, pre - 2500);
-  setTimeout(() => {
+  const pre = opt.pre || (huge ? 3600 : 2500);
+  if (!opt.music) setTimeout(() => { try { legendFanfare(); } catch (e) {} }, Math.max(0, pre - 2500));
+  (opt.sched || ((ms, fn) => setTimeout(fn, ms)))(pre, () => {
     if (warn) warn.remove();
     scene.classList.remove("shake");
     [flash, rays, orb, title, sub, hint].forEach(x => x.classList.add("go"));
@@ -1758,11 +1830,11 @@ function playAuraCutscene(a, done) {
       p.style.animationDelay = (Math.random() * 0.4) + "s";
       scene.appendChild(p); requestAnimationFrame(() => p.classList.add("go"));
     }
-  }, pre);
+  });
   let closed = false;
   const close = () => { if (closed) return; closed = true; clearTimeout(roller.t); scene.remove(); done(); };
   scene.addEventListener("click", close);
-  setTimeout(close, pre + (huge ? 7000 : 5500));
+  setTimeout(close, pre + (opt.music ? 14000 : huge ? 7000 : 5500) + 300);
 }
 async function auraAnnounce(a) {
   try { requireConfig(); } catch (e) { return; }
@@ -1875,6 +1947,10 @@ function renderAuraRoll() {
   html += '<div class="card socialcard" style="margin-top:14px"><h3 style="margin:0 0 8px">\u{1F3B5} Luminosity music</h3>'
     + '<div class="muted small" style="margin-bottom:8px">Pick a song file from your computer (like an MP3 you own). It starts when the Luminosity cutscene begins, and keeps playing while Luminosity is equipped. It is saved only on this device, and only you hear it.</div>'
     + '<div style="margin-bottom:8px">Song: <b>' + (lumName ? safeText(lumName) : 'none picked') + '</b></div>'
+    + (lumName ? (() => { const sy = lumSyncGet(); return sy
+        ? '<div style="margin-bottom:8px">\u{1F3AF} Synced: the big reveal hits the drop at <b>' + lumFmt(sy.drop) + '</b> · beat <b>' + Math.round(60 / sy.period) + ' BPM</b>' + (sy.auto ? ' <span class="muted small">(found automatically)</span>' : ' <span class="muted small">(set by you)</span>') + '</div>'
+          + '<div class="muted small" style="margin-bottom:8px">Wrong spot? Type when the drop happens (like 1:23.5): <input id="lumDropIn" style="width:80px" value="' + lumFmt(sy.drop) + '"> <button class="btn mini secondary" type="button" id="lumDropSet">Set</button> <button class="btn mini secondary" type="button" id="lumReAuto">Find again</button></div>'
+        : '<div class="muted small" style="margin-bottom:8px">Not synced yet. <button class="btn mini secondary" type="button" id="lumReAuto">Find the drop</button></div>'; })() : '')
     + '<div class="aurabtns" style="justify-content:flex-start;margin-top:0"><button class="btn mini" type="button" id="lumPick">Pick song file</button>'
     + (lumName ? '<button class="btn mini secondary" type="button" id="lumOnOff">Music: ' + (lumMusicOn() ? 'On' : 'Off') + '</button><button class="btn mini secondary" type="button" id="lumRemove">Remove song</button>' : '')
     + '</div><input type="file" id="lumFile" accept="audio/*" style="display:none"></div>';
@@ -1903,11 +1979,28 @@ function renderAuraRoll() {
     try { await lumDbSet(f); } catch (e) { return showToast("Couldn't save the song: " + e.message); }
     localStorage.setItem("danstagram_lum_music_name", f.name.slice(0, 80));
     lumMusicReset(); lumMusicHas = true; await lumMusicLoad(); lumMusicSync();
-    showToast("\u{1F3B5} Song saved! It plays with Luminosity.");
+    localStorage.removeItem("danstagram_lum_sync");
+    showToast("\u{1F3A7} Listening to the song to find the beat and the drop...", 6000);
+    const r = await lumAnalyzeSaved(f, f.name);
+    showToast(r ? "\u{1F3B5} Song saved! Drop found at " + lumFmt(r.drop) + ", beat " + Math.round(60 / r.period) + " BPM. The cutscene is synced!" : "\u{1F3B5} Song saved! (Couldn't find the drop, so it just plays along.)", 7000);
     renderFeed();
   };
   if ($("lumOnOff")) $("lumOnOff").onclick = () => { localStorage.setItem("danstagram_lum_music_on", lumMusicOn() ? "0" : "1"); if (!lumMusicOn() && lumAudio) lumAudio.pause(); lumMusicSync(); renderFeed(); };
-  if ($("lumRemove")) $("lumRemove").onclick = async () => { try { await lumDbSet(null); } catch (e) {} localStorage.removeItem("danstagram_lum_music_name"); lumMusicReset(); lumMusicHas = false; renderFeed(); };
+  if ($("lumDropSet")) $("lumDropSet").onclick = () => {
+    const v = String($("lumDropIn").value).trim(); const m = v.match(/^(?:(\d+):)?(\d+(?:\.\d+)?)$/);
+    const sy = lumSyncGet(); if (!m || !sy) return showToast("Type it like 1:23.5 or 83.5");
+    const t = (Number(m[1]) || 0) * 60 + Number(m[2]);
+    sy.drop = t; sy.auto = false; localStorage.setItem("danstagram_lum_sync", JSON.stringify(sy));
+    showToast("\u{1F3AF} Drop set to " + lumFmt(t) + "!"); renderFeed();
+  };
+  if ($("lumReAuto")) $("lumReAuto").onclick = async () => {
+    const blob = await lumDbGet(); if (!blob) return;
+    showToast("\u{1F3A7} Listening to the song...", 5000);
+    const r = await lumAnalyzeSaved(blob, localStorage.getItem("danstagram_lum_music_name") || "");
+    showToast(r ? "\u{1F3AF} Drop found at " + lumFmt(r.drop) + ", beat " + Math.round(60 / r.period) + " BPM!" : "Couldn't read that song file.", 6000);
+    renderFeed();
+  };
+  if ($("lumRemove")) $("lumRemove").onclick = async () => { localStorage.removeItem("danstagram_lum_sync"); try { await lumDbSet(null); } catch (e) {} localStorage.removeItem("danstagram_lum_music_name"); lumMusicReset(); lumMusicHas = false; renderFeed(); };
   $("feed").querySelectorAll("[data-potuse]").forEach(b => b.onclick = () => {
     if (auraBusy) return;
     const t = b.dataset.potuse, p = potionInfo(t); if (!p) return;
@@ -5199,7 +5292,7 @@ async function deleteComment(postId, key) {
 }
 
 // DANSTAGRAM UPDATES ----
-const DAN_BUILD = 202612191142;
+const DAN_BUILD = 202612191147;
 const DAN_VARIANT = "public";
 const DAN_UPDATE_DIR = "danstagram";
 var danOutdated = null;

@@ -215,6 +215,9 @@ html{background:var(--bg)}body{background:transparent}#cosCanvas{position:fixed;
 .amGlyph .gIn{transform-origin:50% 50%;animation:am4spinb 25s linear infinite}
 .amFall{position:absolute;top:-60%;pointer-events:none;z-index:2;background:linear-gradient(#ffffff00,#e0f7ff,#ffffff);box-shadow:0 0 12px #67e8f9;border-radius:3px;animation:amFall linear forwards}
 @keyframes amFall{from{transform:translateY(0);opacity:1}to{transform:translateY(190vh);opacity:.2}}
+.amText .amCh{display:inline-block;white-space:pre;opacity:0;filter:blur(8px);transform:translateY(-10px) scale(1.6)}
+.amText.go .amCh{animation:amCh .6s cubic-bezier(.2,.8,.3,1) forwards;animation-delay:calc(var(--i) * 60ms)}
+@keyframes amCh{0%{opacity:0;filter:blur(8px) brightness(3);transform:translateY(-10px) scale(1.6)}60%{opacity:1;filter:blur(0) brightness(2)}100%{opacity:1;filter:blur(0) brightness(1);transform:none}}
 .lgWarn{position:absolute;top:18%;left:0;right:0;text-align:center;color:#fff;font-weight:900;font-size:22px;letter-spacing:3px;z-index:3;animation:lgBlink .4s steps(2) infinite}
 @keyframes lgBlink{50%{opacity:.2}}
 </style>
@@ -1822,7 +1825,7 @@ function playAuraMythic(a, done) {
     sc.appendChild(p); stars.push(p);
   }
   const lines = ["THE ABSOLUTE RADIANCE", "WELL. YOU FINALLY REACHED ME.", "NOW, DON'T BE AFRAID OF THE DARK.", "AS LONG AS YOU'RE WITH ME…"];
-  const texts = lines.map((L, q) => { const t = document.createElement("div"); t.className = "amText"; t.style.top = "auto"; t.style.bottom = "9%"; t.textContent = L; if (q === 0) { t.style.fontSize = "46px"; t.style.color = "#ffffff"; t.style.textShadow = "0 0 18px #67e8f9"; } return t; });
+  const texts = lines.map((L, q) => { const t = document.createElement("div"); t.className = "amText"; t.style.top = "auto"; t.style.bottom = "9%"; [...L].forEach((ch, ci) => { const sp = document.createElement("span"); sp.className = "amCh"; sp.textContent = ch; sp.style.setProperty("--i", ci); t.appendChild(sp); }); if (q === 0) { t.style.fontSize = "46px"; t.style.color = "#ffffff"; t.style.textShadow = "0 0 18px #67e8f9"; } return t; });
   const beam = document.createElement("div"); beam.className = "amBeam";
   const flash = document.createElement("div"); flash.className = "amFlash";
   const glyph = lumGlyph(Math.min(560, Math.min(innerWidth, innerHeight) * 0.85));
@@ -1845,7 +1848,7 @@ function playAuraMythic(a, done) {
   stars.forEach(p => { p.style.transitionDuration = (20 * k) + "s"; });
   setTimeout(() => { stars.forEach(p => { p.style.transform = "translate(0,0) scale(.5)"; }); }, 300);
   texts.forEach((t, q) => {
-    sched(snap(k * (300 + q * 5200)), () => { t.style.opacity = 1; });
+    sched(snap(k * (300 + q * 5200)), () => { t.style.opacity = 1; t.classList.add("go"); });
     sched(snap(k * (300 + q * 5200 + 4500)), () => { t.style.opacity = 0; });
   });
   sched(snap(k * 21000), () => { beam.style.opacity = 1; });
@@ -5387,7 +5390,7 @@ async function deleteComment(postId, key) {
 }
 
 // DANSTAGRAM UPDATES ----
-const DAN_BUILD = 202612191223;
+const DAN_BUILD = 202612191225;
 const DAN_VARIANT = "public";
 const DAN_UPDATE_DIR = "danstagram";
 var danOutdated = null;

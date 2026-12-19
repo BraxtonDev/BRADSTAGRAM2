@@ -1315,6 +1315,20 @@ function _q7(str) {
   h2 = Math.imul(h2 ^ (h2 >>> 16), 2246822507) ^ Math.imul(h1 ^ (h1 >>> 13), 3266489909);
   return (4294967296 * (2097151 & h2) + (h1 >>> 0)).toString(36);
 }
+function potionInfo(t) {
+  return ({
+    lucky:{name:"Lucky Potion", icon:"\u{1F340}", m:2, rolls:10, price:25, c:"#22c55e"},
+    fortune:{name:"Fortune Potion", icon:"\u{1F52E}", m:10, rolls:5, price:250, c:"#a855f7"},
+    heavenly:{name:"Heavenly Potion", icon:"\u{1F47C}", m:100, rolls:3, price:2500, c:"#fde047"},
+    godly:{name:"Godly Potion", icon:"\u{1F30C}", m:200000, rolls:1, price:100000, c:"#67e8f9"}
+  })[t] || null;
+}
+function potionTypes() { return ["lucky", "fortune", "heavenly", "godly"]; }
+function potionMine(t) {
+  const w = _l0();
+  return w.owned.filter(x => x.startsWith("potion:" + t + ":") && !w.credited["u:" + x.slice(x.lastIndexOf(":") + 1)]);
+}
+function potionCount(t) { return DAN_SHOP_ON ? potionMine(t).length : Infinity; }
 function _k2(w) {
   const body = [_z9, guestId, w.earned, w.spent, [...w.owned].sort().join(","), w.day || "", w.dayEarned || 0, Object.keys(w.credited).sort().join(",")].join("|");
   return _q7(body) + _q7(body.split("").reverse().join(""));
@@ -1325,6 +1339,7 @@ function _m3(owned) {
   for (const item of owned) {
     if (item === "vip") { total += VIP_PRICE; continue; }
     if (item === "mvp") { total += MVP_PRICE; continue; }
+    if (item.startsWith("potion:")) { const pp = item.split(":"); const pi = potionInfo(pp[1]); if (!pi || pp.length !== 3 || !pp[2]) return -1; total += pi.price; continue; }
     const i = item.indexOf(":"); const key = item.slice(0, i), v = item.slice(i + 1);
     const opt = COS_OPTIONS.find(o => o.key === key);
     const val = opt && opt.values.find(([x]) => String(x) === v);
@@ -1438,7 +1453,7 @@ function _r1() {
     }
     (Array.isArray(p.comments) ? p.comments : []).forEach(c => { if (c && c.authorId === guestId) give("c:" + p.id + ":" + (c.id || c.createdAt), 1); });
   }
-  for (const [k, t] of Object.entries(w.credited)) if (!k.startsWith("a:") && now - Number(t) > 60 * 86400000) delete w.credited[k];
+  for (const [k, t] of Object.entries(w.credited)) if (!k.startsWith("a:") && !k.startsWith("u:") && now - Number(t) > 60 * 86400000) delete w.credited[k];
   if (gained) { w.earned += gained; _s6(w); showToast(`+${gained} 🔷 Eel Coins!`); }
   else _s6(w);
 }
@@ -1550,8 +1565,8 @@ const AURA_COOLDOWN = 3200;
 const AURA_FEED = "database/aurafeed.json";
 var auraBusy = false, auraAuto = false, auraLast = null;
 function auraToday() { return new Date().toISOString().slice(0, 10); }
-function auraSig(st) { return _q7([_z9, "aura", guestId, st.rolls, st.lastAt, st.lastDaily, st.equipped, Object.keys(st.counts).sort().map(k => k + ":" + st.counts[k]).join(",")].join("|")); }
-function auraFresh() { return {rolls:0, lastAt:0, lastDaily:"", equipped:"", counts:{}}; }
+function auraSig(st) { return _q7([_z9, "aura", guestId, st.rolls, st.lastAt, st.lastDaily, st.equipped, Object.keys(st.counts).sort().map(k => k + ":" + st.counts[k]).join(",")].concat(st.potM ? ["pot", st.potM, st.potLeft] : []).join("|")); }
+function auraFresh() { return {rolls:0, lastAt:0, lastDaily:"", equipped:"", counts:{}, potM:0, potLeft:0}; }
 function auraLoad() {
   let st; try { st = JSON.parse(localStorage.getItem(AURA_KEY) || "null"); } catch (e) { st = null; }
   if (!st || typeof st !== "object") return auraFresh();
@@ -1742,8 +1757,10 @@ function auraRoll() {
   const today = auraToday();
   const daily = st.lastDaily !== today;
   const tenth = (st.rolls + 1) % 10 === 0;
-  const luck = (daily ? 5 : 1) * (tenth ? 2 : 1);
+  const potM = st.potM > 0 && st.potLeft > 0 ? st.potM : 1;
+  const luck = (daily ? 5 : 1) * (tenth ? 2 : 1) * potM;
   const a = auraPick(luck);
+  if (potM > 1) { st.potLeft -= 1; if (st.potLeft <= 0) { st.potM = 0; st.potLeft = 0; } }
   const first = !st.counts[a.id];
   st.rolls += 1; st.lastAt = now;
   if (daily) st.lastDaily = today;
@@ -1795,6 +1812,13 @@ function renderAuraRoll() {
     + '<button class="btn ' + (auraAuto ? "" : "secondary") + '" type="button" id="auraAutoBtn">Auto Roll: ' + (auraAuto ? "ON" : "Off") + '</button></div>'
     + (DAN_SHOP_ON ? '<div class="muted small" style="margin-top:8px">Find a new aura for the first time to earn Eel Coins. Rarer = more coins!</div>' : '')
     + '</div>';
+  html += '<div class="card socialcard" style="margin-top:14px"><h3 style="margin:0 0 8px">\u{1F9EA} Potions</h3>'
+    + (st.potM > 0 && st.potLeft > 0 ? '<div style="margin-bottom:8px"><b>Active: ×' + st.potM.toLocaleString() + ' luck</b> for ' + st.potLeft + ' more roll' + (st.potLeft === 1 ? '' : 's') + '</div>' : '')
+    + potionTypes().map(t => { const p = potionInfo(t); const cnt = potionCount(t);
+      return '<div class="danrow"><div class="pt"><strong style="color:' + p.c + '">' + p.icon + ' ' + p.name + '</strong><div class="muted small">×' + p.m.toLocaleString() + ' luck for ' + p.rolls + ' roll' + (p.rolls === 1 ? '' : 's') + ' · you have ' + (cnt === Infinity ? '∞' : cnt) + '</div></div>'
+        + '<button class="btn mini' + (cnt ? '' : ' secondary') + '" type="button" data-potuse="' + t + '"' + (cnt ? '' : ' disabled style="opacity:.5"') + '>Use</button></div>'; }).join("")
+    + (DAN_SHOP_ON ? '<div class="muted small" style="margin-top:6px">Buy potions in the \u{1F537} Eel Shop. Potion luck stacks with your daily and every-10th-roll luck!</div>' : '<div class="muted small" style="margin-top:6px">Potions are free in your version. Luck stacks with your daily and every-10th-roll luck!</div>')
+    + '</div>';
   html += '<div class="card socialcard" style="margin-top:14px"><h3 style="margin:0 0 8px">Equipped aura</h3>'
     + (eq ? '<div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap"><span style="font-weight:900;font-size:20px;color:' + eq.c + ';text-shadow:0 0 10px ' + eq.c + '"' + (eq.rainbow ? ' class="auraRainbow"' : '') + '>' + safeText(eq.name) + '</span><span class="muted">' + auraOdds(eq) + ' · glows around your profile pic for everyone</span><button class="btn secondary mini" type="button" id="auraUnequip">Take off</button></div>'
           : '<div class="muted">No aura equipped. Roll to get one!</div>')
@@ -1812,6 +1836,21 @@ function renderAuraRoll() {
   $("auraRollBtn").onclick = () => { auraRoll(); const b = $("auraRollBtn"); if (b) b.disabled = true; };
   $("auraAutoBtn").onclick = () => { auraAuto = !auraAuto; renderFeed(); if (auraAuto) auraRoll(); };
   if ($("auraUnequip")) $("auraUnequip").onclick = () => { const x = auraLoad(); x.equipped = ""; auraSave(x); applyCosmetics(); cosQueueSync(); renderFeed(); };
+  $("feed").querySelectorAll("[data-potuse]").forEach(b => b.onclick = () => {
+    if (auraBusy) return;
+    const t = b.dataset.potuse, p = potionInfo(t); if (!p) return;
+    const x = auraLoad();
+    if (x.potM > 0 && x.potLeft > 0) return showToast("You already have a potion going. Finish its rolls first!");
+    if (DAN_SHOP_ON) {
+      const mine = potionMine(t); if (!mine.length) return showToast("You don't have any of those. Buy some in the Eel Shop!");
+      const w = _l0(); const id = mine[0].slice(mine[0].lastIndexOf(":") + 1);
+      w.credited["u:" + id] = Date.now(); _s6(w);
+    }
+    x.potM = p.m; x.potLeft = p.rolls; auraSave(x);
+    auraBeep(500, 0.12); setTimeout(() => auraBeep(1000, 0.3), 120);
+    showToast(p.icon + " " + p.name + " used! ×" + p.m.toLocaleString() + " luck for your next " + (p.rolls === 1 ? "roll" : p.rolls + " rolls") + "!", 5000);
+    renderFeed();
+  });
   $("feed").querySelectorAll("[data-auraeq]").forEach(b => b.onclick = () => {
     const x = auraLoad(); if (!x.counts[b.dataset.auraeq]) return;
     x.equipped = b.dataset.auraeq; auraSave(x); applyCosmetics(); cosQueueSync(); renderFeed();
@@ -1848,6 +1887,11 @@ function renderDanShop() {
     + '<div class="pt"><strong style="color:#ffd700;font-size:17px">🌟 Legend Star</strong><div class="muted small">A glowing gold star frame with its own epic unlock cutscene. <b style="color:#ffd700">Only 10 will ever exist.</b> <span id="legendCount">Checking how many are left…</span></div></div>'
     + (legendMine ? '<span class="muted small">Owned ✓</span>' : '<button class="btn mini" type="button" id="danLegendBuy"' + (bal < LEGEND_PRICE ? ' disabled style="opacity:.5"' : '') + '>' + LEGEND_PRICE + ' 🔷</button>')
     + '</div></div>';
+  html += '<div class="card socialcard" style="margin-top:14px"><h3 style="margin:0 0 6px">\u{1F9EA} Lucky Potions</h3><div class="muted small" style="margin-bottom:6px">Boost your luck in \u{1F3B2} Aura Roll. Use them from the Aura Roll tab.</div>'
+    + potionTypes().map(t => { const p = potionInfo(t); const cnt = potionCount(t);
+      return '<div class="danrow"><div class="danswatch" style="font-size:22px;display:flex;align-items:center;justify-content:center;box-shadow:0 0 12px ' + p.c + '">' + p.icon + '</div><div class="pt"><strong style="color:' + p.c + '">' + p.name + '</strong><div class="muted small">×' + p.m.toLocaleString() + ' luck for ' + p.rolls + ' roll' + (p.rolls === 1 ? '' : 's') + ' · you have ' + cnt + '</div></div>'
+        + '<button class="btn mini" type="button" data-potbuy="' + t + '"' + (bal < p.price ? ' disabled style="opacity:.5"' : '') + '>' + p.price.toLocaleString() + ' \u{1F537}</button></div>'; }).join("")
+    + '</div>';
   for (const o of groups) {
     const items = o.values.filter(([v]) => cosPrice(o.key, v) > 0 && !isVipItem(o.key, v) && !(o.key === "badge" && v === "bluestar") && !(o.key === "frame" && v === "legend"));
     if (!items.length) continue;
@@ -1873,6 +1917,15 @@ function renderDanShop() {
     showToast("👑 You're VIP! Gold name, crown and gold frame are on. You can rename the app in ✨ My Style.");
     renderFeed();
   };
+  $("feed").querySelectorAll("[data-potbuy]").forEach(b => b.onclick = () => {
+    const p = potionInfo(b.dataset.potbuy); if (!p) return;
+    const w = _l0();
+    if (w.earned - w.spent < p.price) return showToast("Not enough \u{1F537} yet. " + p.name + " costs " + p.price.toLocaleString() + " \u{1F537}.");
+    w.spent += p.price; w.owned.push("potion:" + b.dataset.potbuy + ":" + Date.now().toString(36) + Math.floor(Math.random() * 1e6).toString(36)); _s6(w);
+    updateBlueChip();
+    showToast(p.icon + " You bought a " + p.name + "! Use it in the \u{1F3B2} Aura Roll tab.", 5000);
+    renderFeed();
+  });
   if ($("danMvpBuy")) $("danMvpBuy").onclick = () => {
     const w = _l0();
     if (w.earned - w.spent < MVP_PRICE) return showToast("Not enough 🔷 yet. MVP costs " + MVP_PRICE + " 🔷.");
@@ -1916,7 +1969,7 @@ function renderDanShop() {
 }
 $("blueChip").addEventListener("click", () => { state.rewardsTab = "danshop"; setView("rewards", guestId); });
 setTimeout(updateBlueChip, 0);
-function _t9() { return _q7([_v4, _l0, _k2, _m3, _r1, _s6, _q7].map(f => String(f)).join("")) === "2cid6tj28et"; }
+function _t9() { return _q7([_v4, _l0, _k2, _m3, _r1, _s6, _q7].map(f => String(f)).join("")) === "prtome1p5b"; }
 // CALENDAR ----
 // Your calendar is saved only in this browser (not on GitHub), so it's private to you.
 const CAL_KEY = "danstagram_calendar";
@@ -5074,7 +5127,7 @@ async function deleteComment(postId, key) {
 }
 
 // DANSTAGRAM UPDATES ----
-const DAN_BUILD = 202612191058;
+const DAN_BUILD = 202612191118;
 const DAN_VARIANT = "public";
 const DAN_UPDATE_DIR = "danstagram";
 var danOutdated = null;

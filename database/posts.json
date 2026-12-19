@@ -38,7 +38,16 @@
     "createdAt": "2026-12-19T03:42:09.886Z",
     "expiresAt": "2027-01-03T03:42:09.886Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_a803749d-82a3-4336-82f7-62e648811f35",
+        "authorId": "guest_c597ab9d-368f-4c8f-92ef-56ad175d9f27",
+        "authorName": "odd 4",
+        "text": "not how that works but ok",
+        "createdAt": "2026-12-19T07:04:37.477Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_10912b04-08ed-46f4-8ec9-e9d8d59e23c7",

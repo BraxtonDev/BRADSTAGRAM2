@@ -1522,21 +1522,24 @@ function playLegendCutscene() {
   setTimeout(() => { if (document.body.contains(scene)) close(); }, 8000);
 }
 var AURAS = [
-  {id:"puddle", name:"Puddle", n:2, c:"#9ca3af", c2:"#e5e7eb"},
-  {id:"seaweed", name:"Seaweed", n:4, c:"#22c55e", c2:"#86efac"},
+  {id:"puddle", name:"Dust", n:2, c:"#9ca3af", c2:"#e5e7eb"},
+  {id:"seaweed", name:"Clover", n:4, c:"#22c55e", c2:"#86efac"},
   {id:"bubble", name:"Bubble", n:6, c:"#7dd3fc", c2:"#e0f2fe"},
-  {id:"sandy", name:"Sandy", n:9, c:"#fbbf24", c2:"#fde68a"},
-  {id:"coral", name:"Coral", n:16, c:"#fb7185", c2:"#fecdd3"},
-  {id:"tidal", name:"Tidal", n:32, c:"#0ea5e9", c2:"#7dd3fc"},
+  {id:"sandy", name:"Sunny", n:9, c:"#fbbf24", c2:"#fde68a"},
+  {id:"coral", name:"Blossom", n:16, c:"#fb7185", c2:"#fecdd3"},
+  {id:"tidal", name:"Wind", n:32, c:"#0ea5e9", c2:"#7dd3fc"},
   {id:"pearl", name:"Pearl", n:64, c:"#f5f5f4", c2:"#f9a8d4"},
-  {id:"jelly", name:"Jellyfish", n:128, c:"#e879f9", c2:"#a78bfa"},
+  {id:"jelly", name:"Neon", n:128, c:"#e879f9", c2:"#a78bfa"},
   {id:"eel", name:"Electric Eel", n:256, c:"#facc15", c2:"#38bdf8"},
-  {id:"shark", name:"Shark", n:512, c:"#94a3b8", c2:"#38bdf8"},
-  {id:"abyss", name:"Abyss", n:1000, c:"#8b5cf6", c2:"#c4b5fd"},
-  {id:"gold", name:"Sunken Gold", n:2500, c:"#f59e0b", c2:"#fef3c7"},
-  {id:"kraken", name:"Kraken", n:5000, c:"#c026d3", c2:"#22d3ee"},
-  {id:"aurora", name:"Aurora Tide", n:10000, c:"#34d399", c2:"#818cf8", rainbow:true},
-  {id:"leviathan", name:"Leviathan", n:25000, c:"#06b6d4", c2:"#f0abfc"},
+  {id:"frost", name:"Frost", n:300, c:"#bae6fd", c2:"#e0f2fe"},
+  {id:"shark", name:"Steel", n:512, c:"#94a3b8", c2:"#38bdf8"},
+  {id:"abyss", name:"Void", n:1000, c:"#8b5cf6", c2:"#c4b5fd"},
+  {id:"gold", name:"Golden Crown", n:2500, c:"#f59e0b", c2:"#fef3c7"},
+  {id:"kraken", name:"Inferno", n:5000, c:"#ef4444", c2:"#f97316"},
+  {id:"glitch", name:"Glitch", n:7777, c:"#22ff88", c2:"#ff2bd6"},
+  {id:"aurora", name:"Aurora", n:10000, c:"#34d399", c2:"#818cf8", rainbow:true},
+  {id:"leviathan", name:"Galaxy", n:25000, c:"#06b6d4", c2:"#f0abfc"},
+  {id:"dragon", name:"Dragon", n:50000, c:"#dc2626", c2:"#fbbf24"},
   {id:"eelgod", name:"Eel God", n:100000, c:"#fde047", c2:"#ec4899", rainbow:true},
   {id:"radiance", name:"Luminosity", n:1000000, c:"#e0f7ff", c2:"#67e8f9", mythic:true},
 ];
@@ -1620,8 +1623,8 @@ function playAuraMythic(a, done) {
     p.style.transform = "translate(" + Math.cos(ang) * dist + "px," + Math.sin(ang) * dist + "px)";
     sc.appendChild(p); stars.push(p);
   }
-  const t1 = document.createElement("div"); t1.className = "amText"; t1.style.top = "30%"; t1.textContent = "The ocean goes completely silent...";
-  const t2 = document.createElement("div"); t2.className = "amText"; t2.style.top = "66%"; t2.textContent = "Every light in the deep is coming to you.";
+  const t1 = document.createElement("div"); t1.className = "amText"; t1.style.top = "30%"; t1.textContent = "Everything goes completely silent...";
+  const t2 = document.createElement("div"); t2.className = "amText"; t2.style.top = "66%"; t2.textContent = "Every light in the universe is coming to you.";
   const beam = document.createElement("div"); beam.className = "amBeam";
   const flash = document.createElement("div"); flash.className = "amFlash";
   sc.append(t1, t2, beam, flash);
@@ -5068,7 +5071,7 @@ async function deleteComment(postId, key) {
 }
 
 // DANSTAGRAM UPDATES ----
-const DAN_BUILD = 202612191053;
+const DAN_BUILD = 202612191055;
 const DAN_VARIANT = "public";
 const DAN_UPDATE_DIR = "danstagram";
 var danOutdated = null;

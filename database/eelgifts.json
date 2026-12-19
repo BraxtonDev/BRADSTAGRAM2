@@ -1,6 +1,15 @@
 {
   "gifts": [
     {
+      "id": "gift_0c33fdaf-23b6-4318-bc5c-6ca5d566cfed",
+      "to": "guest_0d4b5f3a-bfdf-4e3b-a99a-229e480c6f95",
+      "toName": "✧ DanTheEel ✧",
+      "amount": 0,
+      "at": "2026-12-19T17:23:32.735Z",
+      "item": "godly",
+      "sig": "CM1JHpM3EE5S8/PWs1FOOHyUe0ZiBZJv5qgf28rCHMirB8cfUb2h/VnRJFKq7LuwuafIMqCM7rRMGxtBSx7aWQ=="
+    },
+    {
       "id": "gift_6d3762ee-2329-4c95-a26c-475abf0492af",
       "to": "guest_0d4b5f3a-bfdf-4e3b-a99a-229e480c6f95",
       "toName": "✧ DanTheEel ✧",

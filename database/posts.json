@@ -1778,6 +1778,14 @@
         "text": "uuuuuuuuuuuh your mom is weird",
         "createdAt": "2026-12-18T19:00:54.945Z",
         "likes": []
+      },
+      {
+        "id": "comment_475f28c0-20ab-4045-83e0-537f45508509",
+        "authorId": "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295",
+        "authorName": "Crinkle_Waffle2",
+        "text": "Yup",
+        "createdAt": "2026-12-19T19:03:55.229Z",
+        "likes": []
       }
     ]
   },

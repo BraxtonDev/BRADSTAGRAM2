@@ -181,6 +181,11 @@ html{background:var(--bg)}body{background:transparent}#cosCanvas{position:fixed;
 #auraRare{position:fixed;inset:0;z-index:2147483000;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#000d;animation:auraFade 2.8s ease forwards;pointer-events:none;text-align:center}
 #auraRare .auraName{font-size:54px}
 @keyframes auraFade{0%{opacity:0}8%{opacity:1}82%{opacity:1}100%{opacity:0}}
+#auraMythic{position:fixed;inset:0;z-index:2147483001;background:#000;overflow:hidden;cursor:pointer}
+#auraMythic .amStar{position:absolute;left:50%;top:50%;width:4px;height:4px;border-radius:50%;background:#fff;box-shadow:0 0 8px #67e8f9;transition:transform 3.2s cubic-bezier(.6,0,.9,.4),opacity 3.2s}
+#auraMythic .amText{position:absolute;left:0;right:0;text-align:center;color:#cffafe;font-weight:800;letter-spacing:4px;font-size:20px;opacity:0;transition:opacity 1s}
+#auraMythic .amBeam{position:absolute;left:50%;top:-10%;width:6px;height:120%;margin-left:-3px;background:linear-gradient(#fff0,#fff,#67e8f9,#fff0);opacity:0;transform:scaleX(1);transition:transform .9s ease-in,opacity .3s}
+#auraMythic .amFlash{position:absolute;inset:0;background:#fff;opacity:0;transition:opacity .5s}
 .lgWarn{position:absolute;top:18%;left:0;right:0;text-align:center;color:#fff;font-weight:900;font-size:22px;letter-spacing:3px;z-index:3;animation:lgBlink .4s steps(2) infinite}
 @keyframes lgBlink{50%{opacity:.2}}
 </style>
@@ -1533,6 +1538,7 @@ var AURAS = [
   {id:"aurora", name:"Aurora Tide", n:10000, c:"#34d399", c2:"#818cf8", rainbow:true},
   {id:"leviathan", name:"Leviathan", n:25000, c:"#06b6d4", c2:"#f0abfc"},
   {id:"eelgod", name:"Eel God", n:100000, c:"#fde047", c2:"#ec4899", rainbow:true},
+  {id:"radiance", name:"Luminosity", n:1000000, c:"#e0f7ff", c2:"#67e8f9", mythic:true},
 ];
 var AURA_BY = {};
 AURAS.forEach(a => { AURA_BY[a.id] = a; });
@@ -1604,6 +1610,39 @@ function playAuraRare(a, done) {
   document.body.appendChild(o);
   auraBeep(660, 0.25); setTimeout(() => auraBeep(990, 0.5), 140);
   setTimeout(() => { o.remove(); done(); }, 2800);
+}
+function playAuraMythic(a, done) {
+  const sc = document.createElement("div"); sc.id = "auraMythic";
+  const stars = [];
+  for (let k = 0; k < 90; k++) {
+    const p = document.createElement("div"); p.className = "amStar";
+    const ang = Math.random() * 6.283, dist = 300 + Math.random() * 700;
+    p.style.transform = "translate(" + Math.cos(ang) * dist + "px," + Math.sin(ang) * dist + "px)";
+    sc.appendChild(p); stars.push(p);
+  }
+  const t1 = document.createElement("div"); t1.className = "amText"; t1.style.top = "30%"; t1.textContent = "The ocean goes completely silent...";
+  const t2 = document.createElement("div"); t2.className = "amText"; t2.style.top = "66%"; t2.textContent = "Every light in the deep is coming to you.";
+  const beam = document.createElement("div"); beam.className = "amBeam";
+  const flash = document.createElement("div"); flash.className = "amFlash";
+  sc.append(t1, t2, beam, flash);
+  document.body.appendChild(sc);
+  try {
+    const AC = window.AudioContext || window.webkitAudioContext;
+    if (AC) {
+      const ac = auraBeep.ac || (auraBeep.ac = new AC()); const t = ac.currentTime;
+      const o = ac.createOscillator(), g = ac.createGain();
+      o.type = "sine"; o.frequency.setValueAtTime(60, t); o.frequency.exponentialRampToValueAtTime(1400, t + 5);
+      g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(0.12, t + 4.6); g.gain.exponentialRampToValueAtTime(0.0001, t + 5.3);
+      o.connect(g).connect(ac.destination); o.start(t); o.stop(t + 5.4);
+    }
+  } catch (e) {}
+  setTimeout(() => { t1.style.opacity = 1; }, 200);
+  setTimeout(() => { stars.forEach(p => { p.style.transform = "translate(0,0) scale(.5)"; }); }, 900);
+  setTimeout(() => { t2.style.opacity = 1; }, 1900);
+  setTimeout(() => { t1.style.opacity = 0; t2.style.opacity = 0; beam.style.opacity = 1; }, 3800);
+  setTimeout(() => { beam.style.transform = "scaleX(400)"; }, 4100);
+  setTimeout(() => { flash.style.opacity = 1; }, 4800);
+  setTimeout(() => { sc.remove(); playAuraCutscene(a, done); }, 5400);
 }
 function playAuraCutscene(a, done) {
   const huge = a.n >= 25000;
@@ -1727,7 +1766,8 @@ function auraRoll() {
   };
   if (tenth || daily) auraBeep(daily ? 880 : 740, 0.15);
   auraFlicker(a, () => {
-    if (a.n >= 1000) playAuraCutscene(a, finish);
+    if (a.mythic) playAuraMythic(a, finish);
+    else if (a.n >= 1000) playAuraCutscene(a, finish);
     else if (a.n >= 100) playAuraRare(a, finish);
     else { auraBeep(520 + Math.min(400, a.n * 6), 0.18); setTimeout(finish, 700); }
   });
@@ -5028,7 +5068,7 @@ async function deleteComment(postId, key) {
 }
 
 // DANSTAGRAM UPDATES ----
-const DAN_BUILD = 202612191050;
+const DAN_BUILD = 202612191053;
 const DAN_VARIANT = "public";
 const DAN_UPDATE_DIR = "danstagram";
 var danOutdated = null;

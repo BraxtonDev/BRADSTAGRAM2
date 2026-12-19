@@ -1075,6 +1075,9 @@ function cosUserCss(st, sels, k) {
   const status = st.lum ? "LUMINOUS" : st.mvp ? "MVP" : (st.vip ? "VIP" : "");
   if (badgeGlyph || status) css += `${after}{content:"${badgeGlyph ? " " + badgeGlyph : ""}${status ? " " + status : ""}";-webkit-text-fill-color:initial;color:initial}`;
   const afterCol = st.mvp ? "#4da3ff" : (st.vip ? "#ffd700" : (st.badge === "bluestar" ? "#4da3ff" : ""));
+  if (st.lum) {
+    css += `${nameSel}{font-family:"DanKings",serif !important;font-weight:400 !important;letter-spacing:.5px;color:#e0f7ff !important;-webkit-text-fill-color:#e0f7ff !important;background:none !important;animation:none !important;filter:drop-shadow(0 0 4px #67e8f9) drop-shadow(0 0 10px #22d3ee) !important}`;
+  }
   if (st.lum) css += `${after}{color:#e0f7ff;-webkit-text-fill-color:#e0f7ff;font-family:"DanKings",serif;font-weight:400;font-size:1em;letter-spacing:1px;text-shadow:0 0 6px #67e8f9,0 0 12px #22d3ee}`;
   else if (afterCol) css += `${after}{color:${afterCol};-webkit-text-fill-color:${afterCol};font-weight:900;font-size:.8em;letter-spacing:.5px;text-shadow:0 0 6px ${afterCol}99}`;
   if (st.frame && st.frame !== "none") {
@@ -5377,7 +5380,7 @@ async function deleteComment(postId, key) {
 }
 
 // DANSTAGRAM UPDATES ----
-const DAN_BUILD = 202612191216;
+const DAN_BUILD = 202612191218;
 const DAN_VARIANT = "public";
 const DAN_UPDATE_DIR = "danstagram";
 var danOutdated = null;

@@ -240,6 +240,18 @@ html{background:var(--bg)}body{background:transparent}#cosCanvas{position:fixed;
 #auraCustom .acHand{position:absolute;left:50%;bottom:50%;margin-left:-2px;width:4px;background:#e5e7eb;transform-origin:50% 100%;border-radius:2px;box-shadow:0 0 8px #f472b6}
 #auraCustom .acTick{position:absolute;left:50%;top:8px;width:3px;height:16px;margin-left:-1.5px;background:#e5e7eb;transform-origin:50% 142px}
 #auraCustom.acInvert{filter:invert(1) hue-rotate(180deg)}
+#auraCustom .acBurst{position:absolute;left:50%;top:45%;width:8px;height:8px;margin:-4px;border-radius:50%;animation:acBurst 1.6s cubic-bezier(.1,.8,.3,1) forwards}
+@keyframes acBurst{from{transform:translate(0,0);opacity:1}to{transform:translate(var(--dx),var(--dy));opacity:0}}
+#auraCustom .acStar{border-radius:50%;transition:width 4.5s ease-in,height 4.5s ease-in,background 4.5s,box-shadow 4.5s}
+#auraCustom .acSnow{position:absolute;top:-10px;border-radius:50%;background:#fff;animation:acSnow linear forwards}
+@keyframes acSnow{from{transform:translate(0,0)}to{transform:translate(var(--sx),110vh)}}
+#auraCustom .acCoin{position:absolute;top:-30px;width:22px;height:22px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff7cc,#facc15 45%,#a16207);box-shadow:0 0 8px #facc15;animation:acCoin linear forwards}
+@keyframes acCoin{from{transform:translateY(0) rotateY(0)}to{transform:translateY(115vh) rotateY(1080deg)}}
+#auraCustom .acPillar{position:absolute;bottom:0;width:70px;height:0;background:linear-gradient(to top,#facc15cc,#fef3c700);transition:height 2.5s ease-out;filter:blur(2px)}
+#auraCustom .acCrown{width:200px;height:140px;background:linear-gradient(#fef3c7,#facc15 50%,#a16207);clip-path:polygon(0 100%,0 25%,22% 60%,35% 10%,50% 50%,65% 10%,78% 60%,100% 25%,100% 100%);filter:drop-shadow(0 0 20px #facc15);transform:translateY(-70vh);transition:transform 4s cubic-bezier(.2,.8,.3,1)}
+#auraCustom .acRain{position:absolute;top:-20vh;width:2px;height:16vh;background:linear-gradient(#ffffff00,#93c5fd88);animation:acSnow linear forwards}
+.auraGlobal{position:fixed;left:50%;top:14px;transform:translateX(-50%);z-index:2147483002;padding:14px 26px;border-radius:16px;font-weight:900;font-size:18px;color:#000;text-align:center;box-shadow:0 0 30px #fff8;animation:auraGlob 9s ease forwards;pointer-events:none;max-width:92vw}
+@keyframes auraGlob{0%{opacity:0;transform:translate(-50%,-40px) scale(.8)}6%{opacity:1;transform:translate(-50%,0) scale(1.05)}10%{transform:translate(-50%,0) scale(1)}88%{opacity:1}100%{opacity:0}}
 .lgWarn{position:absolute;top:18%;left:0;right:0;text-align:center;color:#fff;font-weight:900;font-size:22px;letter-spacing:3px;z-index:3;animation:lgBlink .4s steps(2) infinite}
 @keyframes lgBlink{50%{opacity:.2}}
 </style>
@@ -1643,10 +1655,14 @@ var AURAS = [
   {id:"eelgod", name:"Eel God", n:100000, c:"#fde047", c2:"#ec4899", rainbow:true},
   {id:"eclipse", name:"Eclipse", n:250000, c:"#fbbf24", c2:"#334155"},
   {id:"celestial", name:"Celestial", n:500000, c:"#fffbeb", c2:"#facc15", rainbow:true},
-  {id:"radiance", name:"Luminosity", n:1000000, c:"#e0f7ff", c2:"#67e8f9", mythic:true},
   {id:"oblivion", name:"Oblivion", n:5000000, c:"#a855f7", c2:"#e9d5ff", cs:"oblivion"},
   {id:"genesis", name:"Genesis", n:20000000, c:"#fde68a", c2:"#f0abfc", cs:"genesis", rainbow:true},
   {id:"paradox", name:"Paradox", n:100000000, c:"#e5e7eb", c2:"#f472b6", cs:"paradox"},
+  {id:"supernova", name:"Supernova", n:250000000, c:"#fb923c", c2:"#fde047", cs:"supernova"},
+  {id:"frostbound", name:"Frostbound", n:400000000, c:"#bae6fd", c2:"#e0f2fe", cs:"frost"},
+  {id:"sovereign", name:"Sovereign", n:750000000, c:"#facc15", c2:"#fef3c7", cs:"sovereign"},
+  {id:"eeleternal", name:"Eel Eternal", n:1000000000, c:"#38bdf8", c2:"#facc15", cs:"eternal", rainbow:true},
+  {id:"radiance", name:"Luminosity", n:1200000000, c:"#e0f7ff", c2:"#67e8f9", mythic:true},
 ];
 var AURA_BIOME_MS = 8 * 60000;
 var AURA_BIOMES = [
@@ -1703,7 +1719,7 @@ function auraPick(luck) {
   for (const a of list) if (Math.random() < L * ((bi.boost && bi.boost[a.id]) || 1) / a.n) return a;
   return AURAS[0];
 }
-function auraOdds(a) { return "1 in " + a.n.toLocaleString(); }
+function auraOdds(a) { return "1 in " + a.n.toLocaleString() + (a.n >= 100000000 ? " \u{1F30D}" : ""); }
 function auraDailyCoins(a) { return Math.min(500, 10 + Math.round(Math.sqrt(a.n) * 2)); }
 function auraFindCoins(a) { return Math.min(1000, 5 + Math.round(a.n / 4)); }
 function auraCss(a, sels) {
@@ -1923,6 +1939,85 @@ function playAuraCustom(a, done) {
     at(10000, () => { seed.style.width = "160px"; seed.style.height = "160px"; seed.style.boxShadow = "0 0 80px #fde68a,0 0 160px #f0abfc,0 0 260px #93c5fd"; petals.style.transform = "scale(1.6)"; });
     at(13400, () => { beat = -1; [523, 659, 784, 1047].forEach((f, q) => tone(f, 1.6, "triangle", 0.08, q * 0.12)); seed.style.transition = "width .8s ease-in,height .8s ease-in"; seed.style.width = "3000px"; seed.style.height = "3000px"; });
     finish(14400);
+  } else if (a.cs === "supernova") {
+    const wrap = mk("acCenter"); wrap.style.zIndex = 3;
+    const star = mk("acStar", wrap); star.style.width = "60px"; star.style.height = "60px"; star.style.background = "radial-gradient(circle,#fff7ed,#fdba74 40%,#f97316 70%)"; star.style.boxShadow = "0 0 40px #f97316";
+    tone(70, 5, "sine", 0.12, 0, 140);
+    at(300, () => { star.style.width = "380px"; star.style.height = "380px"; star.style.background = "radial-gradient(circle,#fecaca,#ef4444 45%,#7f1d1d 75%)"; star.style.boxShadow = "0 0 120px #ef4444,0 0 240px #b91c1c"; });
+    at(5000, () => { star.style.transition = "width .7s ease-in,height .7s ease-in,background .7s,box-shadow .7s"; star.style.width = "8px"; star.style.height = "8px"; star.style.background = "#ffffff"; star.style.boxShadow = "0 0 30px #ffffff"; tone(300, 0.7, "sine", 0.1, 0, 60); });
+    at(6200, () => {
+      sc.classList.add("acShake"); sc.style.transition = "background .1s"; sc.style.background = "#fff7ed"; tone(40, 2.5, "sawtooth", 0.22, 0, 25); tone(80, 1.5, "square", 0.08, 0, 30);
+      for (let q = 0; q < 6; q++) setTimeout(() => { const r = mk("acRing"); r.style.borderColor = q % 2 ? "#fde047" : "#fb923c"; r.style.borderWidth = "6px"; r.addEventListener("animationend", () => r.remove()); }, q * 160);
+      for (let q = 0; q < 120; q++) { const p = mk("acBurst"); const ang = Math.random() * 6.283, dist = 200 + Math.random() * 700; p.style.setProperty("--dx", Math.cos(ang) * dist + "px"); p.style.setProperty("--dy", Math.sin(ang) * dist + "px"); const col = ["#fde047", "#fb923c", "#ffffff", "#ef4444"][q % 4]; p.style.background = col; p.style.boxShadow = "0 0 8px " + col; p.style.animationDelay = Math.random() * 0.3 + "s"; }
+      star.style.transition = "width 1.5s ease-out,height 1.5s ease-out"; star.style.width = "90px"; star.style.height = "90px"; star.style.background = "radial-gradient(circle,#ffffff,#fde047 50%,#fb923c)"; star.style.boxShadow = "0 0 60px #fde047,0 0 140px #fb923c";
+    });
+    at(6600, () => { sc.style.transition = "background 1.5s"; sc.style.background = "#140600"; });
+    at(7400, () => sc.classList.remove("acShake"));
+    const l1 = line("A STAR IS DYING.", "#fdba74"), l2 = line("IT SAVED ITS LAST LIGHT...", "#fde047"), l3 = line("...FOR YOU.", "#ffffff");
+    show(l1, 1000, 4700); show(l2, 7600, 11000); show(l3, 11400, 14200);
+    at(14300, () => { sc.style.transition = "background .15s"; sc.style.background = "#ffffff"; });
+    finish(14700);
+  } else if (a.cs === "frost") {
+    sc.style.background = "#020617"; sc.style.transition = "background 6s, box-shadow 12s";
+    at(100, () => { sc.style.background = "#0c2340"; sc.style.boxShadow = "inset 0 0 220px 60px #e0f2fe"; });
+    const snow = () => { if (!sc.isConnected) return; const p = mk("acSnow"); const sz = 2 + Math.random() * 5; p.style.width = sz + "px"; p.style.height = sz + "px"; p.style.left = Math.random() * 100 + "%"; p.style.setProperty("--sx", (Math.random() * 160 - 80) + "px"); p.style.animationDuration = (3 + Math.random() * 4) + "s"; p.style.opacity = 0.5 + Math.random() * 0.5; p.addEventListener("animationend", () => p.remove()); setTimeout(snow, 40); };
+    snow();
+    tone(300, 6, "sawtooth", 0.025, 0, 120); tone(150, 6, "sine", 0.05, 3, 600);
+    const wrap = mk("acCenter"); wrap.style.zIndex = 3;
+    let arms = ""; for (let q = 0; q < 6; q++) { const ang = q * 60; arms += '<g transform="rotate(' + ang + ' 100 100)"><path d="M100 100 L100 12 M100 40 L82 24 M100 40 L118 24 M100 66 L86 54 M100 66 L114 54"/></g>'; }
+    wrap.innerHTML = '<svg viewBox="0 0 200 200" width="340" height="340" fill="none" stroke="#e0f2fe" stroke-width="3" stroke-linecap="round" style="filter:drop-shadow(0 0 8px #7dd3fc) drop-shadow(0 0 20px #38bdf8);opacity:0;transform:scale(.2) rotate(-90deg);transition:opacity 3s,transform 9s ease-out">' + arms + '<circle cx="100" cy="100" r="10"/></svg>';
+    at(800, () => { const sv = wrap.querySelector("svg"); sv.style.opacity = 1; sv.style.transform = "scale(1) rotate(0deg)"; });
+    [2000, 5600, 9200].forEach(ms => at(ms, () => [1568, 2093, 2637].forEach((f, q) => tone(f, 0.5, "sine", 0.04, q * 0.07))));
+    const l1 = line("THE WORLD STOPS MOVING.", "#e0f2fe"), l2 = line("EVERY BREATH TURNS TO ICE.", "#bae6fd"), l3 = line("YOU ARE FROSTBOUND.", "#ffffff");
+    show(l1, 2000, 5300); show(l2, 5600, 8900); show(l3, 9200, 12800);
+    at(12900, () => { tone(2500, 0.3, "square", 0.08, 0, 300); sc.style.transition = "background .15s"; sc.style.background = "#ffffff"; });
+    finish(13300);
+  } else if (a.cs === "sovereign") {
+    sc.style.background = "radial-gradient(circle at 50% 40%,#3b0764,#0b0214 70%)";
+    const coins = () => { if (!sc.isConnected) return; const p = mk("acCoin"); p.style.left = Math.random() * 100 + "%"; p.style.animationDuration = (2 + Math.random() * 2) + "s"; p.addEventListener("animationend", () => p.remove()); setTimeout(coins, 90); };
+    at(1500, coins);
+    [8, 22, 78, 92].forEach((x, q) => { const pl = mk("acPillar"); pl.style.left = "calc(" + x + "% - 35px)"; at(600 + q * 250, () => { pl.style.height = "100vh"; tone(392 + q * 98, 0.6, "triangle", 0.06); }); });
+    const wrap = mk("acCenter"); wrap.style.zIndex = 3; const crown = mk("acCrown", wrap);
+    at(3000, () => { crown.style.transform = "translateY(0)"; });
+    const fan = (when, notes) => notes.forEach((f, q) => tone(f, 0.45, "triangle", 0.09, when + q * 0.16));
+    fan(3.2, [392, 523, 659, 784]); fan(7.0, [523, 659, 784, 1047]); fan(10.8, [659, 784, 1047, 1319]);
+    const l1 = line("ALL RISE.", "#fef3c7"), l2 = line("THE THRONE HAS WAITED A THOUSAND YEARS.", "#facc15"), l3 = line("LONG LIVE THE SOVEREIGN.", "#ffffff");
+    show(l1, 3200, 6600); show(l2, 7000, 10400); show(l3, 10800, 14400);
+    at(14500, () => { sc.style.transition = "background .15s"; sc.style.background = "#fffbe6"; });
+    finish(14900);
+  } else if (a.cs === "eternal") {
+    sc.style.background = "#020617";
+    const rain = () => { if (!sc.isConnected) return; const p = mk("acRain"); p.style.left = Math.random() * 105 + "%"; p.style.setProperty("--sx", "-40px"); p.style.animationDuration = (0.5 + Math.random() * 0.4) + "s"; p.addEventListener("animationend", () => p.remove()); setTimeout(rain, 25); };
+    rain();
+    const NS = "http:" + "/" + "/www.w3.org/2000/svg";
+    const svg = document.createElementNS(NS, "svg"); svg.setAttribute("viewBox", "0 0 1000 600"); svg.setAttribute("preserveAspectRatio", "xMidYMid meet"); svg.style.cssText = "position:absolute;inset:0;width:100%;height:100%;z-index:3;opacity:0;transition:opacity 3s";
+    const body = document.createElementNS(NS, "path"); body.setAttribute("fill", "none"); body.setAttribute("stroke-linecap", "round"); body.setAttribute("stroke-width", "34"); body.setAttribute("stroke", "#0ea5e9"); body.style.filter = "drop-shadow(0 0 12px #38bdf8) drop-shadow(0 0 30px #facc15)";
+    const stripe = document.createElementNS(NS, "path"); stripe.setAttribute("fill", "none"); stripe.setAttribute("stroke-linecap", "round"); stripe.setAttribute("stroke-width", "6"); stripe.setAttribute("stroke", "#facc15"); stripe.setAttribute("stroke-dasharray", "18 26");
+    const eye = document.createElementNS(NS, "circle"); eye.setAttribute("r", "7"); eye.setAttribute("fill", "#fde047"); eye.style.filter = "drop-shadow(0 0 8px #fde047)";
+    svg.append(body, stripe, eye); sc.appendChild(svg);
+    const t0 = performance.now();
+    const slither = () => {
+      if (!sc.isConnected) return;
+      const t = (performance.now() - t0) / 1000; let d = ""; let hx = 0, hy = 0;
+      for (let q = 0; q <= 40; q++) { const x = 1100 - q * 30 - ((t * 120) % 60) + (t > 3 ? -Math.min(250, (t - 3) * 40) : 0); const amp = 40 + q * 1.5; const y = 300 + Math.sin(q * 0.35 - t * 4) * amp; d += (q ? " L" : "M") + x.toFixed(1) + " " + y.toFixed(1); if (!q) { hx = x; hy = y; } }
+      body.setAttribute("d", d); stripe.setAttribute("d", d); eye.setAttribute("cx", (hx - 4).toFixed(1)); eye.setAttribute("cy", (hy - 8).toFixed(1));
+      requestAnimationFrame(slither);
+    };
+    slither();
+    at(1800, () => { svg.style.opacity = 1; });
+    const bolt = () => {
+      const b = document.createElementNS(NS, "svg"); b.setAttribute("viewBox", "0 0 100 100"); b.setAttribute("preserveAspectRatio", "none"); b.style.cssText = "position:absolute;inset:0;width:100%;height:100%;z-index:2";
+      let x = 20 + Math.random() * 60, y = 0, d = "M" + x + " 0"; while (y < 100) { x += (Math.random() - 0.5) * 12; y += 6 + Math.random() * 8; d += " L" + x.toFixed(1) + " " + y.toFixed(1); }
+      const p = document.createElementNS(NS, "path"); p.setAttribute("d", d); p.setAttribute("fill", "none"); p.setAttribute("stroke", "#e0f2fe"); p.setAttribute("stroke-width", "3"); p.setAttribute("vector-effect", "non-scaling-stroke"); p.style.filter = "drop-shadow(0 0 6px #38bdf8)";
+      b.appendChild(p); sc.appendChild(b);
+      sc.style.transition = "background .05s"; sc.style.background = "#cbd5e1"; setTimeout(() => { sc.style.background = "#020617"; }, 90);
+      tone(55, 1.4, "sawtooth", 0.14, 0.1, 30); setTimeout(() => b.remove(), 260);
+    };
+    [700, 2600, 4300, 6900, 8200, 10600, 12100, 12700, 13200].forEach(ms => at(ms, bolt));
+    const l1 = line("THE SEA REMEMBERS ITS FIRST KING.", "#7dd3fc"), l2 = line("IT NEVER LEFT. IT WAS WAITING.", "#fde047"), l3 = line("THE ETERNAL EEL HAS CHOSEN YOU.", "#ffffff");
+    show(l1, 2400, 6100); show(l2, 6500, 10200); show(l3, 10600, 14300);
+    at(14400, () => { sc.style.transition = "background .15s"; sc.style.background = "#ffffff"; tone(1200, 0.6, "square", 0.06, 0, 2400); });
+    finish(14800);
   } else {
     const clockWrap = mk("acCenter"); clockWrap.style.zIndex = 3;
     const clock = mk("acClock", clockWrap);
@@ -2036,7 +2131,7 @@ function playAuraCutscene(a, done, opt) {
   orb.style.clipPath = "none"; orb.style.borderRadius = "50%";
   orb.style.background = "radial-gradient(circle, #ffffff 0%, " + a.c + " 40%, " + a.c2 + " 68%, transparent 70%)";
   orb.style.filter = "drop-shadow(0 0 24px " + a.c + ") drop-shadow(0 0 50px " + a.c2 + ")";
-  if (a.cs) {
+  if (a.cs === "oblivion" || a.cs === "genesis" || a.cs === "paradox") {
     orb.style.background = a.cs === "oblivion" ? "radial-gradient(circle,#000 0 40%,#a855f7 50%,#1e1b4b 62%,transparent 70%)" : a.cs === "genesis" ? "radial-gradient(circle,#ffffff 0 30%,#fde68a 45%,#f0abfc 60%,transparent 70%)" : "conic-gradient(#ffffff 0 25%,#111827 25% 50%,#ffffff 50% 75%,#111827 75%)";
     orb.style.filter = a.cs === "oblivion" ? "drop-shadow(0 0 30px #a855f7) drop-shadow(0 0 70px #7c3aed)" : a.cs === "genesis" ? "drop-shadow(0 0 30px #fde68a) drop-shadow(0 0 70px #f0abfc)" : "drop-shadow(0 0 30px #f472b6) drop-shadow(0 0 60px #ffffff)";
   }
@@ -2116,11 +2211,19 @@ async function auraFeedCheck() {
     for (const r of auraFeedCache) {
       keep[r.id] = 1;
       if (seen[r.id] || r.who === guestId || now - Date.parse(r.at) > 15 * 60000) continue;
-      if (shown++ < 2) { const a = AURA_BY[r.aura]; showToast("\u{1F30D} " + nameFor(r.who) + " just rolled " + a.name.toUpperCase() + " · " + auraOdds(a) + "!", 7000); }
+      if (shown++ < 2) { const a = AURA_BY[r.aura]; if (a.n >= 100000000) { auraGlobalBanner(r.who, a); continue; } showToast("\u{1F30D} " + nameFor(r.who) + " just rolled " + a.name.toUpperCase() + " · " + auraOdds(a) + "!", 7000); }
     }
     localStorage.setItem("danstagram_aura_seen", JSON.stringify(keep));
     if ($("auraFeedList")) $("auraFeedList").innerHTML = auraFeedHtml();
   } catch (e) {}
+}
+function auraGlobalBanner(who, a) {
+  const b = document.createElement("div"); b.className = "auraGlobal";
+  b.style.background = "linear-gradient(90deg," + a.c + "," + a.c2 + "," + a.c + ")";
+  b.textContent = "\u{1F30D} GLOBAL! " + nameFor(who) + " just rolled " + a.name.toUpperCase() + " · 1 in " + a.n.toLocaleString() + "!";
+  document.body.appendChild(b);
+  try { [523, 659, 784, 1047].forEach((f, q) => setTimeout(() => auraBeep(f, 0.3), q * 120)); } catch (e) {}
+  setTimeout(() => b.remove(), 9200);
 }
 function auraFeedSoon() { const now = Date.now(); if (now - (auraFeedSoon.last || 0) < 60000) return; auraFeedSoon.last = now; auraFeedCheck(); }
 function auraRoll() {
@@ -5559,7 +5662,7 @@ async function deleteComment(postId, key) {
 }
 
 // DANSTAGRAM UPDATES ----
-const DAN_BUILD = 202612191322;
+const DAN_BUILD = 202612191330;
 const DAN_VARIANT = "public";
 const DAN_UPDATE_DIR = "danstagram";
 var danOutdated = null;

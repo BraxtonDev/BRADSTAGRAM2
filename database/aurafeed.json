@@ -1,6 +1,12 @@
 {
   "rolls": [
     {
+      "id": "roll_b2e66a7f-716a-40bd-b820-2c6210ff6a32",
+      "who": "guest_04ff0c85-2b34-4d62-95ad-1ec912580579",
+      "aura": "eclipse",
+      "at": "2026-12-19T20:22:26.466Z"
+    },
+    {
       "id": "roll_916c9bfc-1beb-4ef7-9e22-162cc4cc93cf",
       "who": "guest_04ff0c85-2b34-4d62-95ad-1ec912580579",
       "aura": "celestial",
@@ -173,12 +179,6 @@
       "who": "guest_04ff0c85-2b34-4d62-95ad-1ec912580579",
       "aura": "gold",
       "at": "2026-12-19T19:52:58.719Z"
-    },
-    {
-      "id": "roll_dcd9fad7-b99a-427a-ad0b-5e20934c4732",
-      "who": "guest_04ff0c85-2b34-4d62-95ad-1ec912580579",
-      "aura": "oblivion",
-      "at": "2026-12-19T19:51:30.870Z"
     }
   ]
 }

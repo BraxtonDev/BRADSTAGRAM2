@@ -1100,7 +1100,7 @@ function applyCosmetics() {
   // my own style goes last so it always wins on my screen
   css += cosUserCss({...me, vip: _h5() && showVipTag(), mvp: hasMvp() && showMvpTag()}, cosSelsFor(guestId, true), "Me");
   if (isMod()) css += modTagCss(cosSelsFor(guestId, true).name);  // show my own MOD tag right away
-  try { const myAura = auraEquipped(); if (myAura) css += auraCss(myAura, cosSelsFor(guestId, true).avatar); } catch (e) {}
+  try { const myAura = auraEquipped(); if (myAura) css += auraCss(myAura, cosSelsFor(guestId, true).avatar); lumMusicSync(); } catch (e) {}
   const c = (COS_COLORS[me.color] || COS_COLORS.pink)[1];
   if (me.logo) css += `.brand{--cg:${c};animation:${me.color === "rainbow" ? "cosRainbowGlow 4s linear infinite" : "cosPulse 2s ease-in-out infinite"}}`;
   if (tag.textContent !== css) tag.textContent = css;
@@ -1642,6 +1642,36 @@ function playAuraRare(a, done) {
   auraBeep(660, 0.25); setTimeout(() => auraBeep(990, 0.5), 140);
   setTimeout(() => { o.remove(); done(); }, 2800);
 }
+var lumAudio = null, lumMusicHas = false, lumLoading = null;
+function lumMusicOn() { return localStorage.getItem("danstagram_lum_music_on") !== "0"; }
+function lumDb() { return new Promise((res, rej) => { const r = indexedDB.open("danstagram_music", 1); r.onupgradeneeded = () => r.result.createObjectStore("files"); r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error); }); }
+async function lumDbGet() { try { const db = await lumDb(); return await new Promise(res => { const q = db.transaction("files").objectStore("files").get("lum"); q.onsuccess = () => res(q.result || null); q.onerror = () => res(null); }); } catch (e) { return null; } }
+async function lumDbSet(blob) { const db = await lumDb(); await new Promise((res, rej) => { const tx = db.transaction("files", "readwrite"); if (blob) tx.objectStore("files").put(blob, "lum"); else tx.objectStore("files").delete("lum"); tx.oncomplete = res; tx.onerror = () => rej(tx.error); }); }
+function lumMusicReset() { if (lumAudio) { lumAudio.pause(); try { URL.revokeObjectURL(lumAudio.src); } catch (e) {} } lumAudio = null; lumLoading = null; }
+async function lumMusicLoad() {
+  if (lumAudio) return lumAudio;
+  if (!lumLoading) lumLoading = lumDbGet().then(blob => {
+    lumMusicHas = !!blob;
+    if (blob && !lumAudio) { lumAudio = new Audio(URL.createObjectURL(blob)); lumAudio.loop = true; lumAudio.volume = 0.6; }
+    return lumAudio;
+  });
+  return lumLoading;
+}
+async function lumMusicStart(restart) {
+  if (!lumMusicOn()) return;
+  const au = await lumMusicLoad(); if (!au) return;
+  if (restart) au.currentTime = 0;
+  au.play().catch(() => {});
+}
+function lumMusicSync() {
+  let eq = null; try { eq = auraEquipped(); } catch (e) {}
+  const want = !!(eq && eq.id === "radiance" && lumMusicOn());
+  if (want) { if (!lumAudio || lumAudio.paused) lumMusicStart(false); }
+  else if (lumAudio && !lumAudio.paused && !document.getElementById("auraMythic") && !document.getElementById("legendScene")) lumAudio.pause();
+}
+lumMusicLoad();
+setTimeout(lumMusicSync, 1500);
+document.addEventListener("click", () => { if (lumAudio && lumAudio.paused) lumMusicSync(); }, true);
 function playAuraMythic(a, done) {
   const sc = document.createElement("div"); sc.id = "auraMythic";
   const stars = [];
@@ -1659,7 +1689,8 @@ function playAuraMythic(a, done) {
   document.body.appendChild(sc);
   try {
     const AC = window.AudioContext || window.webkitAudioContext;
-    if (AC) {
+    lumMusicStart(true);
+    if (AC && !(lumMusicHas && lumMusicOn())) {
       const ac = auraBeep.ac || (auraBeep.ac = new AC()); const t = ac.currentTime;
       const o = ac.createOscillator(), g = ac.createGain();
       o.type = "sine"; o.frequency.setValueAtTime(55, t); o.frequency.exponentialRampToValueAtTime(1400, t + 22.2);
@@ -1804,6 +1835,7 @@ function auraRoll() {
     if (first) setTimeout(() => showToast("\u{1F4D6} New aura discovered: " + a.name + "!" + (equipNew ? " It's equipped now." : ""), 4500), gain ? 900 : 0);
     if (equipNew) { applyCosmetics(); cosQueueSync(); }
     auraBusy = false;
+    lumMusicSync();
     if (state.view === "rewards" && state.rewardsTab === "aura") renderFeed();
     if (auraAuto) { if ($("auraStage")) setTimeout(auraRoll, 900); else auraAuto = false; }
   };
@@ -1839,6 +1871,13 @@ function renderAuraRoll() {
         + '<button class="btn mini' + (cnt ? '' : ' secondary') + '" type="button" data-potuse="' + t + '"' + (cnt ? '' : ' disabled style="opacity:.5"') + '>Use</button></div>'; }).join("")
     + (DAN_SHOP_ON ? '<div class="muted small" style="margin-top:6px">Buy potions in the \u{1F537} Eel Shop. Potion luck stacks with your daily and every-10th-roll luck!</div>' : '<div class="muted small" style="margin-top:6px">Potions are free in your version. Luck stacks with your daily and every-10th-roll luck!</div>')
     + '</div>';
+  const lumName = localStorage.getItem("danstagram_lum_music_name") || "";
+  html += '<div class="card socialcard" style="margin-top:14px"><h3 style="margin:0 0 8px">\u{1F3B5} Luminosity music</h3>'
+    + '<div class="muted small" style="margin-bottom:8px">Pick a song file from your computer (like an MP3 you own). It starts when the Luminosity cutscene begins, and keeps playing while Luminosity is equipped. It is saved only on this device, and only you hear it.</div>'
+    + '<div style="margin-bottom:8px">Song: <b>' + (lumName ? safeText(lumName) : 'none picked') + '</b></div>'
+    + '<div class="aurabtns" style="justify-content:flex-start;margin-top:0"><button class="btn mini" type="button" id="lumPick">Pick song file</button>'
+    + (lumName ? '<button class="btn mini secondary" type="button" id="lumOnOff">Music: ' + (lumMusicOn() ? 'On' : 'Off') + '</button><button class="btn mini secondary" type="button" id="lumRemove">Remove song</button>' : '')
+    + '</div><input type="file" id="lumFile" accept="audio/*" style="display:none"></div>';
   html += '<div class="card socialcard" style="margin-top:14px"><h3 style="margin:0 0 8px">Equipped aura</h3>'
     + (eq ? '<div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap"><span style="font-weight:900;font-size:20px;color:' + eq.c + ';text-shadow:0 0 10px ' + eq.c + '"' + (eq.rainbow ? ' class="auraRainbow"' : '') + '>' + safeText(eq.name) + '</span><span class="muted">' + auraOdds(eq) + ' · glows around your profile pic for everyone</span><button class="btn secondary mini" type="button" id="auraUnequip">Take off</button></div>'
           : '<div class="muted">No aura equipped. Roll to get one!</div>')
@@ -1856,6 +1895,19 @@ function renderAuraRoll() {
   $("auraRollBtn").onclick = () => { auraRoll(); const b = $("auraRollBtn"); if (b) b.disabled = true; };
   $("auraAutoBtn").onclick = () => { auraAuto = !auraAuto; renderFeed(); if (auraAuto) auraRoll(); };
   if ($("auraUnequip")) $("auraUnequip").onclick = () => { const x = auraLoad(); x.equipped = ""; auraSave(x); applyCosmetics(); cosQueueSync(); renderFeed(); };
+  $("lumPick").onclick = () => $("lumFile").click();
+  $("lumFile").onchange = async () => {
+    const f = $("lumFile").files[0]; if (!f) return;
+    if (!/^audio\//.test(f.type || "") && !/\.(mp3|m4a|ogg|wav|flac|aac|opus)$/i.test(f.name)) return showToast("That doesn't look like a song file.");
+    if (f.size > 60 * 1024 * 1024) return showToast("That file is too big (max 60 MB).");
+    try { await lumDbSet(f); } catch (e) { return showToast("Couldn't save the song: " + e.message); }
+    localStorage.setItem("danstagram_lum_music_name", f.name.slice(0, 80));
+    lumMusicReset(); lumMusicHas = true; await lumMusicLoad(); lumMusicSync();
+    showToast("\u{1F3B5} Song saved! It plays with Luminosity.");
+    renderFeed();
+  };
+  if ($("lumOnOff")) $("lumOnOff").onclick = () => { localStorage.setItem("danstagram_lum_music_on", lumMusicOn() ? "0" : "1"); if (!lumMusicOn() && lumAudio) lumAudio.pause(); lumMusicSync(); renderFeed(); };
+  if ($("lumRemove")) $("lumRemove").onclick = async () => { try { await lumDbSet(null); } catch (e) {} localStorage.removeItem("danstagram_lum_music_name"); lumMusicReset(); lumMusicHas = false; renderFeed(); };
   $("feed").querySelectorAll("[data-potuse]").forEach(b => b.onclick = () => {
     if (auraBusy) return;
     const t = b.dataset.potuse, p = potionInfo(t); if (!p) return;
@@ -5147,7 +5199,7 @@ async function deleteComment(postId, key) {
 }
 
 // DANSTAGRAM UPDATES ----
-const DAN_BUILD = 202612191128;
+const DAN_BUILD = 202612191142;
 const DAN_VARIANT = "public";
 const DAN_UPDATE_DIR = "danstagram";
 var danOutdated = null;

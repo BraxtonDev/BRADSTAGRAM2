@@ -1593,22 +1593,63 @@ var AURAS = [
   {id:"bubble", name:"Bubble", n:6, c:"#7dd3fc", c2:"#e0f2fe"},
   {id:"sandy", name:"Sunny", n:9, c:"#fbbf24", c2:"#fde68a"},
   {id:"coral", name:"Blossom", n:16, c:"#fb7185", c2:"#fecdd3"},
+  {id:"ember", name:"Ember", n:20, c:"#fb923c", c2:"#fed7aa"},
   {id:"tidal", name:"Wind", n:32, c:"#0ea5e9", c2:"#7dd3fc"},
+  {id:"candy", name:"Candy", n:45, c:"#f472b6", c2:"#93c5fd"},
   {id:"pearl", name:"Pearl", n:64, c:"#f5f5f4", c2:"#f9a8d4"},
   {id:"jelly", name:"Neon", n:128, c:"#e879f9", c2:"#a78bfa"},
+  {id:"thunder", name:"Thunder", n:180, c:"#fde047", c2:"#a855f7"},
   {id:"eel", name:"Electric Eel", n:256, c:"#facc15", c2:"#38bdf8"},
   {id:"frost", name:"Frost", n:300, c:"#bae6fd", c2:"#e0f2fe"},
+  {id:"ghost", name:"Ghost", n:400, c:"#e5e7eb", c2:"#9ca3af"},
   {id:"shark", name:"Steel", n:512, c:"#94a3b8", c2:"#38bdf8"},
+  {id:"toxic", name:"Toxic", n:750, c:"#a3e635", c2:"#16a34a"},
   {id:"abyss", name:"Void", n:1000, c:"#8b5cf6", c2:"#c4b5fd"},
+  {id:"crystal", name:"Crystal", n:1500, c:"#a5f3fc", c2:"#f0f9ff"},
+  {id:"error", name:"Error", n:2048, c:"#ff2b2b", c2:"#22ff88", only:"glitched"},
   {id:"gold", name:"Golden Crown", n:2500, c:"#f59e0b", c2:"#fef3c7"},
+  {id:"monsoon", name:"Monsoon", n:3000, c:"#60a5fa", c2:"#1e40af", only:"rainy"},
+  {id:"bloodmoon", name:"Blood Moon", n:3500, c:"#dc2626", c2:"#7f1d1d"},
   {id:"kraken", name:"Inferno", n:5000, c:"#ef4444", c2:"#f97316"},
   {id:"glitch", name:"Glitch", n:7777, c:"#22ff88", c2:"#ff2bd6"},
+  {id:"starlight", name:"Starlight", n:8000, c:"#fef9c3", c2:"#818cf8", only:"starry"},
   {id:"aurora", name:"Aurora", n:10000, c:"#34d399", c2:"#818cf8", rainbow:true},
+  {id:"starfall", name:"Starfall", n:15000, c:"#fbbf24", c2:"#6366f1"},
   {id:"leviathan", name:"Galaxy", n:25000, c:"#06b6d4", c2:"#f0abfc"},
+  {id:"phoenix", name:"Phoenix", n:40000, c:"#f97316", c2:"#fde047", rainbow:false},
   {id:"dragon", name:"Dragon", n:50000, c:"#dc2626", c2:"#fbbf24"},
   {id:"eelgod", name:"Eel God", n:100000, c:"#fde047", c2:"#ec4899", rainbow:true},
+  {id:"eclipse", name:"Eclipse", n:250000, c:"#fbbf24", c2:"#334155"},
+  {id:"celestial", name:"Celestial", n:500000, c:"#fffbeb", c2:"#facc15", rainbow:true},
   {id:"radiance", name:"Luminosity", n:1000000, c:"#e0f7ff", c2:"#67e8f9", mythic:true},
 ];
+var AURA_BIOME_MS = 8 * 60000;
+var AURA_BIOMES = [
+  {id:"normal", name:"Normal", icon:"\u{1F324}", w:55, boost:{}, tint:"", text:"Nothing special right now."},
+  {id:"windy", name:"Windy", icon:"\u{1F32C}", w:13, boost:{tidal:4, seaweed:3, ghost:2}, tint:"#7dd3fc", text:"Wind, Clover and Ghost are easier!"},
+  {id:"rainy", name:"Rainy", icon:"\u{1F327}", w:12, boost:{bubble:3, pearl:3, thunder:3}, tint:"#3b82f6", text:"Bubble, Pearl and Thunder are easier. Monsoon can ONLY be rolled now!"},
+  {id:"starry", name:"Starry Night", icon:"\u{1F30C}", w:10, boost:{leviathan:4, aurora:3, starfall:3, radiance:2, celestial:2}, tint:"#6366f1", text:"Galaxy, Aurora, Starfall, Celestial and Luminosity are easier. Starlight can ONLY be rolled now!"},
+  {id:"hellfire", name:"Hellfire", icon:"\u{1F525}", w:7, boost:{kraken:4, ember:3, phoenix:3, dragon:2, bloodmoon:2}, tint:"#ef4444", text:"Inferno, Ember, Phoenix, Dragon and Blood Moon are easier!"},
+  {id:"glitched", name:"GLITCHED", icon:"\u{1F47E}", w:3, luck:2, boost:{glitch:20}, tint:"#22ff88", text:"\u00d72 luck on EVERYTHING, Glitch is way easier, and Error can ONLY be rolled now!"}
+];
+function auraBiome(t) {
+  const now = t || Date.now(); const slot = Math.floor(now / AURA_BIOME_MS);
+  let h = Math.imul(slot ^ 0x5bd1e995, 2654435761) >>> 0; h = ((h ^ (h >>> 15)) >>> 0) % 100;
+  let acc = 0;
+  for (const bb of AURA_BIOMES) { acc += bb.w; if (h < acc) return {...bb, ends: (slot + 1) * AURA_BIOME_MS}; }
+  return {...AURA_BIOMES[0], ends: (slot + 1) * AURA_BIOME_MS};
+}
+function auraLuckNow(st) {
+  const daily = st.lastDaily !== auraToday(), tenth = (st.rolls + 1) % 10 === 0;
+  const potM = st.potM > 0 && st.potLeft > 0 ? st.potM : 1;
+  return (daily ? 5 : 1) * (tenth ? 2 : 1) * potM * (auraBiome().luck || 1);
+}
+setInterval(() => {
+  const el = document.getElementById("auraBiomeLeft"); if (!el) return;
+  const bi = auraBiome(); const left = Math.max(0, bi.ends - Date.now());
+  el.textContent = Math.floor(left / 60000) + ":" + String(Math.floor(left / 1000) % 60).padStart(2, "0");
+  if (el.dataset.biome !== bi.id && !auraBusy && !document.getElementById("auraMythic") && !document.getElementById("legendScene")) { showToast(bi.icon + " The biome changed to " + bi.name + "!", 5000); renderFeed(); }
+}, 1000);
 var AURA_BY = {};
 AURAS.forEach(a => { AURA_BY[a.id] = a; });
 const AURA_KEY = "danstagram_auras";
@@ -1632,8 +1673,9 @@ function auraLoad() {
 function auraSave(st) { st.sig = auraSig(st); localStorage.setItem(AURA_KEY, JSON.stringify(st)); }
 function auraEquipped() { try { const st = auraLoad(); return st.equipped && st.counts[st.equipped] && AURA_BY[st.equipped] ? AURA_BY[st.equipped] : null; } catch (e) { return null; } }
 function auraPick(luck) {
-  const list = AURAS.slice(1).sort((x, y) => y.n - x.n);
-  for (const a of list) if (Math.random() < luck / a.n) return a;
+  const bi = auraBiome(); const L = luck * (bi.luck || 1);
+  const list = AURAS.slice(1).filter(a => !a.only || a.only === bi.id).sort((x, y) => y.n - x.n);
+  for (const a of list) if (Math.random() < L * ((bi.boost && bi.boost[a.id]) || 1) / a.n) return a;
   return AURAS[0];
 }
 function auraOdds(a) { return "1 in " + a.n.toLocaleString(); }
@@ -2025,9 +2067,12 @@ function renderAuraRoll() {
   const info = [
     "Rolls: <b>" + st.rolls.toLocaleString() + "</b>",
     daily ? "✨ <b>Today's first roll has ×5 luck" + (DAN_SHOP_ON ? " + bonus Eel Coins" : "") + "!</b>" : "Daily ×5 roll used. Come back tomorrow!",
-    left === 1 ? "\u{1F340} <b>This roll is ×2 lucky!</b>" : "\u{1F340} ×2 luck in " + left + " rolls"
+    left === 1 ? "\u{1F340} <b>This roll is ×2 lucky!</b>" : "\u{1F340} ×2 luck in " + left + " rolls",
+    "\u{1F3AF} Your luck now: <b>×" + auraLuckNow(st).toLocaleString() + "</b>"
   ].join(" &nbsp;·&nbsp; ");
-  let html = '<div class="card socialcard auracard"><h3 style="margin:0 0 10px">\u{1F3B2} Aura Roll</h3><div class="auraStage" id="auraStage">' + auraLabel(auraLast, false) + '</div>'
+  const bio = auraBiome(); const bLeft = Math.max(0, bio.ends - Date.now());
+  let html = '<div class="card socialcard" style="margin-bottom:14px;' + (bio.tint ? 'border:2px solid ' + bio.tint + ';box-shadow:0 0 18px ' + bio.tint + '55;' : '') + '"><div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap"><b style="font-size:18px' + (bio.tint ? ';color:' + bio.tint : '') + '">' + bio.icon + ' Biome: ' + bio.name + '</b><span class="muted small">changes in <b id="auraBiomeLeft" data-biome="' + bio.id + '">' + Math.floor(bLeft / 60000) + ':' + String(Math.floor(bLeft / 1000) % 60).padStart(2, "0") + '</b></span></div><div class="small" style="margin-top:4px">' + bio.text + '</div></div>';
+  html += '<div class="card socialcard auracard"><h3 style="margin:0 0 10px">\u{1F3B2} Aura Roll</h3><div class="auraStage" id="auraStage"' + (bio.tint ? ' style="background:radial-gradient(circle at 50% 50%,' + bio.tint + '33,var(--panel))"' : '') + '>' + auraLabel(auraLast, false) + '</div>'
     + '<div class="auraInfo">' + info + '</div>'
     + '<div class="aurabtns"><button class="btn" type="button" id="auraRollBtn"' + (auraBusy ? " disabled" : "") + '>\u{1F3B2} Roll</button>'
     + '<button class="btn ' + (auraAuto ? "" : "secondary") + '" type="button" id="auraAutoBtn">Auto Roll: ' + (auraAuto ? "ON" : "Off") + '</button></div>'
@@ -2059,7 +2104,7 @@ function renderAuraRoll() {
   html += '<div class="card socialcard" style="margin-top:14px"><h3 style="margin:0 0 8px">Your auras (' + found + ' of ' + AURAS.length + ' found)</h3><div class="auragrid">'
     + AURAS.map(a => {
       const cnt = st.counts[a.id] || 0;
-      if (!cnt) return '<div class="auracell lock"><b>???</b><div class="muted small">' + auraOdds(a) + '</div></div>';
+      if (!cnt) return '<div class="auracell lock"><b>???</b><div class="muted small">' + auraOdds(a) + (a.only ? '<br>' + (AURA_BIOMES.find(x => x.id === a.only) || {}).icon + ' ' + (AURA_BIOMES.find(x => x.id === a.only) || {}).name + ' only' : '') + '</div></div>';
       const on = eq && eq.id === a.id;
       return '<div class="auracell" style="border-color:' + a.c + ';box-shadow:0 0 10px ' + a.c + '44"><b style="color:' + a.c + '"' + (a.rainbow ? ' class="auraRainbow"' : '') + '>' + safeText(a.name) + '</b><div class="muted small">' + auraOdds(a) + ' · ×' + cnt + '</div>'
         + (on ? '<div class="small" style="margin-top:6px">✓ Equipped</div>' : '<button class="btn mini secondary" type="button" data-auraeq="' + a.id + '">Equip</button>') + (a.n >= 100 ? '<button class="btn mini secondary" type="button" data-auraview="' + a.id + '" style="margin-left:4px">\u25B6 Watch</button>' : '') + '</div>';
@@ -5399,7 +5444,7 @@ async function deleteComment(postId, key) {
 }
 
 // DANSTAGRAM UPDATES ----
-const DAN_BUILD = 202612191231;
+const DAN_BUILD = 202612191317;
 const DAN_VARIANT = "public";
 const DAN_UPDATE_DIR = "danstagram";
 var danOutdated = null;

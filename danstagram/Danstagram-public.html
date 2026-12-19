@@ -198,6 +198,23 @@ html{background:var(--bg)}body{background:transparent}#cosCanvas{position:fixed;
 #legendScene.beat .lgRing{filter:brightness(1.7) drop-shadow(0 0 30px #ffffff) drop-shadow(0 0 70px #67e8f9) !important}
 #legendScene.beat .lgRays{filter:brightness(1.9)}
 #legendScene.beat .lgTitle{filter:brightness(1.5)}
+.amChain{position:absolute;overflow:hidden;z-index:4;pointer-events:none;filter:drop-shadow(0 0 4px #ffffff) drop-shadow(0 0 10px #67e8f9)}
+.amChain.h{left:0;right:0;height:26px}.amChain.v{top:0;bottom:0;width:26px}
+.amChain.top{top:6px}.amChain.bot{bottom:6px}.amChain.lft{left:6px}.amChain.rgt{right:6px}
+.amChain svg{display:block}
+.amChain.h .amChainIn{width:calc(100% + 80px);height:100%;animation:amChainX 1.6s linear infinite}
+.amChain.v .amChainIn{height:calc(100% + 80px);width:100%;animation:amChainY 1.6s linear infinite}
+.amChain.bot .amChainIn,.amChain.lft .amChainIn{animation-direction:reverse}
+@keyframes amChainX{from{transform:translateX(0)}to{transform:translateX(-40px)}}
+@keyframes amChainY{from{transform:translateY(0)}to{transform:translateY(-40px)}}
+.amChain.shine{filter:drop-shadow(0 0 8px #ffffff) drop-shadow(0 0 22px #67e8f9) brightness(1.4)}
+.amGlyph{position:absolute;left:50%;top:50%;pointer-events:none;transform:translate(-50%,-50%);opacity:0;transition:opacity 3s;filter:drop-shadow(0 0 6px #67e8f9)}
+.amGlyph.on{opacity:.85}
+.amGlyph svg{display:block;width:100%;height:100%}
+.amGlyph .gOut{transform-origin:50% 50%;animation:am4spin 40s linear infinite}
+.amGlyph .gIn{transform-origin:50% 50%;animation:am4spinb 25s linear infinite}
+.amFall{position:absolute;top:-60%;pointer-events:none;z-index:2;background:linear-gradient(#ffffff00,#e0f7ff,#ffffff);box-shadow:0 0 12px #67e8f9;border-radius:3px;animation:amFall linear forwards}
+@keyframes amFall{from{transform:translateY(0);opacity:1}to{transform:translateY(190vh);opacity:.2}}
 .lgWarn{position:absolute;top:18%;left:0;right:0;text-align:center;color:#fff;font-weight:900;font-size:22px;letter-spacing:3px;z-index:3;animation:lgBlink .4s steps(2) infinite}
 @keyframes lgBlink{50%{opacity:.2}}
 </style>
@@ -1667,6 +1684,10 @@ async function lumMusicStart(restart, at) {
   if (!lumMusicOn()) return;
   const au = await lumMusicLoad(); if (!au) return;
   if (restart) au.currentTime = Math.max(0, Number(at) || 0);
+  clearInterval(lumMusicStart.fade);
+  au.volume = 0;
+  const f0 = performance.now();
+  lumMusicStart.fade = setInterval(() => { const p = Math.min(1, (performance.now() - f0) / 1000); au.volume = 0.6 * p; if (p >= 1) clearInterval(lumMusicStart.fade); }, 40);
   au.play().catch(() => {});
 }
 function lumMusicSync() {
@@ -1712,6 +1733,52 @@ async function lumAnalyzeSaved(blob, name) {
   try { const r = await lumAnalyze(blob); r.name = name; localStorage.setItem("danstagram_lum_sync", JSON.stringify(r)); return r; }
   catch (e) { return null; }
 }
+function lumChains(box) {
+  const link = v => {
+    const w = v ? 26 : 40, h = v ? 40 : 26, id = "amCh" + (v ? "V" : "H");
+    const sh = v ? '<ellipse cx="13" cy="12" rx="6.5" ry="10" fill="none" stroke="#e0f2fe" stroke-width="3"/><rect x="10.5" y="18" width="5" height="24" rx="2.5" fill="none" stroke="#93c5fd" stroke-width="2.5"/>'
+                 : '<ellipse cx="12" cy="13" rx="10" ry="6.5" fill="none" stroke="#e0f2fe" stroke-width="3"/><rect x="18" y="10.5" width="24" height="5" rx="2.5" fill="none" stroke="#93c5fd" stroke-width="2.5"/>';
+    return '<svg width="100%" height="100%"><defs><pattern id="' + id + '" width="' + w + '" height="' + h + '" patternUnits="userSpaceOnUse">' + sh + '</pattern></defs><rect width="100%" height="100%" fill="url(#' + id + ')"/></svg>';
+  };
+  const out = [];
+  [["h top", 0], ["h bot", 0], ["v lft", 1], ["v rgt", 1]].forEach(([cls, v]) => {
+    const c = document.createElement("div"); c.className = "amChain " + cls;
+    const inn = document.createElement("div"); inn.className = "amChainIn"; inn.innerHTML = link(v);
+    c.appendChild(inn); box.appendChild(c); out.push(c);
+  });
+  return out;
+}
+function lumGlyph(size) {
+  let seed = 7; const rnd = () => { seed = (seed * 16807) % 2147483647; return seed / 2147483647; };
+  const glyph = (cx, cy, sz, rot) => {
+    let d = "";
+    const pts = () => [cx + (rnd() - 0.5) * sz, cy + (rnd() - 0.5) * sz];
+    const strokes = 2 + Math.floor(rnd() * 3);
+    for (let q = 0; q < strokes; q++) { const p1 = pts(), p2 = pts(); d += "M" + p1[0].toFixed(1) + " " + p1[1].toFixed(1) + "L" + p2[0].toFixed(1) + " " + p2[1].toFixed(1); }
+    if (rnd() < 0.4) { const p = pts(); d += "M" + (p[0] + 3).toFixed(1) + " " + p[1].toFixed(1) + "a3 3 0 1 0 -6 0a3 3 0 1 0 6 0"; }
+    return '<path d="' + d + '" transform="rotate(' + rot.toFixed(1) + " " + cx.toFixed(1) + " " + cy.toFixed(1) + ')"/>';
+  };
+  const ring = (r, count, sz) => { let o = ""; for (let q = 0; q < count; q++) { const ang = q / count * 6.2832; o += glyph(100 + Math.cos(ang) * r, 100 + Math.sin(ang) * r, sz, ang * 57.3 + 90); } return o; };
+  let star = ""; for (let q = 0; q < 8; q++) { const ang = q / 8 * 6.2832, ang2 = (q + 3) / 8 * 6.2832; star += "M" + (100 + Math.cos(ang) * 46).toFixed(1) + " " + (100 + Math.sin(ang) * 46).toFixed(1) + "L" + (100 + Math.cos(ang2) * 46).toFixed(1) + " " + (100 + Math.sin(ang2) * 46).toFixed(1); }
+  const g = document.createElement("div"); g.className = "amGlyph"; g.style.width = size + "px"; g.style.height = size + "px";
+  g.innerHTML = '<svg viewBox="0 0 200 200" fill="none" stroke="#cffafe" stroke-width="1.4" stroke-linecap="round">'
+    + '<g class="gOut"><circle cx="100" cy="100" r="97"/><circle cx="100" cy="100" r="80"/>' + ring(88.5, 28, 9) + '</g>'
+    + '<g class="gIn"><circle cx="100" cy="100" r="60"/><circle cx="100" cy="100" r="50"/>' + ring(55, 16, 6) + '<path d="' + star + '"/></g></svg>';
+  return g;
+}
+function lumFalling(box) {
+  const spawn = () => {
+    if (!box.isConnected) return;
+    const b = document.createElement("div"); b.className = "amFall";
+    const w = 2 + Math.random() * 4;
+    b.style.left = (Math.random() * 100) + "%"; b.style.width = w + "px"; b.style.height = (30 + Math.random() * 30) + "vh";
+    b.style.animationDuration = (0.9 + Math.random() * 0.9) + "s"; b.style.opacity = 0.5 + Math.random() * 0.5;
+    b.addEventListener("animationend", () => b.remove());
+    box.appendChild(b);
+    setTimeout(spawn, 120 + Math.random() * 160);
+  };
+  setTimeout(spawn, 60);
+}
 function playAuraMythic(a, done) {
   const T = 26200;
   const sync = lumMusicHas && lumMusicOn() ? lumSyncGet() : null;
@@ -1739,7 +1806,11 @@ function playAuraMythic(a, done) {
   const texts = lines.map((L, q) => { const t = document.createElement("div"); t.className = "amText"; t.style.top = "auto"; t.style.bottom = "9%"; t.textContent = L; if (q === 0) { t.style.fontSize = "46px"; t.style.color = "#ffffff"; t.style.textShadow = "0 0 18px #67e8f9"; } return t; });
   const beam = document.createElement("div"); beam.className = "amBeam";
   const flash = document.createElement("div"); flash.className = "amFlash";
-  sc.append(...texts, beam, flash);
+  const glyph = lumGlyph(Math.min(560, Math.min(innerWidth, innerHeight) * 0.85));
+  sc.append(glyph, ...texts, beam, flash);
+  lumChains(sc);
+  setTimeout(() => glyph.classList.add("on"), 600);
+  lumFalling(sc);
   document.body.appendChild(sc);
   try {
     const AC = window.AudioContext || window.webkitAudioContext;
@@ -1797,7 +1868,8 @@ function playAuraCutscene(a, done, opt) {
     orb.style.filter = "drop-shadow(0 0 16px #ffffff) drop-shadow(0 0 40px #67e8f9) drop-shadow(0 0 80px #22d3ee)";
     const s1 = document.createElement("div"); s1.className = "am4";
     const s2 = document.createElement("div"); s2.className = "am4 b";
-    orb.append(s1, s2);
+    const g2 = lumGlyph(420); g2.classList.add("on"); g2.style.zIndex = "-1";
+    orb.append(g2, s1, s2);
   }
   const title = document.createElement("div"); title.className = "lgTitle"; title.textContent = a.name.toUpperCase();
   title.style.background = a.rainbow ? "linear-gradient(90deg,#ff4d4d,#ffc93c,#4dff88,#4dc3ff,#c84dff,#ff4d4d)" : "linear-gradient(100deg," + a.c + " 35%,#ffffff 50%," + a.c + " 65%)";
@@ -1805,6 +1877,8 @@ function playAuraCutscene(a, done, opt) {
   const sub = document.createElement("div"); sub.className = "lgSub"; sub.textContent = "★ " + auraOdds(a) + " ★"; sub.style.color = a.c2;
   const hint = document.createElement("div"); hint.className = "lgHint"; hint.textContent = "tap anywhere to continue";
   scene.append(roll, rays, flash, orb, title, sub, hint);
+  const chains = a.mythic ? lumChains(scene) : [];
+  if (a.mythic) lumFalling(scene);
   let warn = null;
   if (huge) { warn = document.createElement("div"); warn.className = "lgWarn"; warn.textContent = "⚠ SOMETHING IMPOSSIBLE IS COMING ⚠"; warn.style.color = a.c; scene.append(warn); }
   document.body.appendChild(scene);
@@ -1822,6 +1896,7 @@ function playAuraCutscene(a, done, opt) {
     if (warn) warn.remove();
     scene.classList.remove("shake");
     [flash, rays, orb, title, sub, hint].forEach(x => x.classList.add("go"));
+    chains.forEach(c => c.classList.add("shine"));
     for (let k = 0; k < (huge ? 60 : 30); k++) {
       const p = document.createElement("div"); p.className = "lgP";
       const ang = Math.random() * 6.283, dist = 120 + Math.random() * (huge ? 420 : 280);
@@ -5292,7 +5367,7 @@ async function deleteComment(postId, key) {
 }
 
 // DANSTAGRAM UPDATES ----
-const DAN_BUILD = 202612191147;
+const DAN_BUILD = 202612191208;
 const DAN_VARIANT = "public";
 const DAN_UPDATE_DIR = "danstagram";
 var danOutdated = null;

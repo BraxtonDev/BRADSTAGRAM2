@@ -13,7 +13,16 @@
     "createdAt": "2026-12-19T15:23:28.028Z",
     "expiresAt": "2027-01-03T15:23:28.028Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_04141aba-0bcb-45bd-aabb-2a138c3738be",
+        "authorId": "guest_04ff0c85-2b34-4d62-95ad-1ec912580579",
+        "authorName": "✧ DanTheEel - - ALT ✧",
+        "text": "yes, make owen music",
+        "createdAt": "2026-12-19T18:08:22.531Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_f4f3d9bd-062f-45d9-bcc0-7ec2d561b7f5",

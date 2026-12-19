@@ -2062,7 +2062,7 @@ function renderAuraRoll() {
       if (!cnt) return '<div class="auracell lock"><b>???</b><div class="muted small">' + auraOdds(a) + '</div></div>';
       const on = eq && eq.id === a.id;
       return '<div class="auracell" style="border-color:' + a.c + ';box-shadow:0 0 10px ' + a.c + '44"><b style="color:' + a.c + '"' + (a.rainbow ? ' class="auraRainbow"' : '') + '>' + safeText(a.name) + '</b><div class="muted small">' + auraOdds(a) + ' · ×' + cnt + '</div>'
-        + (on ? '<div class="small" style="margin-top:6px">✓ Equipped</div>' : '<button class="btn mini secondary" type="button" data-auraeq="' + a.id + '">Equip</button>') + '</div>';
+        + (on ? '<div class="small" style="margin-top:6px">✓ Equipped</div>' : '<button class="btn mini secondary" type="button" data-auraeq="' + a.id + '">Equip</button>') + (a.n >= 100 ? '<button class="btn mini secondary" type="button" data-auraview="' + a.id + '" style="margin-left:4px">\u25B6 Watch</button>' : '') + '</div>';
     }).join("") + '</div></div>';
   html += '<div class="card socialcard" style="margin-top:14px"><h3 style="margin:0 0 8px">\u{1F30D} Recent rare rolls</h3><div class="aurafeed" id="auraFeedList">' + auraFeedHtml() + '</div></div>';
   $("feed").innerHTML = html;
@@ -2113,6 +2113,15 @@ function renderAuraRoll() {
     auraBeep(500, 0.12); setTimeout(() => auraBeep(1000, 0.3), 120);
     showToast(p.icon + " " + p.name + " used! ×" + p.m.toLocaleString() + " luck for your next " + (p.rolls === 1 ? "roll" : p.rolls + " rolls") + "!", 5000);
     renderFeed();
+  });
+  $("feed").querySelectorAll("[data-auraview]").forEach(b => b.onclick = () => {
+    const a = AURA_BY[b.dataset.auraview];
+    if (!a || !auraLoad().counts[a.id] || auraBusy || document.getElementById("auraMythic") || document.getElementById("legendScene") || document.getElementById("auraRare")) return;
+    auraBusy = true;
+    const end = () => { auraBusy = false; lumMusicSync(); };
+    if (a.mythic) playAuraMythic(a, end);
+    else if (a.n >= 1000) playAuraCutscene(a, end);
+    else playAuraRare(a, end);
   });
   $("feed").querySelectorAll("[data-auraeq]").forEach(b => b.onclick = () => {
     const x = auraLoad(); if (!x.counts[b.dataset.auraeq]) return;
@@ -5390,7 +5399,7 @@ async function deleteComment(postId, key) {
 }
 
 // DANSTAGRAM UPDATES ----
-const DAN_BUILD = 202612191225;
+const DAN_BUILD = 202612191231;
 const DAN_VARIANT = "public";
 const DAN_UPDATE_DIR = "danstagram";
 var danOutdated = null;

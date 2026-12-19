@@ -218,6 +218,28 @@ html{background:var(--bg)}body{background:transparent}#cosCanvas{position:fixed;
 .amText .amCh{display:inline-block;white-space:pre;opacity:0;filter:blur(8px);transform:translateY(-10px) scale(1.6)}
 .amText.go .amCh{animation:amCh .6s cubic-bezier(.2,.8,.3,1) forwards;animation-delay:calc(var(--i) * 60ms)}
 @keyframes amCh{0%{opacity:0;filter:blur(8px) brightness(3);transform:translateY(-10px) scale(1.6)}60%{opacity:1;filter:blur(0) brightness(2)}100%{opacity:1;filter:blur(0) brightness(1);transform:none}}
+#auraCustom{position:fixed;inset:0;z-index:2147483001;background:#000;overflow:hidden;transition:background 2s,filter .12s}
+#auraCustom .acCenter{position:absolute;left:50%;top:45%;transform:translate(-50%,-50%)}
+#auraCustom .acText{position:absolute;left:5%;right:5%;bottom:11%;text-align:center;font-family:"DanKings",serif;font-size:34px;letter-spacing:1px;opacity:0;transition:opacity .5s;z-index:5}
+#auraCustom .acText.on{opacity:1}
+#auraCustom .acText .amCh{display:inline-block;white-space:pre;opacity:0}
+#auraCustom .acText.on .amCh{animation:amCh .6s cubic-bezier(.2,.8,.3,1) forwards;animation-delay:calc(var(--i) * 55ms)}
+.acGlitch{animation:acGlitch .22s steps(2) infinite}
+@keyframes acGlitch{0%{text-shadow:3px 0 #ff2b2b,-3px 0 #22d3ee;transform:translate(0,0)}50%{text-shadow:-3px 0 #ff2b2b,3px 0 #22d3ee;transform:translate(2px,-1px)}100%{text-shadow:2px 1px #ff2b2b,-2px -1px #22d3ee;transform:translate(-1px,1px)}}
+#auraCustom.acShake{animation:lgShake .12s infinite}
+#auraCustom .acRise{position:absolute;bottom:-10px;width:4px;height:4px;border-radius:50%;animation:acRise linear forwards}
+@keyframes acRise{from{transform:translateY(0);opacity:1}to{transform:translateY(-115vh);opacity:0}}
+#auraCustom .acHole{width:40px;height:40px;border-radius:50%;background:radial-gradient(circle,#000 0 45%,#a855f7 52%,#1e1b4b 60%,transparent 70%);box-shadow:0 0 60px #a855f7,0 0 140px #7c3aed;transition:width 6s ease-in,height 6s ease-in,transform .6s ease-in}
+#auraCustom .acDisk{position:absolute;inset:-40%;border-radius:50%;background:conic-gradient(from 0deg,transparent,#c084fc,transparent 30%,#7c3aed,transparent 60%,#e9d5ff,transparent);filter:blur(3px);animation:am4spin 1.1s linear infinite;-webkit-mask:radial-gradient(circle,transparent 36%,#000 40%,#000 58%,transparent 70%);mask:radial-gradient(circle,transparent 36%,#000 40%,#000 58%,transparent 70%)}
+#auraCustom .acRing{position:absolute;left:50%;top:45%;width:20px;height:20px;margin:-10px 0 0 -10px;border-radius:50%;border:3px solid;animation:acRing 2.4s ease-out forwards}
+@keyframes acRing{from{transform:scale(1);opacity:1}to{transform:scale(60);opacity:0}}
+#auraCustom .acSeed{width:16px;height:16px;border-radius:50%;background:#fff;box-shadow:0 0 30px #fde68a,0 0 60px #f59e0b;animation:acBeat 1s ease-in-out infinite;transition:width 2s,height 2s,box-shadow 2s}
+@keyframes acBeat{0%,100%{transform:scale(1)}15%{transform:scale(1.8)}30%{transform:scale(1.1)}45%{transform:scale(1.5)}}
+#auraCustom .acPetals{position:absolute;inset:-300px;background:repeating-conic-gradient(from 0deg,#fde68a55 0 8deg,transparent 8deg 20deg,#f0abfc55 20deg 28deg,transparent 28deg 40deg,#93c5fd55 40deg 48deg,transparent 48deg 60deg);border-radius:50%;opacity:0;transition:opacity 2s,transform 4s;animation:am4spin 14s linear infinite}
+#auraCustom .acClock{width:300px;height:300px;border-radius:50%;border:4px solid #e5e7eb;box-shadow:0 0 30px #f472b6,inset 0 0 30px #f472b655;position:relative}
+#auraCustom .acHand{position:absolute;left:50%;bottom:50%;margin-left:-2px;width:4px;background:#e5e7eb;transform-origin:50% 100%;border-radius:2px;box-shadow:0 0 8px #f472b6}
+#auraCustom .acTick{position:absolute;left:50%;top:8px;width:3px;height:16px;margin-left:-1.5px;background:#e5e7eb;transform-origin:50% 142px}
+#auraCustom.acInvert{filter:invert(1) hue-rotate(180deg)}
 .lgWarn{position:absolute;top:18%;left:0;right:0;text-align:center;color:#fff;font-weight:900;font-size:22px;letter-spacing:3px;z-index:3;animation:lgBlink .4s steps(2) infinite}
 @keyframes lgBlink{50%{opacity:.2}}
 </style>
@@ -1622,6 +1644,9 @@ var AURAS = [
   {id:"eclipse", name:"Eclipse", n:250000, c:"#fbbf24", c2:"#334155"},
   {id:"celestial", name:"Celestial", n:500000, c:"#fffbeb", c2:"#facc15", rainbow:true},
   {id:"radiance", name:"Luminosity", n:1000000, c:"#e0f7ff", c2:"#67e8f9", mythic:true},
+  {id:"oblivion", name:"Oblivion", n:5000000, c:"#a855f7", c2:"#e9d5ff", cs:"oblivion"},
+  {id:"genesis", name:"Genesis", n:20000000, c:"#fde68a", c2:"#f0abfc", cs:"genesis", rainbow:true},
+  {id:"paradox", name:"Paradox", n:100000000, c:"#e5e7eb", c2:"#f472b6", cs:"paradox"},
 ];
 var AURA_BIOME_MS = 8 * 60000;
 var AURA_BIOMES = [
@@ -1648,7 +1673,7 @@ setInterval(() => {
   const el = document.getElementById("auraBiomeLeft"); if (!el) return;
   const bi = auraBiome(); const left = Math.max(0, bi.ends - Date.now());
   el.textContent = Math.floor(left / 60000) + ":" + String(Math.floor(left / 1000) % 60).padStart(2, "0");
-  if (el.dataset.biome !== bi.id && !auraBusy && !document.getElementById("auraMythic") && !document.getElementById("legendScene")) { showToast(bi.icon + " The biome changed to " + bi.name + "!", 5000); renderFeed(); }
+  if (el.dataset.biome !== bi.id && !auraBusy && !document.getElementById("auraMythic") && !document.getElementById("auraCustom") && !document.getElementById("legendScene")) { showToast(bi.icon + " The biome changed to " + bi.name + "!", 5000); renderFeed(); }
 }, 1000);
 var AURA_BY = {};
 AURAS.forEach(a => { AURA_BY[a.id] = a; });
@@ -1843,6 +1868,90 @@ function lumFalling(box) {
   };
   setTimeout(spawn, 60);
 }
+function playAuraCustom(a, done) {
+  const sc = document.createElement("div"); sc.id = "auraCustom";
+  document.body.appendChild(sc);
+  const mk = (cls, parent) => { const d = document.createElement("div"); if (cls) d.className = cls; (parent || sc).appendChild(d); return d; };
+  const tone = (f, len, type, vol, when, f2) => { try { const AC = window.AudioContext || window.webkitAudioContext; if (!AC) return; const ac = auraBeep.ac || (auraBeep.ac = new AC()); const t = ac.currentTime + (when || 0); const o = ac.createOscillator(), g = ac.createGain(); o.type = type || "sine"; o.frequency.setValueAtTime(f, t); if (f2) o.frequency.exponentialRampToValueAtTime(f2, t + len); g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(vol || 0.1, t + Math.min(0.05, len / 3)); g.gain.exponentialRampToValueAtTime(0.0001, t + len); o.connect(g).connect(ac.destination); o.start(t); o.stop(t + len + 0.05); } catch (e) {} };
+  const line = (txt, col, extra) => { const t = mk("acText"); t.style.color = col; [...txt].forEach((ch, ci) => { const sp = document.createElement("span"); sp.className = "amCh"; sp.textContent = ch; sp.style.setProperty("--i", ci); t.appendChild(sp); }); if (extra) t.classList.add(extra); return t; };
+  const T = [];
+  const at = (ms, fn) => T.push(setTimeout(() => { if (sc.isConnected) fn(); }, ms));
+  const show = (el, from, to) => { at(from, () => el.classList.add("on")); at(to, () => el.classList.remove("on")); };
+  const finish = (ms) => at(ms, () => { sc.remove(); playAuraCutscene(a, done); });
+  if (a.cs === "oblivion") {
+    tone(38, 5, "sine", 0.18, 0, 30);
+    const svg = document.createElementNS("http:" + "/" + "/www.w3.org/2000/svg", "svg");
+    svg.setAttribute("viewBox", "0 0 100 100"); svg.setAttribute("preserveAspectRatio", "none");
+    svg.style.cssText = "position:absolute;inset:0;width:100%;height:100%;z-index:2";
+    for (let q = 0; q < 12; q++) {
+      let x = 50, y = 45, d = "M50 45"; const ang = q / 12 * 6.283 + Math.random() * 0.4;
+      for (let st = 0; st < 7; st++) { const r = 4 + Math.random() * 8; x += Math.cos(ang + (Math.random() - 0.5) * 1.1) * r; y += Math.sin(ang + (Math.random() - 0.5) * 1.1) * r; d += " L" + x.toFixed(1) + " " + y.toFixed(1); }
+      const p = document.createElementNS("http:" + "/" + "/www.w3.org/2000/svg", "path");
+      p.setAttribute("d", d); p.setAttribute("fill", "none"); p.setAttribute("stroke", "#c084fc"); p.setAttribute("stroke-width", "2"); p.setAttribute("vector-effect", "non-scaling-stroke");
+      p.style.filter = "drop-shadow(0 0 4px #a855f7)"; p.style.strokeDasharray = "300"; p.style.strokeDashoffset = "300"; p.style.transition = "stroke-dashoffset " + (2 + Math.random() * 1.5) + "s ease-in " + (q * 0.12) + "s";
+      svg.appendChild(p);
+    }
+    sc.appendChild(svg);
+    at(200, () => svg.querySelectorAll("path").forEach(p => { p.style.strokeDashoffset = "0"; }));
+    [600, 1500, 2300, 3000, 3500].forEach((ms, q) => at(ms, () => tone(1800 - q * 200, 0.12, "square", 0.05)));
+    at(4200, () => { sc.classList.add("acShake"); sc.style.background = "#fff"; tone(60, 1.2, "sawtooth", 0.15, 0, 20); svg.querySelectorAll("path").forEach(p => p.setAttribute("stroke", "#ffffff")); });
+    at(4450, () => { sc.style.transition = "background .8s"; sc.style.background = "#05010a"; svg.style.transition = "opacity 1s"; svg.style.opacity = "0"; });
+    const holeWrap = mk("acCenter"); holeWrap.style.zIndex = 3;
+    const hole = mk("acHole", holeWrap); const disk = mk("acDisk", hole); hole.style.opacity = 0;
+    at(4500, () => { hole.style.opacity = 1; hole.style.width = "320px"; hole.style.height = "320px"; tone(45, 8, "sine", 0.14, 0, 90); });
+    at(5200, () => { sc.classList.remove("acShake"); });
+    const rise = () => { if (!sc.isConnected) return; const p = mk("acRise"); p.style.left = Math.random() * 100 + "%"; p.style.background = Math.random() < 0.5 ? "#a855f7" : "#e9d5ff"; p.style.boxShadow = "0 0 8px #a855f7"; p.style.animationDuration = (2 + Math.random() * 2.5) + "s"; p.addEventListener("animationend", () => p.remove()); setTimeout(rise, 70); };
+    at(4600, rise);
+    const l1 = line("THE LIGHT IS GONE.", "#e9d5ff", "acGlitch"), l2 = line("EVERYTHING FALLS INWARD.", "#e9d5ff", "acGlitch"), l3 = line("WELCOME TO OBLIVION.", "#ffffff", "acGlitch");
+    show(l1, 5200, 8400); show(l2, 8800, 12000); show(l3, 12400, 15600);
+    [5200, 8800, 12400].forEach(ms => at(ms, () => tone(90, 0.6, "sawtooth", 0.06, 0, 45)));
+    at(15800, () => { hole.style.transition = "transform .7s ease-in"; hole.style.transform = "scale(0)"; tone(200, 0.7, "sine", 0.15, 0, 30); });
+    at(16500, () => { sc.style.transition = "background .15s"; sc.style.background = "#ffffff"; });
+    finish(16900);
+  } else if (a.cs === "genesis") {
+    sc.style.transition = "background 4s"; at(100, () => { sc.style.background = "#fffdf5"; });
+    const seedWrap = mk("acCenter"); seedWrap.style.zIndex = 3;
+    const petals = mk("acPetals", seedWrap); const seed = mk("acSeed", seedWrap);
+    let beat = 1000; const thump = () => { if (!sc.isConnected || beat < 0) return; tone(55, 0.18, "sine", 0.25); setTimeout(() => tone(48, 0.2, "sine", 0.2), 160); beat = Math.max(330, beat - 60); seed.style.animationDuration = (beat / 1000) + "s"; setTimeout(thump, beat); };
+    at(600, thump);
+    const ringCols = ["#fbbf24", "#f472b6", "#60a5fa", "#34d399", "#a78bfa", "#fb923c"];
+    let rq = 0; const ring = () => { if (!sc.isConnected || rq > 30) return; const r = mk("acRing"); r.style.borderColor = ringCols[rq++ % ringCols.length]; r.addEventListener("animationend", () => r.remove()); setTimeout(ring, 520); };
+    at(3500, ring);
+    const l1 = line("IN THE BEGINNING, THERE WAS NOTHING.", "#78350f"), l2 = line("THEN A SINGLE SPARK...", "#9d174d"), l3 = line("...AND THEN, THERE WAS YOU.", "#1e3a8a");
+    show(l1, 1500, 5200); show(l2, 5600, 9200); show(l3, 9600, 13400);
+    at(6000, () => { seed.style.width = "60px"; seed.style.height = "60px"; petals.style.opacity = 1; });
+    at(10000, () => { seed.style.width = "160px"; seed.style.height = "160px"; seed.style.boxShadow = "0 0 80px #fde68a,0 0 160px #f0abfc,0 0 260px #93c5fd"; petals.style.transform = "scale(1.6)"; });
+    at(13400, () => { beat = -1; [523, 659, 784, 1047].forEach((f, q) => tone(f, 1.6, "triangle", 0.08, q * 0.12)); seed.style.transition = "width .8s ease-in,height .8s ease-in"; seed.style.width = "3000px"; seed.style.height = "3000px"; });
+    finish(14400);
+  } else {
+    const clockWrap = mk("acCenter"); clockWrap.style.zIndex = 3;
+    const clock = mk("acClock", clockWrap);
+    for (let q = 0; q < 12; q++) { const tk = mk("acTick", clock); tk.style.transform = "rotate(" + (q * 30) + "deg)"; }
+    const hr = mk("acHand", clock); hr.style.height = "80px";
+    const mn = mk("acHand", clock); mn.style.height = "125px"; mn.style.width = "3px";
+    let ang = 0, spd = 2, dir = 1, tickN = 0;
+    const spin = () => { if (!sc.isConnected) return; ang += spd * dir; mn.style.transform = "rotate(" + ang + "deg)"; hr.style.transform = "rotate(" + (ang / 12) + "deg)"; requestAnimationFrame(spin); };
+    spin();
+    const tick = () => { if (!sc.isConnected || tickN < 0) return; tickN++; tone(tickN % 2 ? 2200 : 1700, 0.04, "square", 0.05); setTimeout(tick, Math.max(90, 500 - tickN * 12)); };
+    at(200, tick);
+    at(2500, () => { spd = 8; });
+    at(4500, () => { dir = -1; spd = 14; tone(900, 1.2, "sawtooth", 0.06, 0, 120); });
+    [5000, 5300, 5450, 7000, 7150, 9500, 9600, 9700, 9800].forEach(ms => at(ms, () => sc.classList.toggle("acInvert")));
+    at(10000, () => sc.classList.remove("acInvert"));
+    const flipLine = (txt, from, to) => {
+      const t = line([...txt].reverse().join(""), "#f9a8d4");
+      t.style.transform = "scaleX(-1)"; t.style.transition = "opacity .5s, transform .6s";
+      show(t, from, to);
+      at(from + 1900, () => { t.style.transform = "scaleX(1)"; t.innerHTML = ""; [...txt].forEach((ch, ci) => { const sp = document.createElement("span"); sp.className = "amCh"; sp.textContent = ch; sp.style.setProperty("--i", ci); t.appendChild(sp); }); tone(1400, 0.2, "triangle", 0.07); });
+    };
+    flipLine("WHAT IS TIME?", 1200, 4800);
+    flipLine("YOU ROLLED THIS BEFORE YOU ROLLED IT.", 5300, 9300);
+    flipLine("NOW IT'S ALWAYS BEEN YOURS.", 9800, 13600);
+    at(13600, () => { tickN = -1; spd = 40; clockWrap.style.transition = "transform 1s ease-in"; clockWrap.style.transform = "translate(-50%,-50%) rotate(-720deg) scale(0)"; tone(100, 1, "sawtooth", 0.1, 0, 2000); });
+    at(14600, () => { sc.style.transition = "background .15s"; sc.style.background = "#ffffff"; });
+    finish(15000);
+  }
+}
 function playAuraMythic(a, done) {
   const T = 26200;
   const sync = lumMusicHas && lumMusicOn() ? lumSyncGet() : null;
@@ -1927,6 +2036,10 @@ function playAuraCutscene(a, done, opt) {
   orb.style.clipPath = "none"; orb.style.borderRadius = "50%";
   orb.style.background = "radial-gradient(circle, #ffffff 0%, " + a.c + " 40%, " + a.c2 + " 68%, transparent 70%)";
   orb.style.filter = "drop-shadow(0 0 24px " + a.c + ") drop-shadow(0 0 50px " + a.c2 + ")";
+  if (a.cs) {
+    orb.style.background = a.cs === "oblivion" ? "radial-gradient(circle,#000 0 40%,#a855f7 50%,#1e1b4b 62%,transparent 70%)" : a.cs === "genesis" ? "radial-gradient(circle,#ffffff 0 30%,#fde68a 45%,#f0abfc 60%,transparent 70%)" : "conic-gradient(#ffffff 0 25%,#111827 25% 50%,#ffffff 50% 75%,#111827 75%)";
+    orb.style.filter = a.cs === "oblivion" ? "drop-shadow(0 0 30px #a855f7) drop-shadow(0 0 70px #7c3aed)" : a.cs === "genesis" ? "drop-shadow(0 0 30px #fde68a) drop-shadow(0 0 70px #f0abfc)" : "drop-shadow(0 0 30px #f472b6) drop-shadow(0 0 60px #ffffff)";
+  }
   if (a.mythic) {
     orb.style.background = "none"; orb.style.width = "230px"; orb.style.height = "230px"; orb.style.position = "relative";
     orb.style.filter = "drop-shadow(0 0 16px #ffffff) drop-shadow(0 0 40px #67e8f9) drop-shadow(0 0 80px #22d3ee)";
@@ -2053,6 +2166,7 @@ function auraRoll() {
   if (tenth || daily) auraBeep(daily ? 880 : 740, 0.15);
   auraFlicker(a, () => {
     if (a.mythic) playAuraMythic(a, finish);
+    else if (a.cs) playAuraCustom(a, finish);
     else if (a.n >= 1000) playAuraCutscene(a, finish);
     else if (a.n >= 100) playAuraRare(a, finish);
     else { auraBeep(520 + Math.min(400, a.n * 6), 0.18); setTimeout(finish, 700); }
@@ -2165,6 +2279,7 @@ function renderAuraRoll() {
     auraBusy = true;
     const end = () => { auraBusy = false; lumMusicSync(); };
     if (a.mythic) playAuraMythic(a, end);
+    else if (a.cs) playAuraCustom(a, end);
     else if (a.n >= 1000) playAuraCutscene(a, end);
     else playAuraRare(a, end);
   });
@@ -5444,7 +5559,7 @@ async function deleteComment(postId, key) {
 }
 
 // DANSTAGRAM UPDATES ----
-const DAN_BUILD = 202612191317;
+const DAN_BUILD = 202612191322;
 const DAN_VARIANT = "public";
 const DAN_UPDATE_DIR = "danstagram";
 var danOutdated = null;

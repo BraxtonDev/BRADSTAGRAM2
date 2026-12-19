@@ -1,6 +1,12 @@
 {
   "rolls": [
     {
+      "id": "roll_8e1493a6-9c0a-4f08-b138-c39ea93449e2",
+      "who": "guest_04ff0c85-2b34-4d62-95ad-1ec912580579",
+      "aura": "abyss",
+      "at": "2026-12-19T17:23:42.030Z"
+    },
+    {
       "id": "roll_6170f908-3749-458a-aa00-4120d8021389",
       "who": "guest_04ff0c85-2b34-4d62-95ad-1ec912580579",
       "aura": "eelgod",

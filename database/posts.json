@@ -578,6 +578,14 @@
         "text": "Bro, he also only has one post. It's Oliver d",
         "createdAt": "2026-12-18T19:55:25.060Z",
         "likes": []
+      },
+      {
+        "id": "comment_4e144751-6d55-40d6-bdd3-6f0e4a8dcd31",
+        "authorId": "guest_c597ab9d-368f-4c8f-92ef-56ad175d9f27",
+        "authorName": "odd 4",
+        "text": "that cant lol",
+        "createdAt": "2026-12-19T07:28:30.962Z",
+        "likes": []
       }
     ]
   },

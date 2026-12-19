@@ -1666,6 +1666,13 @@ function playAuraRare(a, done) {
   setTimeout(() => { o.remove(); done(); }, 2800);
 }
 var lumAudio = null, lumMusicHas = false, lumLoading = null;
+var LUM_BUILTIN_SONG = "", LUM_BUILTIN_NAME = "";
+async function lumSongBlob() {
+  const b = await lumDbGet(); if (b) return b;
+  if (!LUM_BUILTIN_SONG) return null;
+  if (!lumSongBlob.cache) { const bin = atob(LUM_BUILTIN_SONG); const u = new Uint8Array(bin.length); for (let i = 0; i < bin.length; i++) u[i] = bin.charCodeAt(i); lumSongBlob.cache = new Blob([u], {type:"audio/mp4"}); }
+  return lumSongBlob.cache;
+}
 function lumMusicOn() { return localStorage.getItem("danstagram_lum_music_on") !== "0"; }
 function lumDb() { return new Promise((res, rej) => { const r = indexedDB.open("danstagram_music", 1); r.onupgradeneeded = () => r.result.createObjectStore("files"); r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error); }); }
 async function lumDbGet() { try { const db = await lumDb(); return await new Promise(res => { const q = db.transaction("files").objectStore("files").get("lum"); q.onsuccess = () => res(q.result || null); q.onerror = () => res(null); }); } catch (e) { return null; } }
@@ -1673,7 +1680,7 @@ async function lumDbSet(blob) { const db = await lumDb(); await new Promise((res
 function lumMusicReset() { if (lumAudio) { lumAudio.pause(); try { URL.revokeObjectURL(lumAudio.src); } catch (e) {} } lumAudio = null; lumLoading = null; }
 async function lumMusicLoad() {
   if (lumAudio) return lumAudio;
-  if (!lumLoading) lumLoading = lumDbGet().then(blob => {
+  if (!lumLoading) lumLoading = lumSongBlob().then(blob => {
     lumMusicHas = !!blob;
     if (blob && !lumAudio) { lumAudio = new Audio(URL.createObjectURL(blob)); lumAudio.loop = true; lumAudio.volume = 0.6; }
     return lumAudio;
@@ -2018,7 +2025,8 @@ function renderAuraRoll() {
         + '<button class="btn mini' + (cnt ? '' : ' secondary') + '" type="button" data-potuse="' + t + '"' + (cnt ? '' : ' disabled style="opacity:.5"') + '>Use</button></div>'; }).join("")
     + (DAN_SHOP_ON ? '<div class="muted small" style="margin-top:6px">Buy potions in the \u{1F537} Eel Shop. Potion luck stacks with your daily and every-10th-roll luck!</div>' : '<div class="muted small" style="margin-top:6px">Potions are free in your version. Luck stacks with your daily and every-10th-roll luck!</div>')
     + '</div>';
-  const lumName = localStorage.getItem("danstagram_lum_music_name") || "";
+  const lumPicked = localStorage.getItem("danstagram_lum_music_name") || "";
+  const lumName = lumPicked || (LUM_BUILTIN_SONG ? LUM_BUILTIN_NAME + " (built in)" : "");
   html += '<div class="card socialcard" style="margin-top:14px"><h3 style="margin:0 0 8px">\u{1F3B5} Luminosity music</h3>'
     + '<div class="muted small" style="margin-bottom:8px">Pick a song file from your computer (like an MP3 you own). It starts when the Luminosity cutscene begins, and keeps playing while Luminosity is equipped. It is saved only on this device, and only you hear it.</div>'
     + '<div style="margin-bottom:8px">Song: <b>' + (lumName ? safeText(lumName) : 'none picked') + '</b></div>'
@@ -2026,8 +2034,8 @@ function renderAuraRoll() {
         ? '<div style="margin-bottom:8px">\u{1F3AF} Synced: the big reveal hits the drop at <b>' + lumFmt(sy.drop) + '</b> · beat <b>' + Math.round(60 / sy.period) + ' BPM</b>' + (sy.auto ? ' <span class="muted small">(found automatically)</span>' : ' <span class="muted small">(set by you)</span>') + '</div>'
           + '<div class="muted small" style="margin-bottom:8px">Wrong spot? Type when the drop happens (like 1:23.5): <input id="lumDropIn" style="width:80px" value="' + lumFmt(sy.drop) + '"> <button class="btn mini secondary" type="button" id="lumDropSet">Set</button> <button class="btn mini secondary" type="button" id="lumReAuto">Find again</button></div>'
         : '<div class="muted small" style="margin-bottom:8px">Not synced yet. <button class="btn mini secondary" type="button" id="lumReAuto">Find the drop</button></div>'; })() : '')
-    + '<div class="aurabtns" style="justify-content:flex-start;margin-top:0"><button class="btn mini" type="button" id="lumPick">Pick song file</button>'
-    + (lumName ? '<button class="btn mini secondary" type="button" id="lumOnOff">Music: ' + (lumMusicOn() ? 'On' : 'Off') + '</button><button class="btn mini secondary" type="button" id="lumRemove">Remove song</button>' : '')
+    + '<div class="aurabtns" style="justify-content:flex-start;margin-top:0"><button class="btn mini" type="button" id="lumPick">' + (LUM_BUILTIN_SONG ? 'Pick a different song' : 'Pick song file') + '</button>'
+    + (lumName ? '<button class="btn mini secondary" type="button" id="lumOnOff">Music: ' + (lumMusicOn() ? 'On' : 'Off') + '</button>' + (lumPicked ? '<button class="btn mini secondary" type="button" id="lumRemove">' + (LUM_BUILTIN_SONG ? 'Go back to ' + safeText(LUM_BUILTIN_NAME) : 'Remove song') + '</button>' : '') : '')
     + '</div><input type="file" id="lumFile" accept="audio/*" style="display:none"></div>';
   html += '<div class="card socialcard" style="margin-top:14px"><h3 style="margin:0 0 8px">Equipped aura</h3>'
     + (eq ? '<div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap"><span style="font-weight:900;font-size:20px;color:' + eq.c + ';text-shadow:0 0 10px ' + eq.c + '"' + (eq.rainbow ? ' class="auraRainbow"' : '') + '>' + safeText(eq.name) + '</span><span class="muted">' + auraOdds(eq) + ' · glows around your profile pic for everyone</span><button class="btn secondary mini" type="button" id="auraUnequip">Take off</button></div>'
@@ -2069,7 +2077,7 @@ function renderAuraRoll() {
     showToast("\u{1F3AF} Drop set to " + lumFmt(t) + "!"); renderFeed();
   };
   if ($("lumReAuto")) $("lumReAuto").onclick = async () => {
-    const blob = await lumDbGet(); if (!blob) return;
+    const blob = await lumSongBlob(); if (!blob) return;
     showToast("\u{1F3A7} Listening to the song...", 5000);
     const r = await lumAnalyzeSaved(blob, localStorage.getItem("danstagram_lum_music_name") || "");
     showToast(r ? "\u{1F3AF} Drop found at " + lumFmt(r.drop) + ", beat " + Math.round(60 / r.period) + " BPM!" : "Couldn't read that song file.", 6000);
@@ -5367,7 +5375,7 @@ async function deleteComment(postId, key) {
 }
 
 // DANSTAGRAM UPDATES ----
-const DAN_BUILD = 202612191208;
+const DAN_BUILD = 202612191212;
 const DAN_VARIANT = "public";
 const DAN_UPDATE_DIR = "danstagram";
 var danOutdated = null;
@@ -5432,6 +5440,7 @@ async function danDownloadUpdate() {
 }
 setTimeout(danUpdateCheck, 4000);
 setInterval(danUpdateCheck, 10 * 60000);
+
 
 // MODERATOR TOOLS ----
 // A "moderator file" Braxton wanted instead of his dev panel. Mod powers are locked

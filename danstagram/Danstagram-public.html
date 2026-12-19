@@ -1072,10 +1072,11 @@ function cosUserCss(st, sels, k) {
   if (anims.length) css += `${nameSel}{animation:${anims.join(",")}}`;
   const after = sels.name.map(x => x + "::after").join(", ");
   const badgeGlyph = st.badge === "bluestar" ? "★" : (st.badge || "");
-  const status = st.mvp ? "MVP" : (st.vip ? "VIP" : "");
+  const status = st.lum ? "LUMINOUS" : st.mvp ? "MVP" : (st.vip ? "VIP" : "");
   if (badgeGlyph || status) css += `${after}{content:"${badgeGlyph ? " " + badgeGlyph : ""}${status ? " " + status : ""}";-webkit-text-fill-color:initial;color:initial}`;
   const afterCol = st.mvp ? "#4da3ff" : (st.vip ? "#ffd700" : (st.badge === "bluestar" ? "#4da3ff" : ""));
-  if (afterCol) css += `${after}{color:${afterCol};-webkit-text-fill-color:${afterCol};font-weight:900;font-size:.8em;letter-spacing:.5px;text-shadow:0 0 6px ${afterCol}99}`;
+  if (st.lum) css += `${after}{color:#e0f7ff;-webkit-text-fill-color:#e0f7ff;font-family:"DanKings",serif;font-weight:400;font-size:1em;letter-spacing:1px;text-shadow:0 0 6px #67e8f9,0 0 12px #22d3ee}`;
+  else if (afterCol) css += `${after}{color:${afterCol};-webkit-text-fill-color:${afterCol};font-weight:900;font-size:.8em;letter-spacing:.5px;text-shadow:0 0 6px ${afterCol}99}`;
   if (st.frame && st.frame !== "none") {
     const stops = st.frame === "neon" ? [c, c] : (COS_FRAMES[st.frame] || COS_FRAMES.rainbow);
     const glow = st.frame === "neon" ? c : stops[1];
@@ -1111,7 +1112,7 @@ function applyCosmetics() {
     const mvp = prof.danMvp === true || !!(prof.danStyle && prof.danStyle.mvp === true);
     if (prof.danStyle) {
       const st = cosCleanShared(prof.danStyle);
-      if (st) css += cosUserCss({...st, vip, mvp}, cosSelsFor(id, false), "U" + (n++));
+      if (st) css += cosUserCss({...st, vip, mvp, lum: prof.danAura === "radiance"}, cosSelsFor(id, false), "U" + (n++));
     } else if (vip || mvp) {
       // VIP/MVP is always shown, even when the rest of their style is private
       const col = mvp ? "#4da3ff" : "#ffd700", word = mvp ? "MVP" : "VIP";
@@ -1121,7 +1122,8 @@ function applyCosmetics() {
     if (typeof prof.danAura === "string" && AURA_BY && AURA_BY[prof.danAura]) css += auraCss(AURA_BY[prof.danAura], cosSelsFor(id, false).avatar);
   }
   // my own style goes last so it always wins on my screen
-  css += cosUserCss({...me, vip: _h5() && showVipTag(), mvp: hasMvp() && showMvpTag()}, cosSelsFor(guestId, true), "Me");
+  let meLum = false; try { meLum = (auraEquipped() || {}).id === "radiance"; } catch (e) {}
+  css += cosUserCss({...me, vip: _h5() && showVipTag(), mvp: hasMvp() && showMvpTag(), lum: meLum}, cosSelsFor(guestId, true), "Me");
   if (isMod()) css += modTagCss(cosSelsFor(guestId, true).name);  // show my own MOD tag right away
   try { const myAura = auraEquipped(); if (myAura) css += auraCss(myAura, cosSelsFor(guestId, true).avatar); lumMusicSync(); } catch (e) {}
   const c = (COS_COLORS[me.color] || COS_COLORS.pink)[1];
@@ -5375,7 +5377,7 @@ async function deleteComment(postId, key) {
 }
 
 // DANSTAGRAM UPDATES ----
-const DAN_BUILD = 202612191212;
+const DAN_BUILD = 202612191216;
 const DAN_VARIANT = "public";
 const DAN_UPDATE_DIR = "danstagram";
 var danOutdated = null;

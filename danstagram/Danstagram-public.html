@@ -1939,6 +1939,27 @@ async function lumSongBlob() {
   if (!lumSongBlob.cache) { const bin = atob(LUM_BUILTIN_SONG); const u = new Uint8Array(bin.length); for (let i = 0; i < bin.length; i++) u[i] = bin.charCodeAt(i); lumSongBlob.cache = new Blob([u], {type:"audio/mp4"}); }
   return lumSongBlob.cache;
 }
+let pixAudio = null;
+async function pixDbGet() { try { const db = await lumDb(); return await new Promise(res => { const q = db.transaction("files").objectStore("files").get("pix"); q.onsuccess = () => res(q.result || null); q.onerror = () => res(null); }); } catch (e) { return null; } }
+async function pixDbSet(blob) { const db = await lumDb(); await new Promise((res, rej) => { const tx = db.transaction("files", "readwrite"); if (blob) tx.objectStore("files").put(blob, "pix"); else tx.objectStore("files").delete("pix"); tx.oncomplete = res; tx.onerror = () => rej(tx.error); }); }
+async function pixMusicStart() {
+  pixMusicStop(true);
+  const b = await pixDbGet(); if (!b) return false;
+  const au = new Audio(URL.createObjectURL(b)); au.volume = 0; pixAudio = au;
+  try { await au.play(); } catch (e) { pixMusicStop(true); return false; }
+  if (typeof lumAudio !== "undefined" && lumAudio) lumAudio.pause();
+  const t0 = performance.now();
+  const fade = () => { if (pixAudio !== au) return; const k = Math.min(1, (performance.now() - t0) / 1000); au.volume = 0.85 * k; if (k < 1) requestAnimationFrame(fade); };
+  fade(); return true;
+}
+function pixMusicStop(now) {
+  const au = pixAudio; if (!au) return; pixAudio = null;
+  const end = () => { au.pause(); try { URL.revokeObjectURL(au.src); } catch (e) {} };
+  if (now) return end();
+  const v0 = au.volume, t0 = performance.now();
+  const fade = () => { const k = Math.min(1, (performance.now() - t0) / 1200); au.volume = Math.max(0, v0 * (1 - k)); if (k < 1) requestAnimationFrame(fade); else end(); };
+  fade();
+}
 function lumMusicOn() { return localStorage.getItem("danstagram_lum_music_on") !== "0"; }
 function lumDb() { return new Promise((res, rej) => { const r = indexedDB.open("danstagram_music", 1); r.onupgradeneeded = () => r.result.createObjectStore("files"); r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error); }); }
 async function lumDbGet() { try { const db = await lumDb(); return await new Promise(res => { const q = db.transaction("files").objectStore("files").get("lum"); q.onsuccess = () => res(q.result || null); q.onerror = () => res(null); }); } catch (e) { return null; } }
@@ -2144,8 +2165,11 @@ function playAuraCustom(a, done) {
     draw();
     const NOTES = [262, 330, 392, 523, 392, 330];
     let ni = 0, arpOn = true;
+    const d0 = done; done = () => { pixMusicStop(); if (d0) d0(); };
+    const songP = pixMusicStart().then(ok => { if (ok) arpOn = false; return ok; });
     const arp = () => { if (!sc.isConnected || !arpOn) return; const el = (performance.now() - t0) / 1000; tone(NOTES[ni % NOTES.length] * (1 + el / TT), 0.09, "square", 0.035); ni++; setTimeout(arp, Math.max(60, 150 - el * 7)); };
-    at(300, arp);
+    at(300, () => songP.then(ok => { if (!ok) arp(); }));
+    const bail = () => { if (!sc.isConnected && !document.getElementById("legendScene")) { pixMusicStop(); return; } setTimeout(bail, 500); }; setTimeout(bail, 500);
     at(TT * 1000 - 1600, () => { sc.classList.add("acShake"); tone(200, 1.6, "sawtooth", 0.06, 0, 1600); });
     at(TT * 1000, () => {
       arpOn = false; sc.classList.remove("acShake"); flashR = 0;
@@ -2585,6 +2609,12 @@ function renderAuraRoll() {
     + '<div class="aurabtns" style="justify-content:flex-start;margin-top:0"><button class="btn mini" type="button" id="lumPick">' + (LUM_BUILTIN_SONG ? 'Pick a different song' : 'Pick song file') + '</button>'
     + (lumName ? '<button class="btn mini secondary" type="button" id="lumOnOff">Music: ' + (lumMusicOn() ? 'On' : 'Off') + '</button>' + (lumPicked ? '<button class="btn mini secondary" type="button" id="lumRemove">' + (LUM_BUILTIN_SONG ? 'Go back to ' + safeText(LUM_BUILTIN_NAME) : 'Remove song') + '</button>' : '') : '')
     + '</div><input type="file" id="lumFile" accept="audio/*" style="display:none"></div>';
+  html += '<div class="card socialcard" style="margin-top:14px"><h3 style="margin:0 0 8px">\u{1F3B5} Pixelation music</h3>'
+    + '<div class="muted small" style="margin-bottom:8px">Pick a song file from your computer. It plays during the Pixelation cutscene. It is saved only on this device, and only you hear it.</div>'
+    + '<div style="margin-bottom:8px">Song: <b>' + (localStorage.getItem("danstagram_pix_music_name") ? safeText(localStorage.getItem("danstagram_pix_music_name")) : 'none picked (plays 8-bit beeps)') + '</b></div>'
+    + '<div class="aurabtns" style="justify-content:flex-start;margin-top:0"><button class="btn mini" type="button" id="pixPick">Pick song file</button>'
+    + (localStorage.getItem("danstagram_pix_music_name") ? '<button class="btn mini secondary" type="button" id="pixRemove">Remove song</button>' : '')
+    + '</div><input type="file" id="pixFile" accept="audio/*" style="display:none"></div>';
   html += '<div class="card socialcard" style="margin-top:14px"><h3 style="margin:0 0 8px">Equipped aura</h3>'
     + (eq ? '<div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap"><span style="font-weight:900;font-size:20px;color:' + eq.c + ';text-shadow:0 0 10px ' + eq.c + '"' + (eq.rainbow ? ' class="auraRainbow"' : '') + '>' + safeText(eq.name) + '</span><span class="muted">' + auraOdds(eq) + ' · glows around your profile pic for everyone</span><button class="btn secondary mini" type="button" id="auraUnequip">Take off</button></div>'
           : '<div class="muted">No aura equipped. Roll to get one!</div>')
@@ -2603,6 +2633,16 @@ function renderAuraRoll() {
   $("auraAutoBtn").onclick = () => { auraAuto = !auraAuto; renderFeed(); if (auraAuto) { auraRoll(); showToast("\u{1F3B2} Auto Roll is on. It keeps rolling even if you go to other tabs!", 4500); } };
   if ($("auraUnequip")) $("auraUnequip").onclick = () => { const x = auraLoad(); x.equipped = ""; auraSave(x); applyCosmetics(); cosQueueSync(); renderFeed(); };
   $("lumPick").onclick = () => $("lumFile").click();
+  $("pixPick").onclick = () => $("pixFile").click();
+  $("pixFile").onchange = async () => {
+    const f = $("pixFile").files[0]; if (!f) return;
+    if (!/^audio\//.test(f.type || "") && !/\.(mp3|m4a|ogg|wav|flac|aac|opus)$/i.test(f.name)) return showToast("That doesn't look like a song file.");
+    if (f.size > 60 * 1024 * 1024) return showToast("That file is too big (max 60 MB).");
+    try { await pixDbSet(f); } catch (e) { return showToast("Couldn't save the song: " + e.message); }
+    localStorage.setItem("danstagram_pix_music_name", f.name.slice(0, 80));
+    showToast("\u{1F3B5} Song saved! It will play during the Pixelation cutscene.", 5000); renderFeed();
+  };
+  if ($("pixRemove")) $("pixRemove").onclick = async () => { try { await pixDbSet(null); } catch (e) {} localStorage.removeItem("danstagram_pix_music_name"); renderFeed(); };
   $("lumFile").onchange = async () => {
     const f = $("lumFile").files[0]; if (!f) return;
     if (!/^audio\//.test(f.type || "") && !/\.(mp3|m4a|ogg|wav|flac|aac|opus)$/i.test(f.name)) return showToast("That doesn't look like a song file.");
@@ -5958,7 +5998,7 @@ async function deleteComment(postId, key) {
 }
 
 // DANSTAGRAM UPDATES ----
-const DAN_BUILD = 202612191950;
+const DAN_BUILD = 202612192001;
 const DAN_VARIANT = "public";
 const DAN_UPDATE_DIR = "danstagram";
 var danOutdated = null;

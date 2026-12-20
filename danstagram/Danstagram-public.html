@@ -2143,12 +2143,13 @@ function playAuraCustom(a, done) {
     const ctx = cv2.getContext("2d"); const t0 = performance.now(); const TT = 13.2;
     const stars = []; for (let q = 0; q < 70; q++) stars.push([Math.floor(Math.random() * Wd), Math.floor(Math.random() * H), Math.random() * 6.283]);
     const hsl = (h, l) => { h = ((h % 360) + 360) % 360; const c = (1 - Math.abs(2 * l - 1)), x = c * (1 - Math.abs((h / 60) % 2 - 1)), m = l - c / 2; const [r, g, b2] = h < 60 ? [c, x, 0] : h < 120 ? [x, c, 0] : h < 180 ? [0, c, x] : h < 240 ? [0, x, c] : h < 300 ? [x, 0, c] : [c, 0, x]; return "rgb(" + Math.round((r + m) * 255) + "," + Math.round((g + m) * 255) + "," + Math.round((b2 + m) * 255) + ")"; };
-    const orb = (cx, cy, rad, spin) => {
+    const orb = (cx, cy, rad, spin, hue0) => {
       const R = Math.ceil(rad);
       for (let y = -R; y <= R; y++) for (let x = -R; x <= R; x++) {
         const d = Math.hypot(x, y); if (d > rad) continue;
-        const hue = Math.round(((Math.atan2(y, x) + spin) * 57.3 + d * 9) / 30) * 30;
-        const l = d < rad * 0.28 ? 0.95 : d > rad - 1.2 ? 0.35 : 0.62 - (d / rad) * 0.12;
+        const band = Math.floor(((Math.atan2(y, x) + spin) * 57.3 + d * 9) / 30) % 2 === 0;
+        const hue = hue0;
+        const l = d < rad * 0.28 ? 0.95 : d > rad - 1.2 ? 0.3 : (band ? 0.62 : 0.48) - (d / rad) * 0.1;
         ctx.fillStyle = hsl(hue, l); ctx.fillRect(Math.round(cx + x), Math.round(cy + y), 1, 1);
       }
     };
@@ -2164,8 +2165,8 @@ function playAuraCustom(a, done) {
       const sh = p > 0.85 ? (Math.random() - 0.5) * 3 : 0;
       if (p < 1) {
         ctx.globalAlpha = 0.7;
-        orb(Wd / 2 + Math.cos(ang) * dist + sh, H / 2 + Math.sin(ang) * dist * 0.62, rad, t * 1.4);
-        orb(Wd / 2 - Math.cos(ang) * dist + sh, H / 2 - Math.sin(ang) * dist * 0.62, rad, -t * 1.4);
+        orb(Wd / 2 + Math.cos(ang) * dist + sh, H / 2 + Math.sin(ang) * dist * 0.62, rad, t * 1.4, (t * 120) % 360);
+        orb(Wd / 2 - Math.cos(ang) * dist + sh, H / 2 - Math.sin(ang) * dist * 0.62, rad, -t * 1.4, (t * 120) % 360);
       }
       ctx.globalAlpha = 1;
       if (flashR >= 0) { flashR += 2.2; for (let k = 0; k < 3; k++) { ctx.strokeStyle = hsl(t * 300 + k * 120, 0.6); ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(Wd / 2, H / 2, Math.max(1, flashR - k * 7), 0, 6.283); ctx.stroke(); } }
@@ -6008,7 +6009,7 @@ async function deleteComment(postId, key) {
 }
 
 // DANSTAGRAM UPDATES ----
-const DAN_BUILD = 202612192014;
+const DAN_BUILD = 202612192016;
 const DAN_VARIANT = "public";
 const DAN_UPDATE_DIR = "danstagram";
 var danOutdated = null;

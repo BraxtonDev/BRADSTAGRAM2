@@ -1631,5 +1631,9 @@
   },
   "guest_139045f7-5d02-4490-9613-29d8f59a0c28": {
     "danAura": "pixelation"
+  },
+  "guest_87969d85-7104-4adf-81e0-6146d8e98976": {
+    "danVip": true,
+    "danMvp": true
   }
 }

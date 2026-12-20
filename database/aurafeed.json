@@ -1,6 +1,12 @@
 {
   "rolls": [
     {
+      "id": "roll_4965ced4-db79-48ee-8547-33566f442548",
+      "who": "guest_04ff0c85-2b34-4d62-95ad-1ec912580579",
+      "aura": "glitch",
+      "at": "2026-12-20T01:38:57.883Z"
+    },
+    {
       "id": "roll_832c653d-26a5-49bf-90a4-ff4d5afdafdd",
       "who": "guest_04ff0c85-2b34-4d62-95ad-1ec912580579",
       "aura": "eeleternal",
@@ -173,12 +179,6 @@
       "who": "guest_04ff0c85-2b34-4d62-95ad-1ec912580579",
       "aura": "celestial",
       "at": "2026-12-19T19:56:18.531Z"
-    },
-    {
-      "id": "roll_066da4a2-3f4c-4999-b6a8-9d6f52dfb4f7",
-      "who": "guest_04ff0c85-2b34-4d62-95ad-1ec912580579",
-      "aura": "eclipse",
-      "at": "2026-12-19T19:56:11.205Z"
     }
   ]
 }

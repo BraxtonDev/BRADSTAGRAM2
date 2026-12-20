@@ -231,6 +231,8 @@ html{background:var(--bg)}body{background:transparent}#cosCanvas{position:fixed;
 #legendScene .lgSub.pixFont{font-size:13px;margin-top:14px}
 #auraCustom .acText.acPix{font-family:"Courier New",ui-monospace,monospace;font-weight:900;font-size:30px;letter-spacing:5px;text-shadow:4px 4px 0 #000,0 0 14px currentColor;background:#000000cc;padding:10px 0}
 #auraCustom .acPixCv{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated;image-rendering:crisp-edges;z-index:1}
+#auraCustom .acPixGlow{image-rendering:auto;filter:blur(9px) brightness(1.7);mix-blend-mode:screen;opacity:.9;z-index:2}
+#auraCustom .acPixHi{position:absolute;inset:0;width:100%;height:100%;z-index:3;pointer-events:none}
 #auraCustom .acPixBlk{position:absolute;z-index:4;image-rendering:pixelated;animation:acPixFall var(--t) steps(12) forwards}
 @keyframes acPixFall{0%{transform:none;opacity:1}100%{transform:translate(var(--dx),var(--dy)) rotate(var(--r));opacity:0}}
 #auraCustom .acText .amCh{display:inline-block;white-space:pre;opacity:0}
@@ -2138,38 +2140,83 @@ function playAuraCustom(a, done) {
     finish(14400);
   } else if (a.cs === "pixel") {
     sc.style.background = "#000000";
-    const cv2 = document.createElement("canvas"); cv2.className = "acPixCv"; sc.appendChild(cv2);
-    const H = 108, Wd = Math.max(80, Math.round(H * (innerWidth || 16) / (innerHeight || 9))); cv2.width = Wd; cv2.height = H;
-    const ctx = cv2.getContext("2d"); const t0 = performance.now(); const TT = 13.2;
-    const stars = []; for (let q = 0; q < 70; q++) stars.push([Math.floor(Math.random() * Wd), Math.floor(Math.random() * H), Math.random() * 6.283]);
-    const hsl = (h, l) => { h = ((h % 360) + 360) % 360; const c = (1 - Math.abs(2 * l - 1)), x = c * (1 - Math.abs((h / 60) % 2 - 1)), m = l - c / 2; const [r, g, b2] = h < 60 ? [c, x, 0] : h < 120 ? [x, c, 0] : h < 180 ? [0, c, x] : h < 240 ? [0, x, c] : h < 300 ? [x, 0, c] : [c, 0, x]; return "rgb(" + Math.round((r + m) * 255) + "," + Math.round((g + m) * 255) + "," + Math.round((b2 + m) * 255) + ")"; };
-    const orb = (cx, cy, rad, spin, hue0) => {
-      const R = Math.ceil(rad);
-      for (let y = -R; y <= R; y++) for (let x = -R; x <= R; x++) {
+    const mkCv = cls => { const c = document.createElement("canvas"); c.className = cls; sc.appendChild(c); return c; };
+    const H = 108, Wd = Math.max(80, Math.round(H * (innerWidth || 16) / (innerHeight || 9)));
+    const cv2 = mkCv("acPixCv"); cv2.width = Wd; cv2.height = H;
+    const glow = mkCv("acPixCv acPixGlow"); glow.width = Wd; glow.height = H;
+    const hi = mkCv("acPixHi"); const HW = innerWidth || 1000, HH = innerHeight || 650; hi.width = HW; hi.height = HH;
+    const ctx = cv2.getContext("2d"), gctx = glow.getContext("2d"), hctx = hi.getContext("2d");
+    const SX = HW / Wd, SY = HH / H;
+    const t0 = performance.now(); const TT = 13.2;
+    const hueAt = t => (80 + t * 40) % 360;
+    const rgbOf = h => { h = ((h % 360) + 360) % 360; const x = 1 - Math.abs((h / 60) % 2 - 1); const r = h < 60 ? [1, x, 0] : h < 120 ? [x, 1, 0] : h < 180 ? [0, 1, x] : h < 240 ? [0, x, 1] : h < 300 ? [x, 0, 1] : [1, 0, x]; return r.map(v => v * 255); };
+    const shade = (c, l) => l < 0.5 ? c * l * 2 : c + (255 - c) * (l - 0.5) * 2;
+    const hs = (h, l, al) => "hsla(" + Math.round(h) + ",100%," + Math.round(l * 100) + "%," + al + ")";
+    const R = Math.random;
+    const blocks = []; for (let q = 0; q < 14; q++) blocks.push({x: R() * Wd, y: R() * H, s: 6 + Math.floor(R() * 4) * 4, vx: (R() - 0.5) * 0.08, vy: (R() - 0.5) * 0.06, a: 0.05 + R() * 0.08});
+    const motes = []; const newMote = m => { m.r = 50 + R() * 60; m.th = R() * 6.283; m.sp = 0.1 + R() * 0.25; m.b = R() < 0.3; return m; };
+    for (let q = 0; q < 90; q++) { const m = newMote({}); m.r = 5 + R() * 100; motes.push(m); }
+    const arcs = []; for (let q = 0; q < 18; q++) arcs.push({rf: 0.35 + R() * 0.95, a0: R() * 6.283, sp: 0.8 + R() * 2.2, len: 0.4 + R() * 1.1, w: 0.8 + R() * 2.2, al: 0.25 + R() * 0.5});
+    const streakOff = [0, 1].map(() => [0, 0, 0, 0, 0].map(() => ({o: (R() - 0.5) * 40, L: 140 + R() * 260, w: 1 + R() * 2.5})));
+    const hist = [[], []];
+    let flashR = -1, burst = 0;
+    const orb = (cx, cy, rad, spin, rgb) => {
+      const Rr = Math.ceil(rad);
+      for (let y = -Rr; y <= Rr; y++) for (let x = -Rr; x <= Rr; x++) {
         const d = Math.hypot(x, y); if (d > rad) continue;
-        const band = Math.floor(((Math.atan2(y, x) + spin) * 57.3 + d * 9) / 30) % 2 === 0;
-        const hue = hue0;
-        const l = d < rad * 0.28 ? 0.95 : d > rad - 1.2 ? 0.3 : (band ? 0.62 : 0.48) - (d / rad) * 0.1;
-        ctx.fillStyle = hsl(hue, l); ctx.fillRect(Math.round(cx + x), Math.round(cy + y), 1, 1);
+        const band = Math.floor(((Math.atan2(y, x) + spin) * 57.3 + d * 14) / 36) % 2 === 0;
+        const l = d < rad * 0.3 ? 0.93 : d > rad - 1.2 ? 0.55 : (band ? 0.7 : 0.45);
+        ctx.fillStyle = "rgb(" + Math.round(shade(rgb[0], l)) + "," + Math.round(shade(rgb[1], l)) + "," + Math.round(shade(rgb[2], l)) + ")"; ctx.fillRect(Math.round(cx + x), Math.round(cy + y), 1, 1);
       }
+      for (let g = 0; g < 3; g++) if (R() < 0.5) { ctx.fillStyle = "rgba(255,255,255,0.85)"; ctx.fillRect(Math.round(cx + (R() - 0.5) * rad * 1.4), Math.round(cy + (R() - 0.5) * rad * 1.4), 1 + Math.floor(R() * 3), 1); }
     };
-    let flashR = -1;
     const draw = () => {
       if (!sc.isConnected) return;
-      const t = (performance.now() - t0) / 1000, p = Math.min(1, t / TT);
-      ctx.globalAlpha = 1; ctx.fillStyle = "#000000"; ctx.fillRect(0, 0, Wd, H);
-      for (const st of stars) { if (Math.sin(t * 3 + st[2]) > 0.3) { ctx.fillStyle = hsl(st[2] * 57 + t * 40, 0.75); ctx.fillRect(st[0], st[1], 1, 1); } }
-      const dist = 62 * (1 - Math.pow(p, 1.6)) + 2;
-      const ang = 0.5 * t + 0.035 * t * t;
-      const rad = 11 + Math.sin(t * 4) * 0.8 + p * 4;
-      const sh = p > 0.85 ? (Math.random() - 0.5) * 3 : 0;
-      if (p < 1) {
-        ctx.globalAlpha = 0.7;
-        orb(Wd / 2 + Math.cos(ang) * dist + sh, H / 2 + Math.sin(ang) * dist * 0.62, rad, t * 1.4, (t * 120) % 360);
-        orb(Wd / 2 - Math.cos(ang) * dist + sh, H / 2 - Math.sin(ang) * dist * 0.62, rad, -t * 1.4, (t * 120) % 360);
+      const t = (performance.now() - t0) / 1000, p = Math.min(1, t / TT), hue = hueAt(t), rgb = rgbOf(hue);
+      const cx = Wd / 2, cy = H / 2;
+      const Rv = (4 + 22 * Math.min(1, t / 5) + p * 7 + Math.sin(t * 5) * 0.6) + burst;
+      if (flashR >= 0) burst += 1.6;
+      const rot = t * 0.35, cr = Math.cos(rot), sr = Math.sin(rot);
+      const img = ctx.createImageData(Wd, H), D = img.data;
+      const Rb = Math.ceil(Rv * 1.42);
+      for (let y = Math.max(0, Math.floor(cy - Rb)); y < Math.min(H, Math.ceil(cy + Rb)); y++) for (let x = Math.max(0, Math.floor(cx - Rb)); x < Math.min(Wd, Math.ceil(cx + Rb)); x++) {
+        const dx = x - cx + 0.5, dy = y - cy + 0.5;
+        const u = dx * cr - dy * sr, v = dx * sr + dy * cr, sq = Math.max(Math.abs(u), Math.abs(v));
+        if (sq > Rv) continue;
+        const r = Math.hypot(dx, dy), th = Math.atan2(dy, dx);
+        let l, al;
+        if (sq > Rv * 0.8) { const k = (Math.floor(u / 3 + t * 3) + Math.floor(v / 3)) & 1; l = k ? 0.75 : 0.42; al = 0.95; }
+        else if (r < Rv * 0.2) { l = 0.1 + R() * 0.08; al = 1; }
+        else { const sw = Math.sin(th * 3 + r * 0.3 - t * 3.4); if (sw > 0.6) { l = 0.55 + (sw - 0.6) * 0.8 + R() * 0.12; al = 0.9; } else { l = 0.16 + 0.1 * Math.sin(th * 5 - t * 2 + r * 0.5) + (((x * 7 + y * 13) % 5) === 0 ? 0.15 : 0); al = 0.7; } }
+        const o = (y * Wd + x) * 4; D[o] = shade(rgb[0], l) * al; D[o + 1] = shade(rgb[1], l) * al; D[o + 2] = shade(rgb[2], l) * al; D[o + 3] = 255;
       }
-      ctx.globalAlpha = 1;
-      if (flashR >= 0) { flashR += 2.2; for (let k = 0; k < 3; k++) { ctx.strokeStyle = hsl(t * 300 + k * 120, 0.6); ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(Wd / 2, H / 2, Math.max(1, flashR - k * 7), 0, 6.283); ctx.stroke(); } }
+      for (let o = 3; o < D.length; o += 4) if (!D[o]) D[o] = 255;
+      ctx.putImageData(img, 0, 0);
+      for (const b of blocks) { b.x = (b.x + b.vx + Wd) % Wd; b.y = (b.y + b.vy + H) % H; ctx.fillStyle = hs(hue, 0.5, b.a); ctx.fillRect(Math.round(b.x), Math.round(b.y), b.s, b.s); }
+      for (const m of motes) { m.th += 0.012 + 0.6 / (m.r + 8); m.r -= m.sp * (1 + p * 2.5); if (m.r < 2) newMote(m); ctx.fillStyle = m.b ? "#ffffff" : hs(hue, 0.7, 0.9); ctx.fillRect(Math.round(cx + Math.cos(m.th) * m.r), Math.round(cy + Math.sin(m.th) * m.r * 0.9), 1, 1); }
+      const dist = 78 * (1 - Math.pow(p, 1.5)) + 1;
+      const ang = -0.6 + 0.35 * t + 0.03 * t * t;
+      const rad = 9 + Math.sin(t * 4) * 0.5 + p * 1.5;
+      const sh = p > 0.85 ? (R() - 0.5) * 3 : 0;
+      const pos = [[cx + Math.cos(ang) * dist + sh, cy + Math.sin(ang) * dist * 0.62], [cx - Math.cos(ang) * dist + sh, cy - Math.sin(ang) * dist * 0.62]];
+      if (p < 1) { ctx.globalAlpha = 0.85; orb(pos[0][0], pos[0][1], rad, t * 1.6, rgb); orb(pos[1][0], pos[1][1], rad, -t * 1.6, rgb); ctx.globalAlpha = 1; }
+      if (flashR >= 0) { flashR += 2.2; for (let k = 0; k < 3; k++) { ctx.strokeStyle = hs(hue, 0.6 + k * 0.12, 1); ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(cx, cy, Math.max(1, flashR - k * 7), 0, 6.283); ctx.stroke(); } }
+      gctx.clearRect(0, 0, Wd, H); gctx.drawImage(cv2, 0, 0);
+      hctx.clearRect(0, 0, HW, HH); hctx.globalCompositeOperation = "lighter"; hctx.lineCap = "round";
+      const hx = cx * SX, hy = cy * SY;
+      for (const a2 of arcs) { const rr = a2.rf * Rv * SY * 1.1; const st = a2.a0 + t * a2.sp; hctx.strokeStyle = hs(hue, 0.72, a2.al); hctx.lineWidth = a2.w; hctx.beginPath(); hctx.ellipse(hx, hy, rr, rr, 0, st, st + a2.len); hctx.stroke(); }
+      if (p < 1) pos.forEach((pp, k) => {
+        const ox = pp[0] * SX, oy = pp[1] * SY, hh = hist[k]; hh.unshift([ox, oy]); if (hh.length > 24) hh.pop();
+        for (let q = 1; q < hh.length; q++) { hctx.strokeStyle = hs(hue, 0.75, (1 - q / hh.length) * 0.8); hctx.lineWidth = rad * SY * 0.9 * (1 - q / hh.length); hctx.beginPath(); hctx.moveTo(hh[q - 1][0], hh[q - 1][1]); hctx.lineTo(hh[q][0], hh[q][1]); hctx.stroke(); }
+        const tail = hh[hh.length - 1]; let vx = ox - tail[0], vy = oy - tail[1]; const vl = Math.hypot(vx, vy) || 1; vx /= vl; vy /= vl;
+        for (const so of streakOff[k]) { const sx = ox - vy * so.o, sy = oy + vx * so.o; const ex = sx - vx * so.L, ey = sy - vy * so.L; const gr = hctx.createLinearGradient(sx, sy, ex, ey); gr.addColorStop(0, hs(hue, 0.8, 0.9)); gr.addColorStop(1, hs(hue, 0.6, 0)); hctx.strokeStyle = gr; hctx.lineWidth = so.w; hctx.beginPath(); hctx.moveTo(sx, sy); hctx.lineTo(ex, ey); hctx.stroke(); }
+        const rr = rad * SY * 1.9;
+        hctx.strokeStyle = hs(hue, 0.75, 0.8); hctx.lineWidth = 1.5; hctx.beginPath(); hctx.arc(ox, oy, rr, 0, 6.283); hctx.stroke();
+        hctx.lineWidth = 3; hctx.beginPath(); hctx.arc(ox, oy, rr * 1.22, t * 2.2 + k * 3, t * 2.2 + k * 3 + 1.3); hctx.stroke();
+        hctx.setLineDash([3, 7]); hctx.lineDashOffset = -t * 40; hctx.lineWidth = 1; hctx.beginPath(); hctx.arc(ox, oy, rr * 1.45, 0, 6.283); hctx.stroke(); hctx.setLineDash([]);
+      });
+      for (let q = 0; q < 5; q++) { const sxp = (Math.sin(q * 91.7) * 0.5 + 0.5) * HW, syp = (Math.cos(q * 47.3) * 0.5 + 0.5) * HH, k = Math.max(0, Math.sin(t * 2.5 + q * 1.7)); if (k < 0.05) continue; const L = 14 * k; hctx.strokeStyle = hs(hue, 0.85, k); hctx.lineWidth = 1.5; hctx.beginPath(); hctx.moveTo(sxp - L, syp); hctx.lineTo(sxp + L, syp); hctx.moveTo(sxp, syp - L); hctx.lineTo(sxp, syp + L); hctx.stroke(); }
+      hctx.globalCompositeOperation = "source-over";
       requestAnimationFrame(draw);
     };
     draw();
@@ -2185,10 +2232,10 @@ function playAuraCustom(a, done) {
       arpOn = false; sc.classList.remove("acShake"); flashR = 0;
       tone(80, 1.4, "square", 0.12, 0, 40); tone(1600, 0.8, "square", 0.05, 0, 3200);
       sc.style.transition = "none"; sc.style.filter = "brightness(3)"; setTimeout(() => { sc.style.transition = "filter .4s"; sc.style.filter = ""; }, 70);
-      const PALB = ["#ff004d", "#ffa300", "#ffec27", "#00e436", "#29adff", "#ff77a8", "#ffffff"];
+      const hNow = hueAt((performance.now() - t0) / 1000); const PALB = [hs(hNow, 0.5, 1), hs(hNow, 0.7, 1), hs(hNow, 0.35, 1), "#ffffff", hs(hNow, 0.6, 1), hs(hNow, 0.8, 1), hs(hNow, 0.45, 1)];
       for (let q = 0; q < 70; q++) { const bk = mk("acPixBlk"); const sz = 10 + Math.floor(Math.random() * 4) * 10; bk.style.width = sz + "px"; bk.style.height = sz + "px"; bk.style.left = "calc(50% - " + sz / 2 + "px)"; bk.style.top = "calc(50% - " + sz / 2 + "px)"; bk.style.background = PALB[q % 7]; const an = Math.random() * 6.283, ds = 200 + Math.random() * 600; bk.style.setProperty("--dx", Math.cos(an) * ds + "px"); bk.style.setProperty("--dy", Math.sin(an) * ds + "px"); bk.style.setProperty("--r", (Math.floor(Math.random() * 4) * 90) + "deg"); bk.style.setProperty("--t", (0.8 + Math.random() * 0.6) + "s"); }
     });
-    at(TT * 1000 + 1100, () => { sc.style.transition = "background .15s"; sc.style.background = "#ffffff"; cv2.style.opacity = 0; });
+    at(TT * 1000 + 1100, () => { sc.style.transition = "background .15s"; sc.style.background = "#ffffff"; cv2.style.opacity = 0; glow.style.opacity = 0; hi.style.opacity = 0; });
     finish(TT * 1000 + 1500);
   } else if (a.cs === "supernova") {
     const wrap = mk("acCenter"); wrap.style.zIndex = 3;
@@ -6009,7 +6056,7 @@ async function deleteComment(postId, key) {
 }
 
 // DANSTAGRAM UPDATES ----
-const DAN_BUILD = 202612192016;
+const DAN_BUILD = 202612192031;
 const DAN_VARIANT = "public";
 const DAN_UPDATE_DIR = "danstagram";
 var danOutdated = null;

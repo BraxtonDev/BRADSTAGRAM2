@@ -1,13 +1,13 @@
 {
-  "version": 202612192014,
+  "version": 202612192016,
   "public": {
     "file": "Danstagram-public.html",
-    "sha": "3d885463a6c78e71649a7d95b393ba4c4cbd7a7659c0b6268ba5f6dc949e44da",
-    "sig": "cvKRNCtpprNMZrWjidpFJaxmCGL2uxKQP+llz6lRuy2Z2FDzUUsCmSenfzuuLALC0uLZwlW6rb5h8GdM1mIcSg=="
+    "sha": "79da0605ed48a575166c2df8207a6b09a3280b6c70534b744c5a4b64af535f76",
+    "sig": "F/nyMXsRO0E+ZQW2qDDb1YBd8roD5plQyg2c0+PCQnQKtpeU6gQY7ZIbYE2MAk2I+Fcsf6m+EgQfg5HUQ5NbmQ=="
   },
   "mod": {
     "file": "Danstagram-mod.enc",
-    "sha": "92e80ae5f31303e546411a4b40bca27c80246877690f79b81050e46668ff20a0",
-    "sig": "BpPG/0bzauHuS0bvkgjMGdeB43tiVzFNN6z4+pKBFa3SiGWBYASRC5wHaUUq9fRnoHLN2zZMNLqiZIjEM3H2jw=="
+    "sha": "83351c219d88e3db24af68c87d8813765386087c18aeec408ea0462af2d56e0d",
+    "sig": "rVfiHR24RgC5EzL5bjkQCFnXCZ0Ij+cpu8Hu5ggnfZKfRGNYKs1U3klR8DPCJuv7+dAXt/l+8Q5dIuCs/dV2Vg=="
   }
 }

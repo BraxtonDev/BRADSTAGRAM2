@@ -222,6 +222,10 @@ html{background:var(--bg)}body{background:transparent}#cosCanvas{position:fixed;
 #auraCustom .acCenter{position:absolute;left:50%;top:45%;transform:translate(-50%,-50%)}
 #auraCustom .acText{position:absolute;left:5%;right:5%;bottom:11%;text-align:center;font-family:"DanKings",serif;font-size:34px;letter-spacing:1px;opacity:0;transition:opacity .5s;z-index:5}
 #auraCustom .acText.on{opacity:1}
+#auraCustom .acText.acPix{font-family:"Courier New",ui-monospace,monospace;font-weight:900;font-size:30px;letter-spacing:5px;text-shadow:4px 4px 0 #000,0 0 14px currentColor;background:#000000cc;padding:10px 0}
+#auraCustom .acPixCv{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated;image-rendering:crisp-edges;z-index:1}
+#auraCustom .acPixBlk{position:absolute;z-index:4;image-rendering:pixelated;animation:acPixFall var(--t) steps(12) forwards}
+@keyframes acPixFall{0%{transform:none;opacity:1}100%{transform:translate(var(--dx),var(--dy)) rotate(var(--r));opacity:0}}
 #auraCustom .acText .amCh{display:inline-block;white-space:pre;opacity:0}
 #auraCustom .acText.on .amCh{animation:amCh .6s cubic-bezier(.2,.8,.3,1) forwards;animation-delay:calc(var(--i) * 55ms)}
 .acGlitch{animation:acGlitch .22s steps(2) infinite}
@@ -1721,6 +1725,7 @@ var AURAS = [
   {id:"oblivion", name:"Oblivion", n:5000000, c:"#a855f7", c2:"#e9d5ff", cs:"oblivion"},
   {id:"genesis", name:"Genesis", n:20000000, c:"#fde68a", c2:"#f0abfc", cs:"genesis", rainbow:true},
   {id:"paradox", name:"Paradox", n:100000000, c:"#e5e7eb", c2:"#f472b6", cs:"paradox"},
+  {id:"pixelation", name:"Pixelation", n:150000000, c:"#22d3ee", c2:"#f472b6", cs:"pixel", rainbow:true},
   {id:"supernova", name:"Supernova", n:250000000, c:"#fb923c", c2:"#fde047", cs:"supernova"},
   {id:"frostbound", name:"Frostbound", n:400000000, c:"#bae6fd", c2:"#e0f2fe", cs:"frost"},
   {id:"sovereign", name:"Sovereign", n:750000000, c:"#facc15", c2:"#fef3c7", cs:"sovereign"},
@@ -2103,6 +2108,52 @@ function playAuraCustom(a, done) {
     at(10000, () => { seed.style.width = "160px"; seed.style.height = "160px"; seed.style.boxShadow = "0 0 80px #fde68a,0 0 160px #f0abfc,0 0 260px #93c5fd"; petals.style.transform = "scale(1.6)"; });
     at(13400, () => { beat = -1; [523, 659, 784, 1047].forEach((f, q) => tone(f, 1.6, "triangle", 0.08, q * 0.12)); seed.style.transition = "width .8s ease-in,height .8s ease-in"; seed.style.width = "3000px"; seed.style.height = "3000px"; });
     finish(14400);
+  } else if (a.cs === "pixel") {
+    sc.style.background = "#000000";
+    const cv = mk("acPixCv"); const cv2 = document.createElement("canvas"); cv2.className = "acPixCv"; sc.replaceChild(cv2, cv);
+    const ctx = cv2.getContext("2d"); let res = 4, glitch = 0, dying = false; const t0 = performance.now();
+    const PAL = [[0,0,0],[29,43,83],[126,37,83],[0,135,81],[171,82,54],[95,87,79],[194,195,199],[255,241,232],[255,0,77],[255,163,0],[255,236,39],[0,228,54],[41,173,255],[131,118,156],[255,119,168],[255,204,170]];
+    const draw = () => {
+      if (!sc.isConnected) return;
+      const t = (performance.now() - t0) / 1000;
+      const H = Math.max(2, Math.round(res)), Wd = Math.max(3, Math.round(res * 16 / 9));
+      if (cv2.width !== Wd || cv2.height !== H) { cv2.width = Wd; cv2.height = H; }
+      const img = ctx.createImageData(Wd, H); const d = img.data;
+      const rot = t * 0.9, cr = Math.cos(rot), sr = Math.sin(rot);
+      for (let y = 0; y < H; y++) {
+        const sh = glitch && Math.random() < 0.12 ? Math.floor((Math.random() - 0.5) * Wd * 0.3) : 0;
+        for (let x = 0; x < Wd; x++) {
+          const u = ((x + sh) / Wd - 0.5) * 1.78, v = y / H - 0.5;
+          const ru = u * cr - v * sr, rv = u * sr + v * cr;
+          const star = Math.abs(ru) * Math.abs(rv) * 40 + Math.hypot(ru, rv) * 1.4;
+          const pl = Math.sin(u * 9 + t * 2) + Math.sin(v * 11 - t * 1.6) + Math.sin((u + v) * 7 + t * 2.4);
+          let ci;
+          if (star < 0.3) ci = star < 0.12 ? 7 : 10;
+          else if (star < 0.45) ci = [12, 14, 11][Math.floor(t * 3) % 3];
+          else { const k = Math.floor((pl + 3) * 1.6 + t * 2) % 6; ci = dying ? [0, 1, 0, 2, 0, 1][k] : [1, 2, 13, 12, 14, 1][k]; if (Math.hypot(u, v) > 0.75) ci = 0; }
+          const c = PAL[ci], o = (y * Wd + x) * 4; d[o] = c[0]; d[o + 1] = c[1]; d[o + 2] = c[2]; d[o + 3] = 255;
+        }
+      }
+      ctx.putImageData(img, 0, 0);
+      requestAnimationFrame(draw);
+    };
+    draw();
+    const NOTES = [262, 330, 392, 523, 392, 330];
+    let ni = 0, arpOn = true;
+    const arp = () => { if (!sc.isConnected || !arpOn) return; tone(NOTES[ni % NOTES.length] * (1 + Math.floor(ni / 24) * 0.5), 0.09, "square", 0.035); ni++; setTimeout(arp, Math.max(70, 130 - ni)); };
+    at(400, arp);
+    const up = (r, f) => at(f, () => { res = r; tone(220, 0.08, "square", 0.07); tone(440, 0.08, "square", 0.06, 0.08); tone(880, 0.12, "square", 0.05, 0.16); sc.style.transition = "none"; sc.style.filter = "brightness(2.2)"; setTimeout(() => { sc.style.transition = "filter .35s"; sc.style.filter = ""; }, 60); });
+    up(8, 2200); up(16, 4400); up(32, 6600); up(64, 8800); up(128, 11000);
+    [3300, 3400, 7700, 7800, 7900, 10000, 12300, 12400, 12500, 12600].forEach(ms => at(ms, () => { glitch = 1; tone(60 + Math.random() * 90, 0.1, "sawtooth", 0.07); setTimeout(() => { glitch = 0; }, 90); }));
+    const l1 = line("LOADING REALITY... 8-BIT", "#29adff", "acPix"), l2 = line("ERROR: RESOLUTION TOO LOW", "#ff004d", "acPix"), l3 = line("RENDERING YOU IN HD.", "#ffec27", "acPix");
+    show(l1, 900, 4300); show(l2, 5200, 8600); show(l3, 9600, 13300);
+    at(13300, () => {
+      arpOn = false; dying = true; tone(1400, 0.9, "square", 0.06, 0, 60);
+      const step = () => { if (!sc.isConnected || res <= 3) return; res = res / 1.6; setTimeout(step, 70); }; step();
+      for (let q = 0; q < 70; q++) { const b = mk("acPixBlk"); const sz = 10 + Math.floor(Math.random() * 4) * 10; b.style.width = sz + "px"; b.style.height = sz + "px"; b.style.left = Math.random() * 100 + "%"; b.style.top = Math.random() * 100 + "%"; const c = PAL[[8, 9, 10, 11, 12, 14, 7][q % 7]]; b.style.background = "rgb(" + c.join(",") + ")"; b.style.setProperty("--dx", (Math.random() - 0.5) * 300 + "px"); b.style.setProperty("--dy", (200 + Math.random() * 500) + "px"); b.style.setProperty("--r", (Math.floor(Math.random() * 4) * 90) + "deg"); b.style.setProperty("--t", (0.8 + Math.random() * 0.6) + "s"); }
+    });
+    at(14300, () => { sc.style.transition = "background .15s"; sc.style.background = "#ffffff"; cv2.style.opacity = 0; });
+    finish(14700);
   } else if (a.cs === "supernova") {
     const wrap = mk("acCenter"); wrap.style.zIndex = 3;
     const star = mk("acStar", wrap); star.style.width = "60px"; star.style.height = "60px"; star.style.background = "radial-gradient(circle,#fff7ed,#fdba74 40%,#f97316 70%)"; star.style.boxShadow = "0 0 40px #f97316";
@@ -2303,6 +2354,7 @@ function playAuraCutscene(a, done, opt) {
   }
   const STAR4 = {
     paradox: {g1:"conic-gradient(#ffffff 0 25%,#111827 25% 50%,#ffffff 50% 75%,#111827 75%)", g2:"radial-gradient(circle,#ffffff,#f9a8d4)", s1:"5s", s2:"1.6s", rev:true, glow:["#f472b6", "#ffffff"]},
+    pixel: {g1:"conic-gradient(#ff004d 0 12.5%,#ffa300 12.5% 25%,#ffec27 25% 37.5%,#00e436 37.5% 50%,#29adff 50% 62.5%,#83769c 62.5% 75%,#ff77a8 75% 87.5%,#ffccaa 87.5%)", g2:"conic-gradient(#ffffff 0 25%,#29adff 25% 50%,#ffffff 50% 75%,#ff77a8 75%)", s1:"3s", s2:"1.5s", rev:true, glow:["#29adff", "#ff77a8"]},
     supernova: {g1:"radial-gradient(circle,#ffffff 0%,#fde047 28%,#fb923c 62%,#ef4444)", g2:"radial-gradient(circle,#ffffff,#fef08a)", s1:"2s", s2:"1.2s", glow:["#fb923c", "#fde047"]},
     frost: {g1:"radial-gradient(circle,#ffffff 0%,#e0f2fe 40%,#7dd3fc 78%)", g2:"radial-gradient(circle,#ffffff,#bae6fd)", s1:"9s", s2:"6s", extra:"radial-gradient(circle,#e0f2fe,#38bdf8)", glow:["#7dd3fc", "#e0f2fe"]},
     sovereign: {g1:"linear-gradient(135deg,#fffbeb,#facc15 45%,#a16207)", g2:"radial-gradient(circle,#fffbeb,#fde047)", s1:"6s", s2:"3.5s", extra:"linear-gradient(135deg,#fde68a,#ca8a04)", glow:["#facc15", "#fef3c7"]},
@@ -5904,7 +5956,7 @@ async function deleteComment(postId, key) {
 }
 
 // DANSTAGRAM UPDATES ----
-const DAN_BUILD = 202612191551;
+const DAN_BUILD = 202612191944;
 const DAN_VARIANT = "public";
 const DAN_UPDATE_DIR = "danstagram";
 var danOutdated = null;

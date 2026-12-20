@@ -1,6 +1,12 @@
 {
   "rolls": [
     {
+      "id": "roll_5cc55e54-3be3-4e6c-868c-e936ee3adea1",
+      "who": "guest_04ff0c85-2b34-4d62-95ad-1ec912580579",
+      "aura": "starfall",
+      "at": "2026-12-20T02:09:19.786Z"
+    },
+    {
       "id": "roll_fad64f26-41c6-4e5c-84ba-3c379ba6d812",
       "who": "guest_04ff0c85-2b34-4d62-95ad-1ec912580579",
       "aura": "glitch",
@@ -173,12 +179,6 @@
       "who": "guest_04ff0c85-2b34-4d62-95ad-1ec912580579",
       "aura": "radiance",
       "at": "2026-12-19T21:36:41.606Z"
-    },
-    {
-      "id": "roll_59f3d382-ec0e-4914-8b10-dd1e3663cb3b",
-      "who": "guest_04ff0c85-2b34-4d62-95ad-1ec912580579",
-      "aura": "radiance",
-      "at": "2026-12-19T21:35:16.588Z"
     }
   ]
 }

@@ -13,7 +13,16 @@
     "createdAt": "2026-12-21T04:13:17.573Z",
     "expiresAt": "2027-01-05T04:13:17.573Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_2d650078-a5b6-49e5-845f-9b65a5d757d1",
+        "authorId": "guest_54849052-8c45-48ad-b8d9-5f539ce7bc57",
+        "authorName": "🅂🄻🄰🅃🄾🅄🅃㊣",
+        "text": "Preview wont work on here",
+        "createdAt": "2026-12-21T04:13:47.755Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_98affa41-6661-4db7-8e01-1ce9a537e6b0",

@@ -13,7 +13,16 @@
     "createdAt": "2026-12-21T02:39:50.320Z",
     "expiresAt": "2027-01-05T02:39:50.320Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_62ddfa87-48fc-4e41-9293-25864f992bcb",
+        "authorId": "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b",
+        "authorName": "kiidkatzereal",
+        "text": "I re took it an got a 76",
+        "createdAt": "2026-12-21T02:42:46.472Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_2fc7e928-cd4a-46e6-b6b3-f42f25404acd",

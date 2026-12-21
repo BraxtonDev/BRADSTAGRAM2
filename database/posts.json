@@ -13,7 +13,16 @@
     "createdAt": "2026-12-21T03:38:12.078Z",
     "expiresAt": "2027-01-05T03:38:12.078Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_88ca94d5-f4ac-405f-8663-307f2739420b",
+        "authorId": "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b",
+        "authorName": "kiidkatzereal",
+        "text": "I think I just got gaggeled",
+        "createdAt": "2026-12-21T03:39:19.592Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_ec9f2a20-f2c7-46e0-b58f-1aa73a2f999f",

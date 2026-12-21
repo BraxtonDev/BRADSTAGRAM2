@@ -21,6 +21,14 @@
         "text": "I re took it an got a 76",
         "createdAt": "2026-12-21T02:42:46.472Z",
         "likes": []
+      },
+      {
+        "id": "comment_b60d7c23-9b14-4d78-90f3-ab496dc843e6",
+        "authorId": "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b",
+        "authorName": "kiidkatzereal",
+        "text": "help i re took it again and got a 72",
+        "createdAt": "2026-12-21T03:14:02.488Z",
+        "likes": []
       }
     ]
   },

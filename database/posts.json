@@ -53,6 +53,15 @@
         "text": "what number was it",
         "createdAt": "2026-12-23T16:14:08.837Z",
         "likes": []
+      },
+      {
+        "id": "comment_42d9f1dd-59c6-4d5e-a365-4bfde07e8996",
+        "authorId": "guest_06b98e07-376a-4ae5-94c2-775cce82cb32",
+        "authorName": "Lesluk",
+        "text": "@Lesluk 1 or 2 (or 3)?",
+        "createdAt": "2026-12-23T16:14:32.786Z",
+        "likes": [],
+        "replyTo": "i:comment_9654aea1-a736-49b6-b855-006739231c57"
       }
     ]
   },

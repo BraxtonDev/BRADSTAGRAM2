@@ -45,7 +45,16 @@
     "createdAt": "2026-12-21T20:25:29.755Z",
     "expiresAt": "2027-01-05T20:25:29.755Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_9654aea1-a736-49b6-b855-006739231c57",
+        "authorId": "guest_06b98e07-376a-4ae5-94c2-775cce82cb32",
+        "authorName": "Lesluk",
+        "text": "what number was it",
+        "createdAt": "2026-12-23T16:14:08.837Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_99a9a75c-7a5d-4654-9053-6be38c80edfe",

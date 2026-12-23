@@ -13,7 +13,16 @@
     "createdAt": "2026-12-22T23:26:02.527Z",
     "expiresAt": "2027-01-06T23:26:02.527Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_25f54907-7703-473d-9a44-30203b30e500",
+        "authorId": "guest_06b98e07-376a-4ae5-94c2-775cce82cb32",
+        "authorName": "Lesluk",
+        "text": "stop filling our bradstagram feed with garbage",
+        "createdAt": "2026-12-23T16:16:20.358Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_ff983f96-2a54-4812-a3fc-411ef9a9a910",

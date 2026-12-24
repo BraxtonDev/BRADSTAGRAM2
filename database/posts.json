@@ -74,6 +74,14 @@
         "createdAt": "2026-12-23T16:14:32.786Z",
         "likes": [],
         "replyTo": "i:comment_9654aea1-a736-49b6-b855-006739231c57"
+      },
+      {
+        "id": "comment_a718c595-94ab-4966-897f-476abc716a3a",
+        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
+        "authorName": "OwenAI",
+        "text": "tell us",
+        "createdAt": "2026-12-24T15:47:28.067Z",
+        "likes": []
       }
     ]
   },

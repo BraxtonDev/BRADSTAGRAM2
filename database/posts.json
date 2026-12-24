@@ -72,7 +72,9 @@
         "authorName": "Lesluk",
         "text": "@Lesluk 1 or 2 (or 3)?",
         "createdAt": "2026-12-23T16:14:32.786Z",
-        "likes": [],
+        "likes": [
+          "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2"
+        ],
         "replyTo": "i:comment_9654aea1-a736-49b6-b855-006739231c57"
       },
       {

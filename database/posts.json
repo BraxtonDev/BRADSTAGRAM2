@@ -64,7 +64,9 @@
         "authorName": "Lesluk",
         "text": "what number was it",
         "createdAt": "2026-12-23T16:14:08.837Z",
-        "likes": []
+        "likes": [
+          "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2"
+        ]
       },
       {
         "id": "comment_42d9f1dd-59c6-4d5e-a365-4bfde07e8996",

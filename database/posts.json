@@ -29,6 +29,14 @@
         "text": "stfu lame ass bum",
         "createdAt": "2026-12-25T04:16:29.052Z",
         "likes": []
+      },
+      {
+        "id": "comment_1ea106c5-4a4c-4a25-9232-d9ee3ca23054",
+        "authorId": "guest_5b2323a8-7f5d-45f2-9bfb-732e3466a9f9",
+        "authorName": "Guest",
+        "text": "get a life lil ass kid",
+        "createdAt": "2026-12-25T04:16:34.055Z",
+        "likes": []
       }
     ]
   },

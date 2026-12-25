@@ -21,6 +21,14 @@
         "text": "stop filling our bradstagram feed with garbage",
         "createdAt": "2026-12-23T16:16:20.358Z",
         "likes": []
+      },
+      {
+        "id": "comment_427527d5-c6df-410f-873b-16e2495205f5",
+        "authorId": "guest_5b2323a8-7f5d-45f2-9bfb-732e3466a9f9",
+        "authorName": "Guest",
+        "text": "stfu lame ass bum",
+        "createdAt": "2026-12-25T04:16:29.052Z",
+        "likes": []
       }
     ]
   },

@@ -137,7 +137,16 @@
     "likes": [
       "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_07ca45f3-2429-4fdd-b114-fb744a269858",
+        "authorId": "guest_54849052-8c45-48ad-b8d9-5f539ce7bc57",
+        "authorName": "🅂🄻🄰🅃🄾🅄🅃㊣",
+        "text": "ya no one gives a shit",
+        "createdAt": "2026-12-25T22:41:20.381Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_e363653c-940a-415b-80fa-9590a3256f89",

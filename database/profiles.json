@@ -1645,5 +1645,9 @@
   "guest_d6c0429c-8428-46ac-bd80-37165e9bf2eb": {
     "danVip": true,
     "danMvp": true
+  },
+  "guest_80b59a75-3b4e-4806-8e06-92790b857286": {
+    "name": "odd5",
+    "bio": ""
   }
 }

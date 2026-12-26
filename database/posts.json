@@ -2,7 +2,7 @@
   {
     "id": "post_233adb8b-b9b7-4d0a-a3ae-ea46eaed7312",
     "authorId": "guest_80b59a75-3b4e-4806-8e06-92790b857286",
-    "authorName": "Guest",
+    "authorName": "odd5",
     "title": "",
     "caption": "#dead",
     "imageUrl": "",
@@ -17,7 +17,7 @@
       {
         "id": "comment_e9b03409-58ac-4a7a-b405-21223ce61691",
         "authorId": "guest_80b59a75-3b4e-4806-8e06-92790b857286",
-        "authorName": "Guest",
+        "authorName": "odd5",
         "text": "f",
         "createdAt": "2026-12-26T05:25:52.385Z",
         "likes": []

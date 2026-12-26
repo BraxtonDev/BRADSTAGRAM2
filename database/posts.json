@@ -45,7 +45,9 @@
         "authorName": "Lesluk",
         "text": "stop filling our bradstagram feed with garbage",
         "createdAt": "2026-12-23T16:16:20.358Z",
-        "likes": []
+        "likes": [
+          "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295"
+        ]
       },
       {
         "id": "comment_427527d5-c6df-410f-873b-16e2495205f5",

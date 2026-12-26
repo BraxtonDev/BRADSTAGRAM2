@@ -21,6 +21,14 @@
         "text": "f",
         "createdAt": "2026-12-26T05:25:52.385Z",
         "likes": []
+      },
+      {
+        "id": "comment_2eef04d4-cc92-4db0-bb9a-6978d60358df",
+        "authorId": "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b",
+        "authorName": "kiidkatzereal",
+        "text": "stfu",
+        "createdAt": "2026-12-26T23:44:38.211Z",
+        "likes": []
       }
     ]
   },

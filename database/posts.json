@@ -54,7 +54,16 @@
     "createdAt": "2026-12-22T21:18:51.254Z",
     "expiresAt": "2027-01-06T21:18:51.254Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_f8a575aa-0f8b-4d85-8822-d9e67f411851",
+        "authorId": "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b",
+        "authorName": "kiidkatzereal",
+        "text": "no one cares about ur lil game bro hop off",
+        "createdAt": "2026-12-26T04:01:56.818Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_d5e768d1-de86-471a-aa6f-88c3b8c926a0",

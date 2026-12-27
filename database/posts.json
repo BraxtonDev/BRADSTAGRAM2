@@ -21,6 +21,14 @@
         "text": "i'm not even russian",
         "createdAt": "2026-12-27T04:15:36.441Z",
         "likes": []
+      },
+      {
+        "id": "comment_dde3692f-ed5e-4e23-84de-ea7574739bab",
+        "authorId": "guest_80b59a75-3b4e-4806-8e06-92790b857286",
+        "authorName": "odd5",
+        "text": "what",
+        "createdAt": "2026-12-27T04:47:41.618Z",
+        "likes": []
       }
     ],
     "html": "",

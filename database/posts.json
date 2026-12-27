@@ -45,9 +45,10 @@
         "id": "comment_94bec064-5c94-4ab9-839e-903b16953201",
         "authorId": "guest_80b59a75-3b4e-4806-8e06-92790b857286",
         "authorName": "odd5",
-        "text": "maybe, any input? crinkle",
+        "text": "maybe, any input @crinkle ?",
         "createdAt": "2026-12-27T04:12:01.665Z",
-        "likes": []
+        "likes": [],
+        "editedAt": "2026-12-27T04:40:13.405Z"
       }
     ]
   },

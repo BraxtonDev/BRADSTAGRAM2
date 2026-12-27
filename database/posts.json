@@ -239,6 +239,15 @@
         "text": "4 😭",
         "createdAt": "2026-12-26T20:54:19.754Z",
         "likes": []
+      },
+      {
+        "id": "comment_b722a70f-d870-415a-9dac-3c4f4ae72599",
+        "authorId": "guest_06b98e07-376a-4ae5-94c2-775cce82cb32",
+        "authorName": "Lesluk",
+        "text": "@Crinkle_Waffle2 what is number four bro",
+        "createdAt": "2026-12-27T15:12:38.824Z",
+        "likes": [],
+        "replyTo": "i:comment_cd8514a3-f886-4eca-8576-2d25099d3790"
       }
     ]
   },

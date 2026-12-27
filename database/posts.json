@@ -13,7 +13,16 @@
     "createdAt": "2026-12-27T00:13:45.880Z",
     "expiresAt": "2027-01-11T00:13:45.880Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_94bec064-5c94-4ab9-839e-903b16953201",
+        "authorId": "guest_80b59a75-3b4e-4806-8e06-92790b857286",
+        "authorName": "odd5",
+        "text": "maybe, any input? crinkle",
+        "createdAt": "2026-12-27T04:12:01.665Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_21e6470f-f44f-4b21-aa69-3d8163280a84",

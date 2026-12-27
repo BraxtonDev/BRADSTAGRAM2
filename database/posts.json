@@ -13,7 +13,16 @@
     "createdAt": "2026-12-27T04:14:21.527Z",
     "expiresAt": "2027-01-11T04:14:21.527Z",
     "likes": [],
-    "comments": [],
+    "comments": [
+      {
+        "id": "comment_83122ab8-f458-47d0-8fdd-cca129e09e42",
+        "authorId": "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b",
+        "authorName": "kiidkatzereal",
+        "text": "i'm not even russian",
+        "createdAt": "2026-12-27T04:15:36.441Z",
+        "likes": []
+      }
+    ],
     "html": "",
     "editedAt": "2026-12-27T04:15:02.610Z"
   },

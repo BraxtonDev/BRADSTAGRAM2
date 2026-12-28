@@ -8194,33 +8194,6 @@
     ]
   },
   {
-    "id": "post_8adf1df3-1049-467b-ae9b-0d03442875d7",
-    "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
-    "fp": "fp_qv6i257mus",
-    "authorName": "OwenAI",
-    "caption": "@uncleekber(NICHE) you need to fix bradsta v7.",
-    "imageUrl": "",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-13T17:05:20.897Z",
-    "expiresAt": "2026-12-28T17:05:20.897Z",
-    "likes": [
-      "guest_7cf2670d-afb0-47d0-9f4e-40e24f67ee1e"
-    ],
-    "comments": [
-      {
-        "id": "comment_9bfb711b-1c08-4754-a775-7cfe1b825584",
-        "authorId": "guest_dd22649c-ea14-4c05-a466-4c947155252c",
-        "fp": "fp_3yrat6bm45",
-        "authorName": "Oliver D",
-        "text": "wait v7 is out?",
-        "createdAt": "2026-12-13T19:06:11.630Z"
-      }
-    ]
-  },
-  {
     "id": "post_fa916042-997b-4db7-9f59-1e84b2559b28",
     "authorId": "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
     "fp": "fp_10c3slfmnbs",

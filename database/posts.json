@@ -8603,22 +8603,6 @@
     ]
   },
   {
-    "id": "post_e0cbc3c1-e826-4e14-8037-aac6dc0d5928",
-    "authorId": "guest_b5fa32df-048b-4065-8178-7ffe78c9a0f4",
-    "fp": "fp_3yrat6bm45",
-    "authorName": "Pico_the_cat",
-    "caption": "",
-    "imageUrl": "https://raw.githubusercontent.com/BraxtonDev/BRADSTAGRAM2/main/uploads/post_1797128581200_kllsy9b.jpg",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-13T02:23:02.342Z",
-    "expiresAt": "2026-12-28T02:23:02.342Z",
-    "likes": [],
-    "comments": []
-  },
-  {
     "id": "post_fa916042-997b-4db7-9f59-1e84b2559b28",
     "authorId": "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
     "fp": "fp_10c3slfmnbs",

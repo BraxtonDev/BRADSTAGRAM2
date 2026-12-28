@@ -13,7 +13,16 @@
     "createdAt": "2026-12-28T02:39:27.864Z",
     "expiresAt": "2027-01-12T02:39:27.864Z",
     "likes": [],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_1a331b80-8efd-4220-b6db-68091405f69b",
+        "authorId": "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b",
+        "authorName": "kiidkatzereal",
+        "text": "crinkle who are you",
+        "createdAt": "2026-12-28T03:24:57.650Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_ed36c0f0-df38-47ac-891a-055092a69a50",

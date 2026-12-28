@@ -36,7 +36,9 @@
         "authorName": "kiidkatzereal",
         "text": "i'm not even russian",
         "createdAt": "2026-12-27T04:15:36.441Z",
-        "likes": []
+        "likes": [
+          "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b"
+        ]
       },
       {
         "id": "comment_dde3692f-ed5e-4e23-84de-ea7574739bab",

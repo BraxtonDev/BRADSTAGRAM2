@@ -8556,49 +8556,6 @@
     ]
   },
   {
-    "id": "post_ac77d9de-99b3-40a8-819d-bc4a92c63bac",
-    "authorId": "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295",
-    "fp": "fp_3yrat6bm45",
-    "authorName": "Crinkle_Waffle2",
-    "caption": "For a glow stick to glow, you have to crack it. So if all of us want to glow, we have to crack each other!",
-    "imageUrl": "",
-    "videoUrl": "",
-    "fileUrl": "",
-    "fileName": "",
-    "fileSize": 0,
-    "createdAt": "2026-12-13T03:57:41.694Z",
-    "expiresAt": "2026-12-28T03:57:41.694Z",
-    "likes": [
-      "guest_eb1b8d0a-ca6b-4a46-95fe-cc5cdfdfc1fa"
-    ],
-    "comments": [
-      {
-        "id": "comment_2f86e8e1-bc2c-4c98-96ab-77dfdf3413e1",
-        "authorId": "guest_0f994edc-143f-4a9e-ad26-6e4d896b7aa2",
-        "fp": "fp_qv6i257mus",
-        "authorName": "OwenAI",
-        "text": "you already said this",
-        "createdAt": "2026-12-13T04:00:10.604Z"
-      },
-      {
-        "id": "comment_cc73e120-cb8b-46c7-84bf-6ac80f24092d",
-        "authorId": "guest_dd22649c-ea14-4c05-a466-4c947155252c",
-        "fp": "fp_3yrat6bm45",
-        "authorName": "Oliver D",
-        "text": "They are still right",
-        "createdAt": "2026-12-13T04:26:49.094Z"
-      },
-      {
-        "id": "comment_e0b2c45d-ee42-42a7-8739-68ff3103499f",
-        "authorId": "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295",
-        "fp": "fp_3yrat6bm45",
-        "authorName": "Crinkle_Waffle2",
-        "text": "I'm just reminding people",
-        "createdAt": "2026-12-13T19:18:24.567Z"
-      }
-    ]
-  },
-  {
     "id": "post_fa916042-997b-4db7-9f59-1e84b2559b28",
     "authorId": "guest_84d3eda6-39c8-4693-9014-7b14ec6789f4",
     "fp": "fp_10c3slfmnbs",

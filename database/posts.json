@@ -28,7 +28,9 @@
         "authorName": "odd5",
         "text": "what",
         "createdAt": "2026-12-27T04:47:41.618Z",
-        "likes": []
+        "likes": [
+          "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295"
+        ]
       }
     ],
     "html": "",

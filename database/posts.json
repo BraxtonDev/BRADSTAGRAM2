@@ -102,7 +102,16 @@
     "likes": [
       "guest_2fa0fa89-21d6-459f-9f77-13aa4d14662b"
     ],
-    "comments": []
+    "comments": [
+      {
+        "id": "comment_63ae3f2d-485a-45eb-9e00-415a3fffd4f3",
+        "authorId": "guest_49a6483f-68b2-4d7a-83dd-821fd5ed3295",
+        "authorName": "Crinkle_Waffle2",
+        "text": "flexing his Christmas money.",
+        "createdAt": "2026-12-28T02:46:51.505Z",
+        "likes": []
+      }
+    ]
   },
   {
     "id": "post_233adb8b-b9b7-4d0a-a3ae-ea46eaed7312",

@@ -29,6 +29,14 @@
         "text": "brad speak",
         "createdAt": "2026-12-29T23:33:28.118Z",
         "likes": []
+      },
+      {
+        "id": "comment_26eeca60-bb37-46c9-b57f-93fc1711eab2",
+        "authorId": "guest_5249261e-195d-4e13-ae9e-5a32e4bc48a0",
+        "fp": "fp_2212ulay9fz",
+        "authorName": "shrimp_wizard11",
+        "text": "is it  going to be open",
+        "createdAt": "2026-12-30T03:53:01.841Z"
       }
     ]
   },
